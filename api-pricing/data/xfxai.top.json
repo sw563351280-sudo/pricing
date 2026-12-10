@@ -31,46 +31,85 @@
   },
   "models": [
     {
-      "name": "[按量]deepseek-v4.1-flash",
-      "vendor": "DeepSeek",
+      "name": "[ant]gemini-4-hydrogen",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 2
+        },
+        {
+          "name": "default",
+          "label": "只包含文本模型",
+          "price_per_request": 2
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[aws]claude-opus-4-6",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 10
+        },
+        {
+          "name": "default",
+          "label": "只包含文本模型",
+          "price_per_request": 10
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按量]gpt-6.2-astra",
+      "vendor": "OpenAI",
       "quota_type": "token",
       "groups": [
         {
           "name": "default",
           "label": "只包含文本模型",
-          "input_per_1m": 25,
-          "output_per_1m": 100,
-          "cache_per_1m": 0.5,
-          "cache_write_per_1m": null
+          "input_per_1m": 100,
+          "output_per_1m": 500,
+          "cache_per_1m": 10,
+          "cache_write_per_1m": 125
         },
         {
           "name": "vip",
           "label": "包含文本和生图模型",
-          "input_per_1m": 25,
-          "output_per_1m": 100,
-          "cache_per_1m": 0.5,
-          "cache_write_per_1m": null
+          "input_per_1m": 100,
+          "output_per_1m": 500,
+          "cache_per_1m": 10,
+          "cache_write_per_1m": 125
         }
       ],
       "supported_endpoints": [
-        "openai",
-        "openai-response"
+        "openai"
       ]
     },
     {
-      "name": "gpt-5.4",
-      "vendor": "OpenAI",
+      "name": "deepseek-v4-flash",
+      "vendor": "DeepSeek",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "default",
           "label": "只包含文本模型",
-          "price_per_request": 3
+          "price_per_request": 1
         },
         {
           "name": "vip",
           "label": "包含文本和生图模型",
-          "price_per_request": 3
+          "price_per_request": 1
         }
       ],
       "supported_endpoints": [
@@ -78,59 +117,19 @@
       ]
     },
     {
-      "name": "grok-imagine-image",
-      "vendor": "xAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "image",
-          "label": "只包含生图模型",
-          "price_per_request": 2
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 2
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "doubao-seedream-5-0",
-      "vendor": "字节跳动",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "image",
-          "label": "只包含生图模型",
-          "price_per_request": 3
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 3
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[ent]gemini-4-carbon",
+      "name": "[逆]gemini-3.1-pro-preview",
       "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "default",
           "label": "只包含文本模型",
-          "price_per_request": 4.5
+          "price_per_request": 1.5
         },
         {
           "name": "vip",
           "label": "包含文本和生图模型",
-          "price_per_request": 4.5
+          "price_per_request": 1.5
         }
       ],
       "supported_endpoints": [
@@ -138,52 +137,39 @@
       ]
     },
     {
-      "name": "[按量]claude-opus-5-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
+      "name": "[逆]gemini-3.8-flash",
+      "vendor": "Google",
+      "quota_type": "per_request",
       "groups": [
         {
           "name": "default",
           "label": "只包含文本模型",
-          "input_per_1m": 250,
-          "output_per_1m": 1250,
-          "cache_per_1m": 25,
-          "cache_write_per_1m": 312.5
+          "price_per_request": 0.5
         },
         {
           "name": "vip",
           "label": "包含文本和生图模型",
-          "input_per_1m": 250,
-          "output_per_1m": 1250,
-          "cache_per_1m": 25,
-          "cache_write_per_1m": 312.5
+          "price_per_request": 0.5
         }
       ],
       "supported_endpoints": [
-        "openai",
-        "anthropic"
+        "openai"
       ]
     },
     {
-      "name": "[按量]gpt-5.6-terra",
-      "vendor": "OpenAI",
-      "quota_type": "token",
+      "name": "glm-5.3",
+      "vendor": "智谱",
+      "quota_type": "per_request",
       "groups": [
         {
           "name": "default",
           "label": "只包含文本模型",
-          "input_per_1m": 25,
-          "output_per_1m": 150,
-          "cache_per_1m": 2.5,
-          "cache_write_per_1m": 31.25
+          "price_per_request": 2.5
         },
         {
           "name": "vip",
           "label": "包含文本和生图模型",
-          "input_per_1m": 25,
-          "output_per_1m": 150,
-          "cache_per_1m": 2.5,
-          "cache_write_per_1m": 31.25
+          "price_per_request": 2.5
         }
       ],
       "supported_endpoints": [
@@ -216,19 +202,19 @@
       ]
     },
     {
-      "name": "[ais]gemini-3.8-flash",
+      "name": "[ent]gemini-4-carbon",
       "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "default",
           "label": "只包含文本模型",
-          "price_per_request": 1
+          "price_per_request": 4.5
         },
         {
           "name": "vip",
           "label": "包含文本和生图模型",
-          "price_per_request": 1
+          "price_per_request": 4.5
         }
       ],
       "supported_endpoints": [
@@ -236,111 +222,49 @@
       ]
     },
     {
-      "name": "[按量]claude-opus-4-6",
-      "vendor": "Anthropic",
+      "name": "[按量]grok-4.7",
+      "vendor": "xAI",
       "quota_type": "token",
       "groups": [
         {
           "name": "default",
           "label": "只包含文本模型",
-          "input_per_1m": 250,
-          "output_per_1m": 1250,
-          "cache_per_1m": 25,
-          "cache_write_per_1m": 312.5
+          "input_per_1m": 15,
+          "output_per_1m": 45,
+          "cache_per_1m": 3.5,
+          "cache_write_per_1m": null
         },
         {
           "name": "vip",
           "label": "包含文本和生图模型",
-          "input_per_1m": 250,
-          "output_per_1m": 1250,
-          "cache_per_1m": 25,
-          "cache_write_per_1m": 312.5
+          "input_per_1m": 15,
+          "output_per_1m": 45,
+          "cache_per_1m": 3.5,
+          "cache_write_per_1m": null
         }
       ],
       "supported_endpoints": [
-        "openai",
-        "anthropic"
+        "openai"
       ]
     },
     {
-      "name": "[逆]gemini-4-hydrogen",
+      "name": "[逆]gemini-4-carbon",
       "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
         {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 0.75
-        },
-        {
           "name": "default",
           "label": "只包含文本模型",
-          "price_per_request": 0.75
+          "price_per_request": 2
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 2
         }
       ],
       "supported_endpoints": [
         "openai"
-      ]
-    },
-    {
-      "name": "doubao-seedream-5-0-4k",
-      "vendor": "字节跳动",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 3
-        },
-        {
-          "name": "image",
-          "label": "只包含生图模型",
-          "price_per_request": 3
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-image-2.5-flare",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "image",
-          "label": "只包含生图模型",
-          "price_per_request": 1.5
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 1.5
-        }
-      ],
-      "supported_endpoints": [
-        "image"
-      ]
-    },
-    {
-      "name": "[kiro]claude-opus-5",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "只包含文本模型",
-          "price_per_request": 8
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 8
-        }
-      ],
-      "supported_endpoints": [
-        "openai",
-        "anthropic"
       ]
     },
     {
@@ -384,104 +308,19 @@
       ]
     },
     {
-      "name": "qwen-image-max",
-      "vendor": "阿里巴巴",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 1.5
-        },
-        {
-          "name": "image",
-          "label": "只包含生图模型",
-          "price_per_request": 1.5
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": ".按量的空回也会扣费",
-      "vendor": "Unknown",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "ztest",
-          "label": "测试分组",
-          "price_per_request": 2
-        },
-        {
-          "name": "default",
-          "label": "只包含文本模型",
-          "price_per_request": 2
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 2
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[ent]gemini-3.1-pro-preview",
-      "vendor": "Google",
+      "name": "[kiro]claude-opus-5-5",
+      "vendor": "Anthropic",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "default",
           "label": "只包含文本模型",
-          "price_per_request": 3
+          "price_per_request": 8
         },
         {
           "name": "vip",
           "label": "包含文本和生图模型",
-          "price_per_request": 3
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-image-2.6-sunburst",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 1.5
-        },
-        {
-          "name": "image",
-          "label": "只包含生图模型",
-          "price_per_request": 1.5
-        }
-      ],
-      "supported_endpoints": [
-        "image"
-      ]
-    },
-    {
-      "name": "[kiro]deepseek-3.2",
-      "vendor": "DeepSeek",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "只包含文本模型",
-          "price_per_request": 0.75
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 0.75
+          "price_per_request": 8
         }
       ],
       "supported_endpoints": [
@@ -490,7 +329,7 @@
       ]
     },
     {
-      "name": "[按量]deepseek-v4.1-flash-1017",
+      "name": "[按量]deepseek-v4.1-flash",
       "vendor": "DeepSeek",
       "quota_type": "token",
       "groups": [
@@ -517,19 +356,25 @@
       ]
     },
     {
-      "name": "[逆]gemini-4-argon",
-      "vendor": "Google",
-      "quota_type": "per_request",
+      "name": "[按量]gpt-5.6-terra",
+      "vendor": "OpenAI",
+      "quota_type": "token",
       "groups": [
         {
           "name": "default",
           "label": "只包含文本模型",
-          "price_per_request": 2
+          "input_per_1m": 25,
+          "output_per_1m": 150,
+          "cache_per_1m": 2.5,
+          "cache_write_per_1m": 31.25
         },
         {
           "name": "vip",
           "label": "包含文本和生图模型",
-          "price_per_request": 2
+          "input_per_1m": 25,
+          "output_per_1m": 150,
+          "cache_per_1m": 2.5,
+          "cache_write_per_1m": 31.25
         }
       ],
       "supported_endpoints": [
@@ -557,19 +402,19 @@
       ]
     },
     {
-      "name": "qwen-image-3.0-pro",
-      "vendor": "阿里巴巴",
+      "name": "doubao-seedream-5-0-4k",
+      "vendor": "字节跳动",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "image",
           "label": "只包含生图模型",
-          "price_per_request": 2
+          "price_per_request": 3
         },
         {
           "name": "vip",
           "label": "包含文本和生图模型",
-          "price_per_request": 2
+          "price_per_request": 3
         }
       ],
       "supported_endpoints": [
@@ -577,25 +422,99 @@
       ]
     },
     {
-      "name": "[按量]gpt-6-astra",
-      "vendor": "OpenAI",
-      "quota_type": "token",
+      "name": "[ais]gemini-3.8-flash",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 1
+        },
+        {
+          "name": "default",
+          "label": "只包含文本模型",
+          "price_per_request": 1
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[ent]gemini-4-neon",
+      "vendor": "Google",
+      "quota_type": "per_request",
       "groups": [
         {
           "name": "default",
           "label": "只包含文本模型",
-          "input_per_1m": 100,
-          "output_per_1m": 500,
-          "cache_per_1m": 10,
-          "cache_write_per_1m": 125
+          "price_per_request": 3.5
         },
         {
           "name": "vip",
           "label": "包含文本和生图模型",
-          "input_per_1m": 100,
-          "output_per_1m": 500,
-          "cache_per_1m": 10,
-          "cache_write_per_1m": 125
+          "price_per_request": 3.5
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[逆]gemini-4-hydrogen",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "只包含文本模型",
+          "price_per_request": 0.75
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 0.75
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-image-2.6-sunburst",
+      "vendor": "OpenAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "image",
+          "label": "只包含生图模型",
+          "price_per_request": 1.5
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 1.5
+        }
+      ],
+      "supported_endpoints": [
+        "image"
+      ]
+    },
+    {
+      "name": "[ent]gemini-4-argon",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "只包含文本模型",
+          "price_per_request": 3.5
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 3.5
         }
       ],
       "supported_endpoints": [
@@ -629,440 +548,6 @@
       ]
     },
     {
-      "name": "[按量]qwen-3.7-max",
-      "vendor": "阿里巴巴",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "只包含文本模型",
-          "input_per_1m": 100,
-          "output_per_1m": 300,
-          "cache_per_1m": 10,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "input_per_1m": 100,
-          "output_per_1m": 300,
-          "cache_per_1m": 10,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-5.5",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "只包含文本模型",
-          "price_per_request": 3
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 3
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[ent]gemini-4-argon",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "只包含文本模型",
-          "price_per_request": 3.5
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 3.5
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[kiro]claude-opus-4-8",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "只包含文本模型",
-          "price_per_request": 8
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 8
-        }
-      ],
-      "supported_endpoints": [
-        "openai",
-        "anthropic"
-      ]
-    },
-    {
-      "name": "[kiro]claude-sonnet-4-5",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "只包含文本模型",
-          "price_per_request": 0.75
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 0.75
-        }
-      ],
-      "supported_endpoints": [
-        "openai",
-        "anthropic"
-      ]
-    },
-    {
-      "name": "[按量]gpt-6.2-astra",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "只包含文本模型",
-          "input_per_1m": 100,
-          "output_per_1m": 500,
-          "cache_per_1m": 10,
-          "cache_write_per_1m": 125
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "input_per_1m": 100,
-          "output_per_1m": 500,
-          "cache_per_1m": 10,
-          "cache_write_per_1m": 125
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "BAAI/bge-m3",
-      "vendor": "BAAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "只包含文本模型",
-          "price_per_request": 0
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 0
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-image-2.6-flare",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "image",
-          "label": "只包含生图模型",
-          "price_per_request": 1.5
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 1.5
-        }
-      ],
-      "supported_endpoints": [
-        "image"
-      ]
-    },
-    {
-      "name": "[按量]qwen-3.7-plus",
-      "vendor": "阿里巴巴",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "只包含文本模型",
-          "input_per_1m": 20,
-          "output_per_1m": 60,
-          "cache_per_1m": 4,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "input_per_1m": 20,
-          "output_per_1m": 60,
-          "cache_per_1m": 4,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[逆]gemini-4-carbon",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "只包含文本模型",
-          "price_per_request": 2
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 2
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-image-2.5-sunburst",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "image",
-          "label": "只包含生图模型",
-          "price_per_request": 1.5
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 1.5
-        }
-      ],
-      "supported_endpoints": [
-        "image"
-      ]
-    },
-    {
-      "name": "[ent]gemini-4-hydrogen",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "只包含文本模型",
-          "price_per_request": 3.5
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 3.5
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[逆]gemini-3.1-pro-preview",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "只包含文本模型",
-          "price_per_request": 1.5
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 1.5
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "glm-5.2",
-      "vendor": "智谱",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "只包含文本模型",
-          "price_per_request": 2.5
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 2.5
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "grok-imagine-image-quality",
-      "vendor": "xAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 2
-        },
-        {
-          "name": "image",
-          "label": "只包含生图模型",
-          "price_per_request": 2
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[ent]gemini-2.5-pro",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 3
-        },
-        {
-          "name": "default",
-          "label": "只包含文本模型",
-          "price_per_request": 3
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[按量]grok-4.7",
-      "vendor": "xAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "只包含文本模型",
-          "input_per_1m": 15,
-          "output_per_1m": 45,
-          "cache_per_1m": 3.5,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "input_per_1m": 15,
-          "output_per_1m": 45,
-          "cache_per_1m": 3.5,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[逆]gemini-3.8-flash",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 0.5
-        },
-        {
-          "name": "default",
-          "label": "只包含文本模型",
-          "price_per_request": 0.5
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[kiro]claude-opus-4-6",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "只包含文本模型",
-          "price_per_request": 8
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 8
-        }
-      ],
-      "supported_endpoints": [
-        "openai",
-        "anthropic"
-      ]
-    },
-    {
-      "name": "[按量]claude-fable-5-1",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "只包含文本模型",
-          "input_per_1m": 500,
-          "output_per_1m": 2500,
-          "cache_per_1m": 50,
-          "cache_write_per_1m": 625
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "input_per_1m": 500,
-          "output_per_1m": 2500,
-          "cache_per_1m": 50,
-          "cache_write_per_1m": 625
-        }
-      ],
-      "supported_endpoints": [
-        "openai",
-        "anthropic"
-      ]
-    },
-    {
       "name": "[按量]gpt-6.2-sol",
       "vendor": "OpenAI",
       "quota_type": "token",
@@ -1089,19 +574,59 @@
       ]
     },
     {
-      "name": "[逆]gemini-4-neon",
+      "name": "doubao-seedream-5-0",
+      "vendor": "字节跳动",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "image",
+          "label": "只包含生图模型",
+          "price_per_request": 3
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 3
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "qwen-image-max",
+      "vendor": "阿里巴巴",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "image",
+          "label": "只包含生图模型",
+          "price_per_request": 1.5
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 1.5
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[ent]gemini-4-carbon-search",
       "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "default",
           "label": "只包含文本模型",
-          "price_per_request": 2
+          "price_per_request": 4.5
         },
         {
           "name": "vip",
           "label": "包含文本和生图模型",
-          "price_per_request": 2
+          "price_per_request": 4.5
         }
       ],
       "supported_endpoints": [
@@ -1109,63 +634,51 @@
       ]
     },
     {
-      "name": "deepseek-v4-flash",
-      "vendor": "DeepSeek",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "只包含文本模型",
-          "price_per_request": 1
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 1
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[aws]claude-opus-4-6",
+      "name": "[kiro]claude-sonnet-4-5",
       "vendor": "Anthropic",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "default",
           "label": "只包含文本模型",
-          "price_per_request": 10
+          "price_per_request": 0.75
         },
         {
           "name": "vip",
           "label": "包含文本和生图模型",
-          "price_per_request": 10
+          "price_per_request": 0.75
         }
       ],
       "supported_endpoints": [
-        "openai"
+        "openai",
+        "anthropic"
       ]
     },
     {
-      "name": "[ent]gemini-4-neon",
-      "vendor": "Google",
-      "quota_type": "per_request",
+      "name": "[按量]deepseek-v4.1-flash-1017",
+      "vendor": "DeepSeek",
+      "quota_type": "token",
       "groups": [
         {
           "name": "vip",
           "label": "包含文本和生图模型",
-          "price_per_request": 3.5
+          "input_per_1m": 25,
+          "output_per_1m": 100,
+          "cache_per_1m": 0.5,
+          "cache_write_per_1m": null
         },
         {
           "name": "default",
           "label": "只包含文本模型",
-          "price_per_request": 3.5
+          "input_per_1m": 25,
+          "output_per_1m": 100,
+          "cache_per_1m": 0.5,
+          "cache_write_per_1m": null
         }
       ],
       "supported_endpoints": [
-        "openai"
+        "openai",
+        "openai-response"
       ]
     },
     {
@@ -1195,7 +708,27 @@
       ]
     },
     {
-      "name": "glm-5.3",
+      "name": "BAAI/bge-m3",
+      "vendor": "BAAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 0
+        },
+        {
+          "name": "default",
+          "label": "只包含文本模型",
+          "price_per_request": 0
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "glm-5.2",
       "vendor": "智谱",
       "quota_type": "per_request",
       "groups": [
@@ -1215,19 +748,19 @@
       ]
     },
     {
-      "name": "[ais]gemini-4-hydrogen",
+      "name": "[ent]gemini-3.1-pro-preview",
       "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
         {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 2
-        },
-        {
           "name": "default",
           "label": "只包含文本模型",
-          "price_per_request": 2
+          "price_per_request": 3
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 3
         }
       ],
       "supported_endpoints": [
@@ -1235,47 +768,7 @@
       ]
     },
     {
-      "name": "[ant]gemini-4-hydrogen",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "只包含文本模型",
-          "price_per_request": 2
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 2
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[ent]gemini-4-carbon-search",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "只包含文本模型",
-          "price_per_request": 4.5
-        },
-        {
-          "name": "vip",
-          "label": "包含文本和生图模型",
-          "price_per_request": 4.5
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[kiro]claude-opus-5-5",
+      "name": "[kiro]claude-opus-4-6",
       "vendor": "Anthropic",
       "quota_type": "per_request",
       "groups": [
@@ -1291,8 +784,404 @@
         }
       ],
       "supported_endpoints": [
+        "openai",
+        "anthropic"
+      ]
+    },
+    {
+      "name": "[按量]qwen-3.7-plus",
+      "vendor": "阿里巴巴",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "input_per_1m": 20,
+          "output_per_1m": 60,
+          "cache_per_1m": 4,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "default",
+          "label": "只包含文本模型",
+          "input_per_1m": 20,
+          "output_per_1m": 60,
+          "cache_per_1m": 4,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[逆]gemini-4-neon",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "只包含文本模型",
+          "price_per_request": 2
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 2
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按量]claude-opus-5-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "只包含文本模型",
+          "input_per_1m": 250,
+          "output_per_1m": 1250,
+          "cache_per_1m": 25,
+          "cache_write_per_1m": 312.5
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "input_per_1m": 250,
+          "output_per_1m": 1250,
+          "cache_per_1m": 25,
+          "cache_write_per_1m": 312.5
+        }
+      ],
+      "supported_endpoints": [
+        "openai",
+        "anthropic"
+      ]
+    },
+    {
+      "name": "[按量]gpt-6-astra",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "只包含文本模型",
+          "input_per_1m": 100,
+          "output_per_1m": 500,
+          "cache_per_1m": 10,
+          "cache_write_per_1m": 125
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "input_per_1m": 100,
+          "output_per_1m": 500,
+          "cache_per_1m": 10,
+          "cache_write_per_1m": 125
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-5.4",
+      "vendor": "OpenAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "只包含文本模型",
+          "price_per_request": 3
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 3
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-5.5",
+      "vendor": "OpenAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "只包含文本模型",
+          "price_per_request": 3
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 3
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[ent]gemini-2.5-pro",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "只包含文本模型",
+          "price_per_request": 3
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 3
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[kiro]claude-opus-5",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "只包含文本模型",
+          "price_per_request": 8
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 8
+        }
+      ],
+      "supported_endpoints": [
+        "openai",
+        "anthropic"
+      ]
+    },
+    {
+      "name": "[kiro]deepseek-3.2",
+      "vendor": "DeepSeek",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "只包含文本模型",
+          "price_per_request": 0.75
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 0.75
+        }
+      ],
+      "supported_endpoints": [
         "anthropic",
         "openai"
+      ]
+    },
+    {
+      "name": "grok-imagine-image",
+      "vendor": "xAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "image",
+          "label": "只包含生图模型",
+          "price_per_request": 2
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 2
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-image-2.5-flare",
+      "vendor": "OpenAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 1.5
+        },
+        {
+          "name": "image",
+          "label": "只包含生图模型",
+          "price_per_request": 1.5
+        }
+      ],
+      "supported_endpoints": [
+        "image"
+      ]
+    },
+    {
+      "name": "[ais]gemini-4-hydrogen",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "只包含文本模型",
+          "price_per_request": 2
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 2
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按量]claude-fable-5-1",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "只包含文本模型",
+          "input_per_1m": 500,
+          "output_per_1m": 2500,
+          "cache_per_1m": 50,
+          "cache_write_per_1m": 625
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "input_per_1m": 500,
+          "output_per_1m": 2500,
+          "cache_per_1m": 50,
+          "cache_write_per_1m": 625
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按量]claude-opus-4-6",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "只包含文本模型",
+          "input_per_1m": 250,
+          "output_per_1m": 1250,
+          "cache_per_1m": 25,
+          "cache_write_per_1m": 312.5
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "input_per_1m": 250,
+          "output_per_1m": 1250,
+          "cache_per_1m": 25,
+          "cache_write_per_1m": 312.5
+        }
+      ],
+      "supported_endpoints": [
+        "openai",
+        "anthropic"
+      ]
+    },
+    {
+      "name": "gpt-image-2.6-flare",
+      "vendor": "OpenAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 1.5
+        },
+        {
+          "name": "image",
+          "label": "只包含生图模型",
+          "price_per_request": 1.5
+        }
+      ],
+      "supported_endpoints": [
+        "image"
+      ]
+    },
+    {
+      "name": "[逆]gemini-4-argon",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "只包含文本模型",
+          "price_per_request": 2
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 2
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "grok-imagine-image-quality",
+      "vendor": "xAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "image",
+          "label": "只包含生图模型",
+          "price_per_request": 2
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 2
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[kiro]claude-opus-4-8",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "只包含文本模型",
+          "price_per_request": 8
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 8
+        }
+      ],
+      "supported_endpoints": [
+        "openai",
+        "anthropic"
       ]
     },
     {
@@ -1321,7 +1210,118 @@
         "openai",
         "anthropic"
       ]
+    },
+    {
+      "name": "[按量]qwen-3.7-max",
+      "vendor": "阿里巴巴",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "input_per_1m": 100,
+          "output_per_1m": 300,
+          "cache_per_1m": 10,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "default",
+          "label": "只包含文本模型",
+          "input_per_1m": 100,
+          "output_per_1m": 300,
+          "cache_per_1m": 10,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-image-2.5-sunburst",
+      "vendor": "OpenAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "image",
+          "label": "只包含生图模型",
+          "price_per_request": 1.5
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 1.5
+        }
+      ],
+      "supported_endpoints": [
+        "image"
+      ]
+    },
+    {
+      "name": ".按量的空回也会扣费",
+      "vendor": "Unknown",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "ztest",
+          "label": "测试分组",
+          "price_per_request": 2
+        },
+        {
+          "name": "default",
+          "label": "只包含文本模型",
+          "price_per_request": 2
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 2
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[ent]gemini-4-hydrogen",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "只包含文本模型",
+          "price_per_request": 3.5
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 3.5
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "qwen-image-3.0-pro",
+      "vendor": "阿里巴巴",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "image",
+          "label": "只包含生图模型",
+          "price_per_request": 2
+        },
+        {
+          "name": "vip",
+          "label": "包含文本和生图模型",
+          "price_per_request": 2
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
     }
   ],
-  "fetched_at": "2026-12-09T04:00:42.437Z"
+  "fetched_at": "2026-12-10T08:04:57.052Z"
 }
