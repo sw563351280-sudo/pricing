@@ -32,9 +32,13 @@
       "ratio": 0.2,
       "label": "Grok Ultra满血版"
     },
+    "Kiro企业高智商分组": {
+      "ratio": 0.16,
+      "label": "目前为反重力claude，懒得改分组名了，为避免纠纷，使用前请自测，使用前请自测，使用前请自测，测满意再用。"
+    },
     "Kiro企业高智商高缓分组": {
       "ratio": 0.6,
-      "label": "Kiro企业，高智商高缓存（酒馆不一定），满血小克下的最好替代。为避免纠纷，使用前请自测，使用前请自测，使用前请自测，测满意再用。"
+      "label": "Kiro企业，高智商高缓存（酒馆不一定），满血小克下的最好替代。为避免纠纷，使用前请��测，使用前请自测，使用前请自测，测满意再用。"
     },
     "Search | ASR | TTS | OCR 专用分组": {
       "ratio": 1,
@@ -85,23 +89,310 @@
       "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。"
     },
     "限时活动": {
-      "ratio": 0.06,
+      "ratio": 0.01,
       "label": "一直撞甲就来这里练练吧，新手村分组，此分组会经常刷新活动，所以请拉取模型列表"
     }
   },
   "models": [
     {
-      "name": "byte-plus-seedream-4-5",
-      "vendor": "Unknown",
-      "quota_type": "per_request",
+      "name": "deepseek-tts",
+      "vendor": "DeepSeek",
+      "quota_type": "token",
       "groups": [
         {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.07
+          "name": "Search | ASR | TTS | OCR 专用分组",
+          "label": "DeepSeek Search / Fetch / OCR / ASR / TTS 专用。仅官方的1折",
+          "input_per_1m": 75,
+          "output_per_1m": 75,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
         }
       ],
       "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]gemini-3.5-flash",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按量]mimo-v2.5-pro",
+      "vendor": "Unknown",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "国模",
+          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
+          "input_per_1m": 1.5,
+          "output_per_1m": 3,
+          "cache_per_1m": 0.0125,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按量]deepseek-v4-flash-0731",
+      "vendor": "DeepSeek",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "国模",
+          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
+          "input_per_1m": 1.5,
+          "output_per_1m": 4.5,
+          "cache_per_1m": 0.05,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-3.1-flash-lite",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "Gemini-按量",
+          "label": "24小时稳定",
+          "input_per_1m": 0.075,
+          "output_per_1m": 0.45,
+          "cache_per_1m": 0.0135,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "Vertex-Gemini-正价",
+          "label": "老实交钱的vertex正价",
+          "input_per_1m": 0.625,
+          "output_per_1m": 3.75,
+          "cache_per_1m": 0.1125,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "Vertex-Gemini",
+          "label": "只有外审算是甲最薄的Gemini了",
+          "input_per_1m": 0.2,
+          "output_per_1m": 1.2,
+          "cache_per_1m": 0.036,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-4-hydrogen",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "Gemini-4-专用分组",
+          "label": "全Ultra，gemini4系列，比普通分组的稳定",
+          "input_per_1m": 0.75,
+          "output_per_1m": 3.75,
+          "cache_per_1m": 0.0375,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "Vertex-Gemini-正价",
+          "label": "老实交钱的vertex正价",
+          "input_per_1m": 3.75,
+          "output_per_1m": 18.75,
+          "cache_per_1m": 0.1875,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "Vertex-Gemini",
+          "label": "只有外审算是甲最薄的Gemini了",
+          "input_per_1m": 1.2,
+          "output_per_1m": 6,
+          "cache_per_1m": 0.06,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]Kimi-K2.7-Code",
+      "vendor": "Moonshot",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按量]kimi-k2.7-code",
+      "vendor": "Moonshot",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "国模",
+          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
+          "input_per_1m": 3.25,
+          "output_per_1m": 13.5,
+          "cache_per_1m": 0.65,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按量]glm-5.3",
+      "vendor": "智谱",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "国模",
+          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
+          "input_per_1m": 4,
+          "output_per_1m": 14,
+          "cache_per_1m": 1,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]gemini-3-flash-preview",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.03
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]GLM-5.2",
+      "vendor": "智谱",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按量]mimo-v2.5",
+      "vendor": "Unknown",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "国模",
+          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
+          "input_per_1m": 0.5,
+          "output_per_1m": 1,
+          "cache_per_1m": 0.01,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-3.1-pro",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "Vertex-Gemini",
+          "label": "只有外审算是甲最薄的Gemini了",
+          "input_per_1m": 1.6,
+          "output_per_1m": 9.6,
+          "cache_per_1m": 0.16,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "Vertex-Gemini-正价",
+          "label": "老实交钱的vertex正价",
+          "input_per_1m": 5,
+          "output_per_1m": 30,
+          "cache_per_1m": 0.5,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]gemini-4-hydrogen-enterprise",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-haiku-4-5-20251001",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "Vertex-Claude",
+          "label": "Vertex渠道claude和满血没区别",
+          "input_per_1m": 1,
+          "output_per_1m": 5,
+          "cache_per_1m": 0.1,
+          "cache_write_per_1m": 1.25
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
         "openai"
       ]
     },
@@ -124,33 +415,109 @@
       ]
     },
     {
-      "name": "gemini-4-argon",
-      "vendor": "Google",
+      "name": "gpt-5.6-terra",
+      "vendor": "OpenAI",
       "quota_type": "token",
       "groups": [
         {
-          "name": "Gemini-4-专用分组",
-          "label": "全Ultra，gemini4系列，比普通分组的稳定",
-          "input_per_1m": 2,
-          "output_per_1m": 10,
-          "cache_per_1m": 0.1,
+          "name": "GPT",
+          "label": "没有luna",
+          "input_per_1m": 0.18,
+          "output_per_1m": 1.08,
+          "cache_per_1m": 0.018,
+          "cache_write_per_1m": 0.225
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[薄甲]claude-fable-5-1",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "薄甲系列",
+          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
+          "input_per_1m": 5,
+          "output_per_1m": 25,
+          "cache_per_1m": 0.125,
+          "cache_write_per_1m": 6.25
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-haiku-5-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "满血小克",
+          "label": "绝对满血不掺，随便测",
+          "input_per_1m": 112.5,
+          "output_per_1m": 112.5,
+          "cache_per_1m": null,
           "cache_write_per_1m": null
         },
         {
-          "name": "Vertex-Gemini-正价",
-          "label": "老实交钱的vertex正价",
-          "input_per_1m": 10,
-          "output_per_1m": 50,
-          "cache_per_1m": 0.5,
+          "name": "Kiro企业高智商高缓分组",
+          "label": "Kiro企业，高智商高缓存（酒馆不一定），满血小克下的最好替代。为避免纠纷，使用前请��测，使用前请自测，使用前请自测，测满意再用。",
+          "input_per_1m": 45,
+          "output_per_1m": 45,
+          "cache_per_1m": null,
           "cache_write_per_1m": null
         },
         {
-          "name": "Vertex-Gemini",
-          "label": "只有外审算是甲最薄的Gemini了",
-          "input_per_1m": 3.2,
-          "output_per_1m": 16,
-          "cache_per_1m": 0.16,
+          "name": "AWS",
+          "label": "AWS渠道claude",
+          "input_per_1m": 37.5,
+          "output_per_1m": 37.5,
+          "cache_per_1m": null,
           "cache_write_per_1m": null
+        },
+        {
+          "name": "Vertex-Claude",
+          "label": "Vertex渠道claude和满血没区别",
+          "input_per_1m": 75,
+          "output_per_1m": 75,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "agnes-image-2.0-flash",
+      "vendor": "Unknown",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.04
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]gemini-4-carbon-enterprise",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
         }
       ],
       "supported_endpoints": [
@@ -159,23 +526,80 @@
       ]
     },
     {
-      "name": "[24k]gpt-image-2.6-sunburst",
-      "vendor": "OpenAI",
+      "name": "[按次]grok-4.7",
+      "vendor": "xAI",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "按次大分组-注意embedding模型不是按次",
           "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
           "price_per_request": 0.04
-        },
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.04
         }
       ],
       "supported_endpoints": [
-        "image-generation",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]gemini-3.1-pro-preview",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.07
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "[🍮仓鼠]gemini-3.8-flash",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "薄甲系列",
+          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
+          "price_per_request": 0.025
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次-低]claude-opus-5-5",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.02
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]gemini-3.8-flash",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
         "openai"
       ]
     },
@@ -200,42 +624,22 @@
       ]
     },
     {
-      "name": "gemini-2.5-pro",
-      "vendor": "Google",
-      "quota_type": "token",
+      "name": "[薄甲]deepseek-v4-flash",
+      "vendor": "DeepSeek",
+      "quota_type": "per_request",
       "groups": [
         {
-          "name": "Vertex-Gemini",
-          "label": "只有外审算是甲最薄的Gemini了",
-          "input_per_1m": 1,
-          "output_per_1m": 8,
-          "cache_per_1m": 0.1,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Vertex-Gemini-正价",
-          "label": "老实交钱的vertex正价",
-          "input_per_1m": 3.125,
-          "output_per_1m": 25,
-          "cache_per_1m": 0.3125,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Gemini-4-专用分组",
-          "label": "全Ultra，gemini4系列，比普通分组的稳定",
-          "input_per_1m": 0.625,
-          "output_per_1m": 5,
-          "cache_per_1m": 0.0625,
-          "cache_write_per_1m": null
+          "name": "薄甲系列",
+          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
+          "price_per_request": 0.015
         }
       ],
       "supported_endpoints": [
-        "gemini",
         "openai"
       ]
     },
     {
-      "name": "[按次]gemini-3.6-flash",
+      "name": "[按次]gemini-4-argon-enterprise",
       "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
@@ -251,14 +655,14 @@
       ]
     },
     {
-      "name": "[按次]Kimi-K2.7-Code",
-      "vendor": "Moonshot",
+      "name": "[按次]deepseek-v4-flash",
+      "vendor": "DeepSeek",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "按次大分组-注意embedding模型不是按次",
           "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
+          "price_per_request": 0.02
         }
       ],
       "supported_endpoints": [
@@ -266,22 +670,7 @@
       ]
     },
     {
-      "name": "[按次]Kimi-K2.6",
-      "vendor": "Moonshot",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.04
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3.6-flash",
+      "name": "gemini-3.7-flash",
       "vendor": "Google",
       "quota_type": "token",
       "groups": [
@@ -291,14 +680,6 @@
           "input_per_1m": 0.225,
           "output_per_1m": 1.125,
           "cache_per_1m": 0.0225,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Gemini-4-专用分组",
-          "label": "全Ultra，gemini4系列，比普通分组的稳定",
-          "input_per_1m": 0.375,
-          "output_per_1m": 1.875,
-          "cache_per_1m": 0.0375,
           "cache_write_per_1m": null
         },
         {
@@ -324,86 +705,102 @@
       ]
     },
     {
-      "name": "gpt-6.1-sol",
+      "name": "gpt-image-2.5",
       "vendor": "OpenAI",
-      "quota_type": "token",
+      "quota_type": "per_request",
       "groups": [
         {
-          "name": "GPT",
-          "label": "没有luna",
-          "input_per_1m": 6.75,
-          "output_per_1m": 13.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.02
         },
         {
-          "name": "GPT-官key",
-          "label": "超高缓-不卡不降智-(卡了是官方问题，已经是尊贵的官key了允许向openai官方哈气)-不许破限-检测到破限封号不退款！！",
-          "input_per_1m": 45,
-          "output_per_1m": 90,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.02
         }
       ],
       "supported_endpoints": [
+        "image-generation",
         "openai"
       ]
     },
     {
-      "name": "gpt-6.2-sol",
-      "vendor": "OpenAI",
-      "quota_type": "token",
+      "name": "[按次]gemini-2.5-flash-lite",
+      "vendor": "Google",
+      "quota_type": "per_request",
       "groups": [
         {
-          "name": "GPT",
-          "label": "没有luna",
-          "input_per_1m": 0.18,
-          "output_per_1m": 0.9,
-          "cache_per_1m": 0.009,
-          "cache_write_per_1m": 0.225
-        },
-        {
-          "name": "GPT-官key",
-          "label": "超高缓-不卡不降智-(卡了是官方问题，已经是尊贵的官key了允许向openai官方哈气)-不许破限-检测到破限封号不退款！！",
-          "input_per_1m": 1.2,
-          "output_per_1m": 6,
-          "cache_per_1m": 0.06,
-          "cache_write_per_1m": 1.5
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.02
         }
       ],
       "supported_endpoints": [
+        "gemini",
         "openai"
       ]
     },
     {
-      "name": "deepseek-fetch",
+      "name": "[按次]claude-sonnet-4-6",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按量]deepseek-v4-pro",
       "vendor": "DeepSeek",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "Search | ASR | TTS | OCR 专用分组",
-          "label": "DeepSeek Search / Fetch / OCR / ASR / TTS 专用。仅官方的1折",
-          "input_per_1m": 75,
-          "output_per_1m": 75,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "deepseek-tools-fetch"
-      ]
-    },
-    {
-      "name": "[按量]minimax-m4",
-      "vendor": "MiniMax",
       "quota_type": "token",
       "groups": [
         {
           "name": "国模",
           "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
-          "input_per_1m": 2.5,
-          "output_per_1m": 10,
+          "input_per_1m": 4.5,
+          "output_per_1m": 13.5,
           "cache_per_1m": 0.15,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]Qwen3.8-Flash",
+      "vendor": "阿里巴巴",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.02
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "FLUX.2-klein-9B",
+      "vendor": "Unknown",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "input_per_1m": 75,
+          "output_per_1m": 75,
+          "cache_per_1m": null,
           "cache_write_per_1m": null
         }
       ],
@@ -438,64 +835,26 @@
       ]
     },
     {
-      "name": "[24k]gpt-image-2.5-sunburst",
+      "name": "[按次]GLM-5.3",
+      "vendor": "智谱",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-image-2.6",
       "vendor": "OpenAI",
       "quota_type": "per_request",
       "groups": [
         {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.04
-        },
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.04
-        }
-      ],
-      "supported_endpoints": [
-        "image-generation",
-        "openai"
-      ]
-    },
-    {
-      "name": "z-image",
-      "vendor": "Unknown",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.04
-        }
-      ],
-      "supported_endpoints": [
-        "image-generation",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]claude-opus-5-5",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "grok-imagine-image-lite",
-      "vendor": "xAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
           "name": "生图",
           "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
           "price_per_request": 0.02
@@ -507,99 +866,19 @@
         }
       ],
       "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "qwen-image-2",
-      "vendor": "阿里巴巴",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.05
-        }
-      ],
-      "supported_endpoints": [
         "image-generation",
         "openai"
       ]
     },
     {
-      "name": "wan2-7-image",
-      "vendor": "Unknown",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[按量]mimo-v2.5",
-      "vendor": "Unknown",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "国模",
-          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
-          "input_per_1m": 0.5,
-          "output_per_1m": 1,
-          "cache_per_1m": 0.01,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]claude-haiku-5-5",
-      "vendor": "Anthropic",
+      "name": "[按次]Kimi-K2.6",
+      "vendor": "Moonshot",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "按次大分组-注意embedding模型不是按次",
           "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "qwen-image-3",
-      "vendor": "阿里巴巴",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "image-generation",
-        "openai"
-      ]
-    },
-    {
-      "name": "byte-plus-seedream-4",
-      "vendor": "Unknown",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.06
+          "price_per_request": 0.04
         }
       ],
       "supported_endpoints": [
@@ -607,72 +886,14 @@
       ]
     },
     {
-      "name": "[按次]MiniMax-M3",
-      "vendor": "MiniMax",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-opus-4-7",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "Kiro企业高智商高缓分组",
-          "label": "Kiro企业，高智商高缓存（酒馆不一定），满血小克下的最好替代。为避免纠纷，使用前请自测，使用前请自测，使用前请自测，测满意再用。",
-          "input_per_1m": 3,
-          "output_per_1m": 15,
-          "cache_per_1m": 0.3,
-          "cache_write_per_1m": 3.75
-        },
-        {
-          "name": "Vertex-Claude",
-          "label": "Vertex渠道claude和满血没区别",
-          "input_per_1m": 5,
-          "output_per_1m": 25,
-          "cache_per_1m": 0.5,
-          "cache_write_per_1m": 6.25
-        },
-        {
-          "name": "低价小克",
-          "label": "低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。",
-          "input_per_1m": 0.3,
-          "output_per_1m": 1.5,
-          "cache_per_1m": 0.03,
-          "cache_write_per_1m": 0.375
-        },
-        {
-          "name": "满血小克",
-          "label": "绝对满血不掺，随便测",
-          "input_per_1m": 7.5,
-          "output_per_1m": 37.5,
-          "cache_per_1m": 0.75,
-          "cache_write_per_1m": 9.375
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]gemini-4-neon",
+      "name": "[按次]gemini-4-argon-search-enterprise",
       "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "按次大分组-注意embedding模型不是按次",
           "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.08
+          "price_per_request": 0.06
         }
       ],
       "supported_endpoints": [
@@ -681,110 +902,16 @@
       ]
     },
     {
-      "name": "[按次]deepseek-v4-flash",
+      "name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次-低]claude-sonnet-4-6",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "grok-imagine-image-quality-20260403",
-      "vendor": "xAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.02
-        },
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]gemini-3.1-pro-preview",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.07
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-opus-4-5",
-      "vendor": "Anthropic",
       "quota_type": "token",
       "groups": [
         {
-          "name": "低价小克",
-          "label": "低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。",
-          "input_per_1m": 0.3,
-          "output_per_1m": 1.5,
-          "cache_per_1m": 0.03,
-          "cache_write_per_1m": 0.375
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-6-sol",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "GPT",
-          "label": "没有luna",
-          "input_per_1m": 6.75,
-          "output_per_1m": 13.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "GPT-官key",
-          "label": "超高缓-不卡不降智-(卡了是官方问题，已经是尊贵的官key了允许向openai官方哈气)-不许破限-检测到破限封号不退款！！",
-          "input_per_1m": 45,
-          "output_per_1m": 90,
-          "cache_per_1m": null,
+          "name": "薄甲系列",
+          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
+          "input_per_1m": 3,
+          "output_per_1m": 12,
+          "cache_per_1m": 0.06,
           "cache_write_per_1m": null
         }
       ],
@@ -793,56 +920,17 @@
       ]
     },
     {
-      "name": "[按次]grok-4.5",
-      "vendor": "xAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.04
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-fable-5-1",
+      "name": "[薄甲]claude-sonnet-4-6",
       "vendor": "Anthropic",
       "quota_type": "token",
       "groups": [
         {
-          "name": "低价小克",
-          "label": "低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。",
-          "input_per_1m": 0.6,
-          "output_per_1m": 3,
-          "cache_per_1m": 0.015,
-          "cache_write_per_1m": 0.75
-        },
-        {
-          "name": "满血小克",
-          "label": "绝对满血不掺，随便测",
-          "input_per_1m": 15,
-          "output_per_1m": 75,
-          "cache_per_1m": 0.375,
-          "cache_write_per_1m": 18.75
-        },
-        {
-          "name": "AWS",
-          "label": "AWS渠道claude",
-          "input_per_1m": 5,
-          "output_per_1m": 25,
-          "cache_per_1m": 0.125,
-          "cache_write_per_1m": 6.25
-        },
-        {
-          "name": "Vertex-Claude",
-          "label": "Vertex渠道claude和满血没区别",
-          "input_per_1m": 10,
-          "output_per_1m": 50,
-          "cache_per_1m": 0.25,
-          "cache_write_per_1m": 12.5
+          "name": "薄甲系列",
+          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
+          "input_per_1m": 1.5,
+          "output_per_1m": 7.5,
+          "cache_per_1m": 0.15,
+          "cache_write_per_1m": 1.875
         }
       ],
       "supported_endpoints": [
@@ -870,8 +958,367 @@
       ]
     },
     {
-      "name": "cf/qwen-embedding-0.6b",
+      "name": "[按次]Qwen3.7-Plus",
       "vendor": "阿里巴巴",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.02
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]grok-4.5",
+      "vendor": "xAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.04
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次-低]claude-opus-5",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.02
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-haiku-4-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "Vertex-Claude",
+          "label": "Vertex渠道claude和满血没区别",
+          "input_per_1m": 1,
+          "output_per_1m": 5,
+          "cache_per_1m": 0.1,
+          "cache_write_per_1m": 1.25
+        },
+        {
+          "name": "低价小克",
+          "label": "低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。",
+          "input_per_1m": 0.06,
+          "output_per_1m": 0.3,
+          "cache_per_1m": 0.006,
+          "cache_write_per_1m": 0.075
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-3.6-flash",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "Vertex-Gemini",
+          "label": "只有外审算是甲最薄的Gemini了",
+          "input_per_1m": 0.6,
+          "output_per_1m": 3,
+          "cache_per_1m": 0.06,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "Gemini-按量",
+          "label": "24小时稳定",
+          "input_per_1m": 0.225,
+          "output_per_1m": 1.125,
+          "cache_per_1m": 0.0225,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "Gemini-4-专用分组",
+          "label": "全Ultra，gemini4系列，比普通分组的稳定",
+          "input_per_1m": 0.375,
+          "output_per_1m": 1.875,
+          "cache_per_1m": 0.0375,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "Vertex-Gemini-正价",
+          "label": "老实交钱的vertex正价",
+          "input_per_1m": 1.875,
+          "output_per_1m": 9.375,
+          "cache_per_1m": 0.1875,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-opus-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "低价小克",
+          "label": "低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。",
+          "input_per_1m": 0.3,
+          "output_per_1m": 1.5,
+          "cache_per_1m": 0.03,
+          "cache_write_per_1m": 0.375
+        },
+        {
+          "name": "满血小克",
+          "label": "绝对满血不掺，随便测",
+          "input_per_1m": 7.5,
+          "output_per_1m": 37.5,
+          "cache_per_1m": 0.75,
+          "cache_write_per_1m": 9.375
+        },
+        {
+          "name": "Kiro企业高智商高缓分组",
+          "label": "Kiro企业，高智商高缓存（酒馆不一定），满血小克下的最好替代。为避免纠纷，使用前请��测，使用前请自测，使用前请自测，测满意再用。",
+          "input_per_1m": 3,
+          "output_per_1m": 15,
+          "cache_per_1m": 0.3,
+          "cache_write_per_1m": 3.75
+        },
+        {
+          "name": "Vertex-Claude",
+          "label": "Vertex渠道claude和满血没区别",
+          "input_per_1m": 5,
+          "output_per_1m": 25,
+          "cache_per_1m": 0.5,
+          "cache_write_per_1m": 6.25
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "juggernaut-flux-pro",
+      "vendor": "Unknown",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "image-generation",
+        "openai"
+      ]
+    },
+    {
+      "name": "cf/bge-large-en-v1.5",
+      "vendor": "Unknown",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "input_per_1m": 0.204,
+          "output_per_1m": 0.204,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "神奇分组-里面啥都有",
+          "label": "神奇分组-里面啥都有",
+          "input_per_1m": 0.204,
+          "output_per_1m": 0.204,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-opus-4-6",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "Kiro企业高智商高缓分组",
+          "label": "Kiro企业，高智商高缓存（酒馆不一定），满血小克下的最好替代。为避免纠纷，使用前请��测，使用前请自测，使用前请自测，测满意再用。",
+          "input_per_1m": 3,
+          "output_per_1m": 15,
+          "cache_per_1m": 0.3,
+          "cache_write_per_1m": 3.75
+        },
+        {
+          "name": "限时活动",
+          "label": "一直撞甲就来这里练练吧，新手村分组，此分组会经常刷新活动，所以请拉取模型列表",
+          "input_per_1m": 0.05,
+          "output_per_1m": 0.25,
+          "cache_per_1m": 0.005,
+          "cache_write_per_1m": 0.0625
+        },
+        {
+          "name": "Vertex-Claude",
+          "label": "Vertex渠道claude和满血没区别",
+          "input_per_1m": 5,
+          "output_per_1m": 25,
+          "cache_per_1m": 0.5,
+          "cache_write_per_1m": 6.25
+        },
+        {
+          "name": "AWS",
+          "label": "AWS渠道claude",
+          "input_per_1m": 2.5,
+          "output_per_1m": 12.5,
+          "cache_per_1m": 0.25,
+          "cache_write_per_1m": 3.125
+        },
+        {
+          "name": "低价小克",
+          "label": "低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。",
+          "input_per_1m": 0.3,
+          "output_per_1m": 1.5,
+          "cache_per_1m": 0.03,
+          "cache_write_per_1m": 0.375
+        },
+        {
+          "name": "满血小克",
+          "label": "绝对满血不掺，随便测",
+          "input_per_1m": 7.5,
+          "output_per_1m": 37.5,
+          "cache_per_1m": 0.75,
+          "cache_write_per_1m": 9.375
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-6-sol",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "GPT-官key",
+          "label": "超高缓-不卡不降智-(卡了是官方问题，已经是尊贵的官key了允许向openai官方哈气)-不许破限-检测到破限封号不退款！！",
+          "input_per_1m": 45,
+          "output_per_1m": 90,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "GPT",
+          "label": "没有luna",
+          "input_per_1m": 6.75,
+          "output_per_1m": 13.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按量]mimo-v2.6-flash",
+      "vendor": "Unknown",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "国模",
+          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
+          "input_per_1m": 0.5,
+          "output_per_1m": 1,
+          "cache_per_1m": 0.01,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按量]kimi-k3",
+      "vendor": "Moonshot",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "国模",
+          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
+          "input_per_1m": 10,
+          "output_per_1m": 50,
+          "cache_per_1m": 1,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-image-2.6-sunburst",
+      "vendor": "OpenAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.02
+        },
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.02
+        }
+      ],
+      "supported_endpoints": [
+        "image-generation",
+        "openai"
+      ]
+    },
+    {
+      "name": "z-image",
+      "vendor": "Unknown",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.04
+        }
+      ],
+      "supported_endpoints": [
+        "image-generation",
+        "openai"
+      ]
+    },
+    {
+      "name": "cf/bge-m3",
+      "vendor": "Unknown",
       "quota_type": "token",
       "groups": [
         {
@@ -914,60 +1361,19 @@
       ]
     },
     {
-      "name": "gemini-2.5-flash-image",
-      "vendor": "Google",
+      "name": "grok-imagine-image",
+      "vendor": "xAI",
       "quota_type": "per_request",
       "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.04
-        },
         {
           "name": "按次大分组-注意embedding模型不是按次",
           "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.04
-        }
-      ],
-      "supported_endpoints": [
-        "openai",
-        "image-generation",
-        "gemini"
-      ]
-    },
-    {
-      "name": "gpt-image-2.5-flare",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
+          "price_per_request": 0.02
+        },
         {
           "name": "生图",
           "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
           "price_per_request": 0.02
-        },
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "image-generation",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按量]mimo-v2.5-pro",
-      "vendor": "Unknown",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "国模",
-          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
-          "input_per_1m": 1.5,
-          "output_per_1m": 3,
-          "cache_per_1m": 0.0125,
-          "cache_write_per_1m": null
         }
       ],
       "supported_endpoints": [
@@ -975,148 +1381,17 @@
       ]
     },
     {
-      "name": "gpt-image-2.5",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.02
-        },
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "image-generation",
-        "openai"
-      ]
-    },
-    {
-      "name": "deepseek-search",
-      "vendor": "DeepSeek",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "Search | ASR | TTS | OCR 专用分组",
-          "label": "DeepSeek Search / Fetch / OCR / ASR / TTS 专用。仅官方的1折",
-          "input_per_1m": 75,
-          "output_per_1m": 75,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "deepseek-tools-search"
-      ]
-    },
-    {
-      "name": "[按量]kimi-k2.7-code",
-      "vendor": "Moonshot",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "国模",
-          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
-          "input_per_1m": 3.25,
-          "output_per_1m": 13.5,
-          "cache_per_1m": 0.65,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次-低]claude-opus-4-8",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]claude-opus-4-7",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按量]Minimax-M3",
-      "vendor": "MiniMax",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "国模",
-          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
-          "input_per_1m": 1.05,
-          "output_per_1m": 8.4,
-          "cache_per_1m": 0.21,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-opus-5",
+      "name": "claude-sonnet-4-5",
       "vendor": "Anthropic",
       "quota_type": "token",
       "groups": [
         {
           "name": "低价小克",
           "label": "低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。",
-          "input_per_1m": 0.3,
-          "output_per_1m": 1.5,
-          "cache_per_1m": 0.03,
-          "cache_write_per_1m": 0.375
-        },
-        {
-          "name": "满血小克",
-          "label": "绝对满血不掺，随便测",
-          "input_per_1m": 7.5,
-          "output_per_1m": 37.5,
-          "cache_per_1m": 0.75,
-          "cache_write_per_1m": 9.375
-        },
-        {
-          "name": "Kiro企业高智商高缓分组",
-          "label": "Kiro企业，高智商高缓存（酒馆不一定），满血小克下的最好替代。为避免纠纷，使用前请自测，使用前请自测，使用前请自测，测满意再用。",
-          "input_per_1m": 3,
-          "output_per_1m": 15,
-          "cache_per_1m": 0.3,
-          "cache_write_per_1m": 3.75
-        },
-        {
-          "name": "Vertex-Claude",
-          "label": "Vertex渠道claude和满血没区别",
-          "input_per_1m": 5,
-          "output_per_1m": 25,
-          "cache_per_1m": 0.5,
-          "cache_write_per_1m": 6.25
+          "input_per_1m": 0.18,
+          "output_per_1m": 0.9,
+          "cache_per_1m": 0.018,
+          "cache_write_per_1m": 0.225
         }
       ],
       "supported_endpoints": [
@@ -1125,7 +1400,121 @@
       ]
     },
     {
-      "name": "deepseek-asr",
+      "name": "grok-4.6",
+      "vendor": "xAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "Grok-按量",
+          "label": "Grok Ultra满血版",
+          "input_per_1m": 0.4,
+          "output_per_1m": 1.2,
+          "cache_per_1m": 0.1,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-3.8-flash",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "Vertex-Gemini-正价",
+          "label": "老实交钱的vertex正价",
+          "input_per_1m": 1.875,
+          "output_per_1m": 9.375,
+          "cache_per_1m": 0.1875,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "Vertex-Gemini",
+          "label": "只有外审算是甲最薄的Gemini了",
+          "input_per_1m": 0.6,
+          "output_per_1m": 3,
+          "cache_per_1m": 0.06,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "Gemini-按量",
+          "label": "24小时稳定",
+          "input_per_1m": 0.225,
+          "output_per_1m": 1.125,
+          "cache_per_1m": 0.0225,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "Gemini-4-专用分组",
+          "label": "全Ultra，gemini4系列，比普通分组的稳定",
+          "input_per_1m": 0.375,
+          "output_per_1m": 1.875,
+          "cache_per_1m": 0.0375,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-4-carbon",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "Vertex-Gemini-正价",
+          "label": "老实交钱的vertex正价",
+          "input_per_1m": 10,
+          "output_per_1m": 50,
+          "cache_per_1m": 0.5,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "Gemini-4-专用分组",
+          "label": "全Ultra，gemini4系列，比普通分组的稳定",
+          "input_per_1m": 2,
+          "output_per_1m": 10,
+          "cache_per_1m": 0.1,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "Vertex-Gemini",
+          "label": "只有外审算是甲最薄的Gemini了",
+          "input_per_1m": 3.2,
+          "output_per_1m": 16,
+          "cache_per_1m": 0.16,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按量]deepseek-v4.1-flash",
+      "vendor": "DeepSeek",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "国模",
+          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
+          "input_per_1m": 1,
+          "output_per_1m": 4,
+          "cache_per_1m": 0.02,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "deepseek-ocr",
       "vendor": "DeepSeek",
       "quota_type": "token",
       "groups": [
@@ -1143,7 +1532,22 @@
       ]
     },
     {
-      "name": "[按量]deepseek-v4-pro",
+      "name": "wan2-7-image-pro",
+      "vendor": "Unknown",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.09
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按量]deepseek-v4-pro-0813",
       "vendor": "DeepSeek",
       "quota_type": "token",
       "groups": [
@@ -1161,154 +1565,48 @@
       ]
     },
     {
-      "name": "grok-imagine-image-2026-03-02",
-      "vendor": "xAI",
+      "name": "qwen-image-3",
+      "vendor": "阿里巴巴",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "生图",
           "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.02
-        },
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
+          "price_per_request": 0.06
         }
       ],
       "supported_endpoints": [
+        "image-generation",
         "openai"
       ]
     },
     {
-      "name": "claude-haiku-5-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "满血小克",
-          "label": "绝对满血不掺，随便测",
-          "input_per_1m": 112.5,
-          "output_per_1m": 112.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Kiro企业高智商高缓分组",
-          "label": "Kiro企业，高智商高缓存（酒馆不一定），满血小克下的最好替代。为避免纠纷，使用前请自测，使用前请自测，使用前请自测，测满意再用。",
-          "input_per_1m": 45,
-          "output_per_1m": 45,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "AWS",
-          "label": "AWS渠道claude",
-          "input_per_1m": 37.5,
-          "output_per_1m": 37.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Vertex-Claude",
-          "label": "Vertex渠道claude和满血没区别",
-          "input_per_1m": 75,
-          "output_per_1m": 75,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]deepseek-v4.1-flash",
-      "vendor": "DeepSeek",
+      "name": "[按次]gemini-2.5-pro-enterprise",
+      "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "按次大分组-注意embedding模型不是按次",
           "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
+          "price_per_request": 0.06
         }
       ],
       "supported_endpoints": [
+        "gemini",
         "openai"
       ]
     },
     {
-      "name": "grok-4.5",
-      "vendor": "xAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "Grok-按量",
-          "label": "Grok Ultra满血版",
-          "input_per_1m": 0.4,
-          "output_per_1m": 1.2,
-          "cache_per_1m": 0.06,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "限时活动",
-          "label": "一直撞甲就来这里练练吧，新手村分组，此分组会经常刷新活动，所以请拉取模型列表",
-          "input_per_1m": 0.12,
-          "output_per_1m": 0.36,
-          "cache_per_1m": 0.018,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai",
-        "openai-response"
-      ]
-    },
-    {
-      "name": "deepseek-tts",
-      "vendor": "DeepSeek",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "Search | ASR | TTS | OCR 专用分组",
-          "label": "DeepSeek Search / Fetch / OCR / ASR / TTS 专用。仅官方的1折",
-          "input_per_1m": 75,
-          "output_per_1m": 75,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[🍮仓鼠]gemini-3.8-flash",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "薄甲系列",
-          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
-          "price_per_request": 0.025
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3.1-pro",
+      "name": "gemini-3.1-pro-preview",
       "vendor": "Google",
       "quota_type": "token",
       "groups": [
         {
-          "name": "Vertex-Gemini",
-          "label": "只有外审算是甲最薄的Gemini了",
-          "input_per_1m": 1.6,
-          "output_per_1m": 9.6,
-          "cache_per_1m": 0.16,
+          "name": "Gemini-4-专用分组",
+          "label": "全Ultra，gemini4系列，比普通分组的稳定",
+          "input_per_1m": 1,
+          "output_per_1m": 6,
+          "cache_per_1m": 0.1,
           "cache_write_per_1m": null
         },
         {
@@ -1322,6 +1620,39 @@
       ],
       "supported_endpoints": [
         "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "[薄甲]deepseek-v4.1-flash",
+      "vendor": "DeepSeek",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "薄甲系列",
+          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
+          "input_per_1m": 0.8,
+          "output_per_1m": 3.2,
+          "cache_per_1m": 0.016,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]deepseek-v4-pro",
+      "vendor": "DeepSeek",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.03
+        }
+      ],
+      "supported_endpoints": [
         "openai"
       ]
     },
@@ -1361,176 +1692,69 @@
       ]
     },
     {
-      "name": "[薄甲]claude-opus-4-7",
-      "vendor": "Anthropic",
+      "name": "gemini-2.5-flash-lite",
+      "vendor": "Google",
       "quota_type": "token",
       "groups": [
         {
-          "name": "薄甲系列",
-          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
-          "input_per_1m": 2.5,
-          "output_per_1m": 12.5,
-          "cache_per_1m": 0.25,
-          "cache_write_per_1m": 3.125
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]gemini-4-argon-search-enterprise",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]gemini-4-hydrogen-enterprise",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]gemini-4-hydrogen",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "[薄甲]deepseek-v4.1-flash-1017",
-      "vendor": "DeepSeek",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "薄甲系列",
-          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
-          "input_per_1m": 1.2,
-          "output_per_1m": 4.8,
-          "cache_per_1m": 0.024,
+          "name": "Gemini-按量",
+          "label": "24小时稳定",
+          "input_per_1m": 0.03,
+          "output_per_1m": 0.12,
+          "cache_per_1m": 0.03,
           "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "qwen-image-max",
-      "vendor": "阿里巴巴",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.09
-        }
-      ],
-      "supported_endpoints": [
-        "image-generation",
-        "openai"
-      ]
-    },
-    {
-      "name": "[薄甲]claude-opus-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "薄甲系列",
-          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
-          "input_per_1m": 2.5,
-          "output_per_1m": 12.5,
-          "cache_per_1m": 0.25,
-          "cache_write_per_1m": 3.125
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]GLM-5.3",
-      "vendor": "智谱",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[24k]gpt-image-2",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.04
         },
         {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.04
-        }
-      ],
-      "supported_endpoints": [
-        "image-generation",
-        "openai"
-      ]
-    },
-    {
-      "name": "FLUX.2-klein-9B",
-      "vendor": "Unknown",
-      "quota_type": "token",
-      "groups": [
+          "name": "Vertex-Gemini",
+          "label": "只有外审算是甲最薄的Gemini了",
+          "input_per_1m": 0.08,
+          "output_per_1m": 0.32,
+          "cache_per_1m": 0.08,
+          "cache_write_per_1m": null
+        },
         {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "input_per_1m": 75,
-          "output_per_1m": 75,
-          "cache_per_1m": null,
+          "name": "Vertex-Gemini-正价",
+          "label": "老实交钱的vertex正价",
+          "input_per_1m": 0.25,
+          "output_per_1m": 1,
+          "cache_per_1m": 0.25,
           "cache_write_per_1m": null
         }
       ],
       "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次-低]claude-haiku-4-5-20251001",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.02
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]claude-opus-4-8",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
         "openai"
       ]
     },
@@ -1562,14 +1786,6 @@
           "output_per_1m": 2,
           "cache_per_1m": 0.024,
           "cache_write_per_1m": null
-        },
-        {
-          "name": "Gemini-4-专用分组",
-          "label": "全Ultra，gemini4系列，比普通分组的稳定",
-          "input_per_1m": 0.15,
-          "output_per_1m": 1.25,
-          "cache_per_1m": 0.015,
-          "cache_write_per_1m": null
         }
       ],
       "supported_endpoints": [
@@ -1578,26 +1794,8 @@
       ]
     },
     {
-      "name": "[按量]deepseek-v4-pro-0813",
-      "vendor": "DeepSeek",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "国模",
-          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
-          "input_per_1m": 4.5,
-          "output_per_1m": 13.5,
-          "cache_per_1m": 0.15,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-image-2.5-sunburst",
-      "vendor": "OpenAI",
+      "name": "grok-imagine-image-lite",
+      "vendor": "xAI",
       "quota_type": "per_request",
       "groups": [
         {
@@ -1612,13 +1810,84 @@
         }
       ],
       "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按量]Minimax-M3",
+      "vendor": "MiniMax",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "国模",
+          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
+          "input_per_1m": 1.05,
+          "output_per_1m": 8.4,
+          "cache_per_1m": 0.21,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按量]glm-5.3-flash",
+      "vendor": "智谱",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "国模",
+          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
+          "input_per_1m": 0.4,
+          "output_per_1m": 1.4,
+          "cache_per_1m": 0.115,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "openart-photorealistic",
+      "vendor": "Unknown",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[24k]gpt-image-2.5-sunburst",
+      "vendor": "OpenAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.04
+        },
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.04
+        }
+      ],
+      "supported_endpoints": [
         "image-generation",
         "openai"
       ]
     },
     {
-      "name": "qwen-image-3-pro",
-      "vendor": "阿里巴巴",
+      "name": "byte-plus-seedream-5-pro",
+      "vendor": "Unknown",
       "quota_type": "per_request",
       "groups": [
         {
@@ -1628,13 +1897,12 @@
         }
       ],
       "supported_endpoints": [
-        "image-generation",
         "openai"
       ]
     },
     {
-      "name": "[按次]GLM-5.1",
-      "vendor": "智谱",
+      "name": "[按次]gemini-3.7-flash",
+      "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
         {
@@ -1644,81 +1912,37 @@
         }
       ],
       "supported_endpoints": [
+        "gemini",
         "openai"
       ]
     },
     {
-      "name": "cf/bge-large-en-v1.5",
-      "vendor": "Unknown",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "神奇分组-里面啥都有",
-          "label": "神奇分组-里面啥都有",
-          "input_per_1m": 0.204,
-          "output_per_1m": 0.204,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "input_per_1m": 0.204,
-          "output_per_1m": 0.204,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "deepseek-v4.1-flash-uncensored",
-      "vendor": "DeepSeek",
+      "name": "[薄甲]claude-sonnet-5-5",
+      "vendor": "Anthropic",
       "quota_type": "token",
       "groups": [
         {
           "name": "薄甲系列",
           "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
-          "input_per_1m": 3,
-          "output_per_1m": 12,
-          "cache_per_1m": 0.06,
-          "cache_write_per_1m": null
+          "input_per_1m": 1,
+          "output_per_1m": 5,
+          "cache_per_1m": 0.05,
+          "cache_write_per_1m": 1.25
         }
       ],
       "supported_endpoints": [
+        "anthropic",
         "openai"
       ]
     },
     {
-      "name": "grok-imagine-image",
-      "vendor": "xAI",
+      "name": "agnes-image-2.1-flash",
+      "vendor": "Unknown",
       "quota_type": "per_request",
       "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
-        },
         {
           "name": "生图",
           "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]grok-4.6",
-      "vendor": "xAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
           "price_per_request": 0.04
         }
       ],
@@ -1727,46 +1951,18 @@
       ]
     },
     {
-      "name": "FLUX.2-klein-4B",
-      "vendor": "Unknown",
-      "quota_type": "token",
+      "name": "[按次]claude-haiku-5-5",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
       "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "input_per_1m": 75,
-          "output_per_1m": 75,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "cf/bge-small-en-v1.5",
-      "vendor": "Unknown",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "神奇分组-里面啥都有",
-          "label": "神奇分组-里面啥都有",
-          "input_per_1m": 0.02,
-          "output_per_1m": 0.02,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
         {
           "name": "按次大分组-注意embedding模型不是按次",
           "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "input_per_1m": 0.02,
-          "output_per_1m": 0.02,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
+          "price_per_request": 0.06
         }
       ],
       "supported_endpoints": [
+        "anthropic",
         "openai"
       ]
     },
@@ -1787,20 +1983,164 @@
       ]
     },
     {
-      "name": "[按量]deepseek-v4-flash-0731",
-      "vendor": "DeepSeek",
+      "name": "[按次-低]claude-opus-4-6",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.02
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按量]glm-5.1",
+      "vendor": "智谱",
       "quota_type": "token",
       "groups": [
         {
           "name": "国模",
           "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
-          "input_per_1m": 1.5,
-          "output_per_1m": 4.5,
-          "cache_per_1m": 0.05,
+          "input_per_1m": 4,
+          "output_per_1m": 14,
+          "cache_per_1m": 1,
           "cache_write_per_1m": null
         }
       ],
       "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "deepseek-v4-1-flash-1017-uncensored",
+      "vendor": "DeepSeek",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "薄甲系列",
+          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
+          "input_per_1m": 3,
+          "output_per_1m": 12,
+          "cache_per_1m": 0.06,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次-低]claude-opus-4-8",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.02
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "grok-imagine-image-quality-20260403",
+      "vendor": "xAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.02
+        },
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.02
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-6.2-astra",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "GPT",
+          "label": "没有luna",
+          "input_per_1m": 0.72,
+          "output_per_1m": 3.6,
+          "cache_per_1m": 0.036,
+          "cache_write_per_1m": 0.9
+        },
+        {
+          "name": "GPT-官key",
+          "label": "超高缓-不卡不降智-(卡了是官方问题，已经是尊贵的官key了允许向openai官方哈气)-不许破限-检测到破限封号不退款！！",
+          "input_per_1m": 4.8,
+          "output_per_1m": 24,
+          "cache_per_1m": 0.24,
+          "cache_write_per_1m": 6
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "qwen-image-2",
+      "vendor": "阿里巴巴",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.05
+        }
+      ],
+      "supported_endpoints": [
+        "image-generation",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]gemini-3.6-flash",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]claude-sonnet-5-5",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
         "openai"
       ]
     },
@@ -1840,6 +2180,499 @@
       ]
     },
     {
+      "name": "byte-plus-seedream-4-5",
+      "vendor": "Unknown",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.07
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]gemini-4-carbon-search-enterprise",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]gemini-3.5-flash-lite",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.03
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "FLUX.2-klein-4B",
+      "vendor": "Unknown",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "input_per_1m": 75,
+          "output_per_1m": 75,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "cf/embeddinggemma-300m",
+      "vendor": "Unknown",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "神奇分组-里面啥都有",
+          "label": "神奇分组-里面啥都有",
+          "input_per_1m": 0.015,
+          "output_per_1m": 0.015,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "input_per_1m": 0.015,
+          "output_per_1m": 0.015,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[24k]gpt-image-2.5",
+      "vendor": "OpenAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.04
+        },
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.04
+        }
+      ],
+      "supported_endpoints": [
+        "image-generation",
+        "openai"
+      ]
+    },
+    {
+      "name": "juggernaut-xl",
+      "vendor": "Unknown",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]gemini-3.1-flash-lite-preview",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.03
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "cf/qwen-embedding-0.6b",
+      "vendor": "阿里巴巴",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "神奇分组-里面啥都有",
+          "label": "神奇分组-里面啥都有",
+          "input_per_1m": 0.012,
+          "output_per_1m": 0.012,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "input_per_1m": 0.012,
+          "output_per_1m": 0.012,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]claude-opus-4-7",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]claude-opus-5-5",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]claude-opus-4-6",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "deepseek-fetch",
+      "vendor": "DeepSeek",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "Search | ASR | TTS | OCR 专用分组",
+          "label": "DeepSeek Search / Fetch / OCR / ASR / TTS 专用。仅官方的1折",
+          "input_per_1m": 75,
+          "output_per_1m": 75,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "deepseek-tools-fetch"
+      ]
+    },
+    {
+      "name": "[按次-低]claude-sonnet-5",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.02
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "grok-4.5",
+      "vendor": "xAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "Grok-按量",
+          "label": "Grok Ultra满血版",
+          "input_per_1m": 0.4,
+          "output_per_1m": 1.2,
+          "cache_per_1m": 0.06,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]gemini-4-hydrogen",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]GLM-5.3-flash",
+      "vendor": "智谱",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "byte-plus-seedream-4",
+      "vendor": "Unknown",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-2.5-flash-image",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.04
+        },
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.04
+        }
+      ],
+      "supported_endpoints": [
+        "openai",
+        "image-generation",
+        "gemini"
+      ]
+    },
+    {
+      "name": "claude-sonnet-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "低价小克",
+          "label": "低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。",
+          "input_per_1m": 0.12,
+          "output_per_1m": 0.6,
+          "cache_per_1m": 0.012,
+          "cache_write_per_1m": 0.15
+        },
+        {
+          "name": "Kiro企业高智商高缓分组",
+          "label": "Kiro企业，高智商高缓存（酒馆不一定），满血小克下的最好替代。为避免纠纷，使用前请��测，使用前请自测，使用前请自测，测满意再用。",
+          "input_per_1m": 1.2,
+          "output_per_1m": 6,
+          "cache_per_1m": 0.12,
+          "cache_write_per_1m": 1.5
+        },
+        {
+          "name": "满血小克",
+          "label": "绝对满血不掺，随便测",
+          "input_per_1m": 3,
+          "output_per_1m": 15,
+          "cache_per_1m": 0.3,
+          "cache_write_per_1m": 3.75
+        },
+        {
+          "name": "Vertex-Claude",
+          "label": "Vertex渠道claude和满血没区别",
+          "input_per_1m": 2,
+          "output_per_1m": 10,
+          "cache_per_1m": 0.2,
+          "cache_write_per_1m": 2.5
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "wan2-7-image",
+      "vendor": "Unknown",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按量]deepseek-v3.1",
+      "vendor": "DeepSeek",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "国模",
+          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
+          "input_per_1m": 2,
+          "output_per_1m": 6,
+          "cache_per_1m": 0.25,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-opus-4-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "低价小克",
+          "label": "低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。",
+          "input_per_1m": 0.3,
+          "output_per_1m": 1.5,
+          "cache_per_1m": 0.03,
+          "cache_write_per_1m": 0.375
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "byte-plus-seedream-5-lite",
+      "vendor": "Unknown",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.04
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]deepseek-v4.1-flash",
+      "vendor": "DeepSeek",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.02
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]MiniMax-M3",
+      "vendor": "MiniMax",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.02
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]gemini-4-hydrogen-search-enterprise",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
       "name": "[24k]gpt-image-2.5-flare",
       "vendor": "OpenAI",
       "quota_type": "per_request",
@@ -1861,14 +2694,84 @@
       ]
     },
     {
-      "name": "flux-pro-v1.1",
-      "vendor": "Unknown",
+      "name": "deepseek-asr",
+      "vendor": "DeepSeek",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "Search | ASR | TTS | OCR 专用分组",
+          "label": "DeepSeek Search / Fetch / OCR / ASR / TTS 专用。仅官方的1折",
+          "input_per_1m": 75,
+          "output_per_1m": 75,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]MiniMax-M2.7",
+      "vendor": "MiniMax",
       "quota_type": "per_request",
       "groups": [
         {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.02
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]gemini-3.1-pro-preview-enterprise",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次-低]claude-sonnet-4-6",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.02
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "[24k]gpt-image-2",
+      "vendor": "OpenAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.04
+        },
+        {
           "name": "生图",
           "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.06
+          "price_per_request": 0.04
         }
       ],
       "supported_endpoints": [
@@ -1877,21 +2780,516 @@
       ]
     },
     {
-      "name": "[按量]deepseek-v4.1-flash",
-      "vendor": "DeepSeek",
+      "name": "gpt-image-2.5-sunburst",
+      "vendor": "OpenAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.02
+        },
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.02
+        }
+      ],
+      "supported_endpoints": [
+        "image-generation",
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-6.2-sol",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "GPT",
+          "label": "没有luna",
+          "input_per_1m": 0.18,
+          "output_per_1m": 0.9,
+          "cache_per_1m": 0.009,
+          "cache_write_per_1m": 0.225
+        },
+        {
+          "name": "GPT-官key",
+          "label": "超高缓-不卡不降智-(卡了是官方问题，已经是尊贵的官key了允许向openai官方哈气)-不许破限-检测到破限封号不退款！！",
+          "input_per_1m": 1.2,
+          "output_per_1m": 6,
+          "cache_per_1m": 0.06,
+          "cache_write_per_1m": 1.5
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[薄甲]claude-opus-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "薄甲系列",
+          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
+          "input_per_1m": 2.5,
+          "output_per_1m": 12.5,
+          "cache_per_1m": 0.25,
+          "cache_write_per_1m": 3.125
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "[薄甲]claude-opus-4-6",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "薄甲系列",
+          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
+          "input_per_1m": 2.5,
+          "output_per_1m": 12.5,
+          "cache_per_1m": 0.25,
+          "cache_write_per_1m": 3.125
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按量]kimi-k3.1-pro",
+      "vendor": "Moonshot",
       "quota_type": "token",
       "groups": [
         {
           "name": "国模",
           "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
-          "input_per_1m": 1,
-          "output_per_1m": 4,
-          "cache_per_1m": 0.02,
+          "input_per_1m": 6.5,
+          "output_per_1m": 34,
+          "cache_per_1m": 0.65,
+          "cache_write_per_1m": 6.5
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[薄甲]deepseek-v4.1-flash-1017",
+      "vendor": "DeepSeek",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "薄甲系列",
+          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
+          "input_per_1m": 1.2,
+          "output_per_1m": 4.8,
+          "cache_per_1m": 0.024,
           "cache_write_per_1m": null
         }
       ],
       "supported_endpoints": [
         "openai"
+      ]
+    },
+    {
+      "name": "gemini-3.5-flash",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "Gemini-按量",
+          "label": "24小时稳定",
+          "input_per_1m": 0.225,
+          "output_per_1m": 1.125,
+          "cache_per_1m": 0.0225,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "Vertex-Gemini-正价",
+          "label": "老实交钱的vertex正价",
+          "input_per_1m": 1.875,
+          "output_per_1m": 9.375,
+          "cache_per_1m": 0.1875,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "Vertex-Gemini",
+          "label": "只有外审算是甲最薄的Gemini了",
+          "input_per_1m": 0.6,
+          "output_per_1m": 3,
+          "cache_per_1m": 0.06,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "[薄甲]claude-opus-4-7",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "薄甲系列",
+          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
+          "input_per_1m": 2.5,
+          "output_per_1m": 12.5,
+          "cache_per_1m": 0.25,
+          "cache_write_per_1m": 3.125
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "[薄甲]claude-opus-5-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "薄甲系列",
+          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
+          "input_per_1m": 2,
+          "output_per_1m": 10,
+          "cache_per_1m": 0.1,
+          "cache_write_per_1m": 2.5
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-image-2.6-flare",
+      "vendor": "OpenAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.02
+        },
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.02
+        }
+      ],
+      "supported_endpoints": [
+        "image-generation",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按量]glm-5.2",
+      "vendor": "智谱",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "国模",
+          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
+          "input_per_1m": 4,
+          "output_per_1m": 14,
+          "cache_per_1m": 1,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "qwen-image-max",
+      "vendor": "阿里巴巴",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.09
+        }
+      ],
+      "supported_endpoints": [
+        "image-generation",
+        "openai"
+      ]
+    },
+    {
+      "name": "deepseek-search",
+      "vendor": "DeepSeek",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "Search | ASR | TTS | OCR 专用分组",
+          "label": "DeepSeek Search / Fetch / OCR / ASR / TTS 专用。仅官方的1折",
+          "input_per_1m": 75,
+          "output_per_1m": 75,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "deepseek-tools-search"
+      ]
+    },
+    {
+      "name": "[按次]GLM-5.1",
+      "vendor": "智谱",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "grok-4.7",
+      "vendor": "xAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "Grok-按量",
+          "label": "Grok Ultra满血版",
+          "input_per_1m": 0.4,
+          "output_per_1m": 1.2,
+          "cache_per_1m": 0.1,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-opus-4-7",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "低价小克",
+          "label": "低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。",
+          "input_per_1m": 0.3,
+          "output_per_1m": 1.5,
+          "cache_per_1m": 0.03,
+          "cache_write_per_1m": 0.375
+        },
+        {
+          "name": "满血小克",
+          "label": "绝对满血不掺，随便测",
+          "input_per_1m": 7.5,
+          "output_per_1m": 37.5,
+          "cache_per_1m": 0.75,
+          "cache_write_per_1m": 9.375
+        },
+        {
+          "name": "Kiro企业高智商高缓分组",
+          "label": "Kiro企业，高智商高缓存（酒馆不一定），满血小克下的最好替代。为避免纠纷，使用前请��测，使用前请自测，使用前请自测，测满意再用。",
+          "input_per_1m": 3,
+          "output_per_1m": 15,
+          "cache_per_1m": 0.3,
+          "cache_write_per_1m": 3.75
+        },
+        {
+          "name": "限时活动",
+          "label": "一直撞甲就来这里练练吧，新手村分组，此分组会经常刷新活动，所以请拉取模型列表",
+          "input_per_1m": 0.05,
+          "output_per_1m": 0.25,
+          "cache_per_1m": 0.005,
+          "cache_write_per_1m": 0.0625
+        },
+        {
+          "name": "Vertex-Claude",
+          "label": "Vertex渠道claude和满血没区别",
+          "input_per_1m": 5,
+          "output_per_1m": 25,
+          "cache_per_1m": 0.5,
+          "cache_write_per_1m": 6.25
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-sonnet-5-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "Kiro企业高智商高缓分组",
+          "label": "Kiro企业，高智商高缓存（酒馆不一定），满血小克下的最好替代。为避免纠纷，使用前请��测，使用前请自测，使用前请自测，测满意再用。",
+          "input_per_1m": 1.2,
+          "output_per_1m": 6,
+          "cache_per_1m": 0.06,
+          "cache_write_per_1m": 1.5
+        },
+        {
+          "name": "Kiro企业高智商分组",
+          "label": "目前为反重力claude，懒得改分组名了，为避免纠纷，使用前请自测，使用前请自测，使用前请自测，测满意再用。",
+          "input_per_1m": 0.32,
+          "output_per_1m": 1.6,
+          "cache_per_1m": 0.016,
+          "cache_write_per_1m": 0.4
+        },
+        {
+          "name": "低价小克",
+          "label": "低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。",
+          "input_per_1m": 0.12,
+          "output_per_1m": 0.6,
+          "cache_per_1m": 0.006,
+          "cache_write_per_1m": 0.15
+        },
+        {
+          "name": "Vertex-Claude",
+          "label": "Vertex渠道claude和满血没区别",
+          "input_per_1m": 2,
+          "output_per_1m": 10,
+          "cache_per_1m": 0.1,
+          "cache_write_per_1m": 2.5
+        },
+        {
+          "name": "满血小克",
+          "label": "绝对满血不掺，随便测",
+          "input_per_1m": 3,
+          "output_per_1m": 15,
+          "cache_per_1m": 0.15,
+          "cache_write_per_1m": 3.75
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-2.5-flash",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "Gemini-按量",
+          "label": "24小时稳定",
+          "input_per_1m": 0.3,
+          "output_per_1m": 0.75,
+          "cache_per_1m": 0.009,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "Vertex-Gemini-正价",
+          "label": "老实交钱的vertex正价",
+          "input_per_1m": 2.5,
+          "output_per_1m": 6.25,
+          "cache_per_1m": 0.075,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "Vertex-Gemini",
+          "label": "只有外审算是甲最薄的Gemini了",
+          "input_per_1m": 0.8,
+          "output_per_1m": 2,
+          "cache_per_1m": 0.024,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "[24k]gpt-image-2.6",
+      "vendor": "OpenAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.04
+        },
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.04
+        }
+      ],
+      "supported_endpoints": [
+        "image-generation",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按量]minimax-m4",
+      "vendor": "MiniMax",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "国模",
+          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
+          "input_per_1m": 2.5,
+          "output_per_1m": 10,
+          "cache_per_1m": 0.15,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]grok-4.6",
+      "vendor": "xAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.04
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-3.1-flash-lite-image",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.04
+        },
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.04
+        }
+      ],
+      "supported_endpoints": [
+        "openai",
+        "image-generation",
+        "gemini"
       ]
     },
     {
@@ -1922,7 +3320,27 @@
       ]
     },
     {
-      "name": "[24k]gpt-image-2.5",
+      "name": "grok-imagine-image-2.0",
+      "vendor": "xAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.02
+        },
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.02
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[24k]gpt-image-2.6-sunburst",
       "vendor": "OpenAI",
       "quota_type": "per_request",
       "groups": [
@@ -1943,16 +3361,75 @@
       ]
     },
     {
-      "name": "[按量]mimo-v2.6-flash",
+      "name": "[按次]gemini-3.1-flash-lite",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "[薄甲]claude-fable-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "薄甲系列",
+          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
+          "input_per_1m": 5,
+          "output_per_1m": 25,
+          "cache_per_1m": 0.5,
+          "cache_write_per_1m": 6.25
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]claude-sonnet-5",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "cf/bge-small-en-v1.5",
       "vendor": "Unknown",
       "quota_type": "token",
       "groups": [
         {
-          "name": "国模",
-          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
-          "input_per_1m": 0.5,
-          "output_per_1m": 1,
-          "cache_per_1m": 0.01,
+          "name": "神奇分组-里面啥都有",
+          "label": "神奇分组-里面啥都有",
+          "input_per_1m": 0.02,
+          "output_per_1m": 0.02,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "input_per_1m": 0.02,
+          "output_per_1m": 0.02,
+          "cache_per_1m": null,
           "cache_write_per_1m": null
         }
       ],
@@ -1961,7 +3438,167 @@
       ]
     },
     {
-      "name": "dynavision-xl",
+      "name": "gemini-3-flash",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "Gemini-按量",
+          "label": "24小时稳定",
+          "input_per_1m": 0.15,
+          "output_per_1m": 0.9,
+          "cache_per_1m": 0.015,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-opus-4-8",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "低价小克",
+          "label": "低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。",
+          "input_per_1m": 0.3,
+          "output_per_1m": 1.5,
+          "cache_per_1m": 0.03,
+          "cache_write_per_1m": 0.375
+        },
+        {
+          "name": "满血小克",
+          "label": "绝对满血不掺，随便测",
+          "input_per_1m": 7.5,
+          "output_per_1m": 37.5,
+          "cache_per_1m": 0.75,
+          "cache_write_per_1m": 9.375
+        },
+        {
+          "name": "Kiro企业高智商高缓分组",
+          "label": "Kiro企业，高智商高缓存（酒馆不一定），满血小克下的最好替代。为避免纠纷，使用前请��测，使用前请自测，使用前请自测，测满意再用。",
+          "input_per_1m": 3,
+          "output_per_1m": 15,
+          "cache_per_1m": 0.3,
+          "cache_write_per_1m": 3.75
+        },
+        {
+          "name": "限时活动",
+          "label": "一直撞甲就来这里练练吧，新手村分组，此分组会经常刷新活动，所以请拉取模型列表",
+          "input_per_1m": 0.05,
+          "output_per_1m": 0.25,
+          "cache_per_1m": 0.005,
+          "cache_write_per_1m": 0.0625
+        },
+        {
+          "name": "Vertex-Claude",
+          "label": "Vertex渠道claude和满血没区别",
+          "input_per_1m": 5,
+          "output_per_1m": 25,
+          "cache_per_1m": 0.5,
+          "cache_write_per_1m": 6.25
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]gemini-4-argon",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-5.6-sol",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "GPT",
+          "label": "没有luna",
+          "input_per_1m": 0.45,
+          "output_per_1m": 2.7,
+          "cache_per_1m": 0.045,
+          "cache_write_per_1m": 0.5625
+        },
+        {
+          "name": "GPT-官key",
+          "label": "超高缓-不卡不降智-(卡了是官方问题，已经是尊贵的官key了允许向openai官方哈气)-不许破限-检测到破限封号不退款！！",
+          "input_per_1m": 3,
+          "output_per_1m": 18,
+          "cache_per_1m": 0.3,
+          "cache_write_per_1m": 3.75
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]claude-opus-5",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "qwen-image-plus",
+      "vendor": "阿里巴巴",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.05
+        }
+      ],
+      "supported_endpoints": [
+        "image-generation",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]gemini-3.1-pro",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "wai-ani-nsfw-ponyxl",
       "vendor": "Unknown",
       "quota_type": "per_request",
       "groups": [
@@ -2002,229 +3639,7 @@
       ]
     },
     {
-      "name": "deepseek-ocr",
-      "vendor": "DeepSeek",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "Search | ASR | TTS | OCR 专用分组",
-          "label": "DeepSeek Search / Fetch / OCR / ASR / TTS 专用。仅官方的1折",
-          "input_per_1m": 75,
-          "output_per_1m": 75,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3.1-flash-lite-preview",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "Vertex-Gemini-正价",
-          "label": "老实交钱的vertex正价",
-          "input_per_1m": 0.625,
-          "output_per_1m": 3.75,
-          "cache_per_1m": 0.0625,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按量]glm-5.3",
-      "vendor": "智谱",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "国模",
-          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
-          "input_per_1m": 4,
-          "output_per_1m": 14,
-          "cache_per_1m": 1,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[按量]glm-5.3-flash",
-      "vendor": "智谱",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "国模",
-          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
-          "input_per_1m": 0.4,
-          "output_per_1m": 1.4,
-          "cache_per_1m": 0.115,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-haiku-4-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "低价小克",
-          "label": "低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。",
-          "input_per_1m": 0.06,
-          "output_per_1m": 0.3,
-          "cache_per_1m": 0.006,
-          "cache_write_per_1m": 0.075
-        },
-        {
-          "name": "Vertex-Claude",
-          "label": "Vertex渠道claude和满血没区别",
-          "input_per_1m": 1,
-          "output_per_1m": 5,
-          "cache_per_1m": 0.1,
-          "cache_write_per_1m": 1.25
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "juggernaut-xl",
-      "vendor": "Unknown",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[薄甲]claude-opus-5-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "薄甲系列",
-          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
-          "input_per_1m": 2,
-          "output_per_1m": 10,
-          "cache_per_1m": 0.1,
-          "cache_write_per_1m": 2.5
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "grok-4.6",
-      "vendor": "xAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "限时活动",
-          "label": "一直撞甲就来这里练练吧，新手村分组，此分组会经常刷新活动，所以请拉取模型列表",
-          "input_per_1m": 0.12,
-          "output_per_1m": 0.36,
-          "cache_per_1m": 0.03,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Grok-按量",
-          "label": "Grok Ultra满血版",
-          "input_per_1m": 0.4,
-          "output_per_1m": 1.2,
-          "cache_per_1m": 0.1,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai",
-        "openai-response"
-      ]
-    },
-    {
-      "name": "claude-sonnet-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "低价小克",
-          "label": "低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。",
-          "input_per_1m": 0.12,
-          "output_per_1m": 0.6,
-          "cache_per_1m": 0.012,
-          "cache_write_per_1m": 0.15
-        },
-        {
-          "name": "Kiro企业高智商高缓分组",
-          "label": "Kiro企业，高智商高缓存（酒馆不一定），满血小克下的最好替代。为避免纠纷，使用前请自测，使用前请自测，使用前请自测，测满意再用。",
-          "input_per_1m": 1.2,
-          "output_per_1m": 6,
-          "cache_per_1m": 0.12,
-          "cache_write_per_1m": 1.5
-        },
-        {
-          "name": "满血小克",
-          "label": "绝对满血不掺，随便测",
-          "input_per_1m": 3,
-          "output_per_1m": 15,
-          "cache_per_1m": 0.3,
-          "cache_write_per_1m": 3.75
-        },
-        {
-          "name": "Vertex-Claude",
-          "label": "Vertex渠道claude和满血没区别",
-          "input_per_1m": 2,
-          "output_per_1m": 10,
-          "cache_per_1m": 0.2,
-          "cache_write_per_1m": 2.5
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按量]kimi-k3.1-pro",
-      "vendor": "Moonshot",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "国模",
-          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
-          "input_per_1m": 6.5,
-          "output_per_1m": 34,
-          "cache_per_1m": 0.65,
-          "cache_write_per_1m": 6.5
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]Qwen3.7-Plus",
+      "name": "[按次]Qwen3.7-Max",
       "vendor": "阿里巴巴",
       "quota_type": "per_request",
       "groups": [
@@ -2235,271 +3650,6 @@
         }
       ],
       "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次-低]claude-sonnet-5",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-haiku-4-5-20251001",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "Vertex-Claude",
-          "label": "Vertex渠道claude和满血没区别",
-          "input_per_1m": 1,
-          "output_per_1m": 5,
-          "cache_per_1m": 0.1,
-          "cache_write_per_1m": 1.25
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3-flash",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "Gemini-按量",
-          "label": "24小时稳定",
-          "input_per_1m": 0.15,
-          "output_per_1m": 0.9,
-          "cache_per_1m": 0.015,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-image-2.6-flare",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.02
-        },
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "image-generation",
-        "openai"
-      ]
-    },
-    {
-      "name": "[薄甲]claude-fable-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "薄甲系列",
-          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
-          "input_per_1m": 5,
-          "output_per_1m": 25,
-          "cache_per_1m": 0.5,
-          "cache_write_per_1m": 6.25
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "byte-plus-seedream-5-pro",
-      "vendor": "Unknown",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.15
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]GLM-5.2",
-      "vendor": "智谱",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-image-2",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.02
-        },
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "image-generation",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-4-hydrogen",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "Vertex-Gemini-正价",
-          "label": "老实交钱的vertex正价",
-          "input_per_1m": 3.75,
-          "output_per_1m": 18.75,
-          "cache_per_1m": 0.1875,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Vertex-Gemini",
-          "label": "只有外审算是甲最薄的Gemini了",
-          "input_per_1m": 1.2,
-          "output_per_1m": 6,
-          "cache_per_1m": 0.06,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Gemini-4-专用分组",
-          "label": "全Ultra，gemini4系列，比普通分组的稳定",
-          "input_per_1m": 0.75,
-          "output_per_1m": 3.75,
-          "cache_per_1m": 0.0375,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]gemini-3.1-flash-lite",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-5.6-sol",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "GPT-官key",
-          "label": "超高缓-不卡不降智-(卡了是官方问题，已经是尊贵的官key了允许向openai官方哈气)-不许破限-检测到破限封号不退款！！",
-          "input_per_1m": 3,
-          "output_per_1m": 18,
-          "cache_per_1m": 0.3,
-          "cache_write_per_1m": 3.75
-        },
-        {
-          "name": "GPT",
-          "label": "没有luna",
-          "input_per_1m": 0.45,
-          "output_per_1m": 2.7,
-          "cache_per_1m": 0.045,
-          "cache_write_per_1m": 0.5625
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-sonnet-5-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "满血小克",
-          "label": "绝对满血不掺，随便测",
-          "input_per_1m": 3,
-          "output_per_1m": 15,
-          "cache_per_1m": 0.15,
-          "cache_write_per_1m": 3.75
-        },
-        {
-          "name": "Kiro企业高智商高缓分组",
-          "label": "Kiro企业，高智商高缓存（酒馆不一定），满血小克下的最好替代。为避免纠纷，使用前请自测，使用前请自测，使用前请自测，测满意再用。",
-          "input_per_1m": 1.2,
-          "output_per_1m": 6,
-          "cache_per_1m": 0.06,
-          "cache_write_per_1m": 1.5
-        },
-        {
-          "name": "低价小克",
-          "label": "低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。",
-          "input_per_1m": 0.12,
-          "output_per_1m": 0.6,
-          "cache_per_1m": 0.006,
-          "cache_write_per_1m": 0.15
-        },
-        {
-          "name": "Vertex-Claude",
-          "label": "Vertex渠道claude和满血没区别",
-          "input_per_1m": 2,
-          "output_per_1m": 10,
-          "cache_per_1m": 0.1,
-          "cache_write_per_1m": 2.5
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
         "openai"
       ]
     },
@@ -2509,16 +3659,16 @@
       "quota_type": "token",
       "groups": [
         {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "name": "神奇分组-里面啥都有",
+          "label": "神奇分组-里面啥都有",
           "input_per_1m": 0.01,
           "output_per_1m": 0,
           "cache_per_1m": null,
           "cache_write_per_1m": null
         },
         {
-          "name": "神奇分组-里面啥都有",
-          "label": "神奇分组-里面啥都有",
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
           "input_per_1m": 0.01,
           "output_per_1m": 0,
           "cache_per_1m": null,
@@ -2530,60 +3680,56 @@
       ]
     },
     {
-      "name": "[按次-低]claude-sonnet-5-5",
-      "vendor": "Anthropic",
+      "name": "gpt-6.1-sol",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "GPT",
+          "label": "没有luna",
+          "input_per_1m": 6.75,
+          "output_per_1m": 13.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "GPT-官key",
+          "label": "超高缓-不卡不降智-(卡了是官方问题，已经是尊贵的官key了允许向openai官方哈气)-不许破限-检测到破限封号不退款！！",
+          "input_per_1m": 45,
+          "output_per_1m": 90,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "qwen-image-3-pro",
+      "vendor": "阿里巴巴",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.15
+        }
+      ],
+      "supported_endpoints": [
+        "image-generation",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]Kimi-K3",
+      "vendor": "Moonshot",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "按次大分组-注意embedding模型不是按次",
           "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "[薄甲]claude-opus-4-8",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "薄甲系列",
-          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
-          "input_per_1m": 2.5,
-          "output_per_1m": 12.5,
-          "cache_per_1m": 0.25,
-          "cache_write_per_1m": 3.125
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "cf/bge-m3",
-      "vendor": "Unknown",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "神奇分组-里面啥都有",
-          "label": "神奇分组-里面啥都有",
-          "input_per_1m": 0.012,
-          "output_per_1m": 0.012,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "input_per_1m": 0.012,
-          "output_per_1m": 0.012,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
+          "price_per_request": 0.16
         }
       ],
       "supported_endpoints": [
@@ -2597,7 +3743,7 @@
       "groups": [
         {
           "name": "Kiro企业高智商高缓分组",
-          "label": "Kiro企业，高智商高缓存（酒馆不一定），满血小克下的最好替代。为避免纠纷，使用前请自测，使用前请自测，使用前请自测，测满意再用。",
+          "label": "Kiro企业，高智商高缓存（酒馆不一定），满血小克下的最好替代。为避免纠纷，使用前请��测，使用前请自测，使用前请自测，测满意再用。",
           "input_per_1m": 1.8,
           "output_per_1m": 9,
           "cache_per_1m": 0.18,
@@ -2642,6 +3788,62 @@
       ]
     },
     {
+      "name": "gpt-image-2",
+      "vendor": "OpenAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.02
+        },
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.02
+        }
+      ],
+      "supported_endpoints": [
+        "image-generation",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-4-argon",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "Gemini-4-专用分组",
+          "label": "全Ultra，gemini4系列，比普通分组的稳定",
+          "input_per_1m": 2,
+          "output_per_1m": 10,
+          "cache_per_1m": 0.1,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "Vertex-Gemini-正价",
+          "label": "老实交钱的vertex正价",
+          "input_per_1m": 10,
+          "output_per_1m": 50,
+          "cache_per_1m": 0.5,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "Vertex-Gemini",
+          "label": "只有外审算是甲最薄的Gemini了",
+          "input_per_1m": 3.2,
+          "output_per_1m": 16,
+          "cache_per_1m": 0.16,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
       "name": "claude-fable-5-2",
       "vendor": "Anthropic",
       "quota_type": "token",
@@ -2677,39 +3879,23 @@
       ]
     },
     {
-      "name": "[按次]Kimi-K3",
-      "vendor": "Moonshot",
+      "name": "openart-sdxl",
+      "vendor": "Unknown",
       "quota_type": "per_request",
       "groups": [
         {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.16
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]gemini-4-carbon-search-enterprise",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
           "price_per_request": 0.06
         }
       ],
       "supported_endpoints": [
-        "gemini",
         "openai"
       ]
     },
     {
-      "name": "[按次]Qwen3.8-Flash",
-      "vendor": "阿里巴巴",
+      "name": "[按次]gemini-2.5-flash",
+      "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
         {
@@ -2719,62 +3905,12 @@
         }
       ],
       "supported_endpoints": [
+        "gemini",
         "openai"
       ]
     },
     {
-      "name": "claude-opus-4-6",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "Vertex-Claude",
-          "label": "Vertex渠道claude和满血没区别",
-          "input_per_1m": 5,
-          "output_per_1m": 25,
-          "cache_per_1m": 0.5,
-          "cache_write_per_1m": 6.25
-        },
-        {
-          "name": "AWS",
-          "label": "AWS渠道claude",
-          "input_per_1m": 2.5,
-          "output_per_1m": 12.5,
-          "cache_per_1m": 0.25,
-          "cache_write_per_1m": 3.125
-        },
-        {
-          "name": "低价小克",
-          "label": "低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。",
-          "input_per_1m": 0.3,
-          "output_per_1m": 1.5,
-          "cache_per_1m": 0.03,
-          "cache_write_per_1m": 0.375
-        },
-        {
-          "name": "满血小克",
-          "label": "绝对满血不掺，随便测",
-          "input_per_1m": 7.5,
-          "output_per_1m": 37.5,
-          "cache_per_1m": 0.75,
-          "cache_write_per_1m": 9.375
-        },
-        {
-          "name": "Kiro企业高智商高缓分组",
-          "label": "Kiro企业，高智商高缓存（酒馆不一定），满血小克下的最好替代。为避免纠纷，使用前请自测，使用前请自测，使用前请自测，测满意再用。",
-          "input_per_1m": 3,
-          "output_per_1m": 15,
-          "cache_per_1m": 0.3,
-          "cache_write_per_1m": 3.75
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]gemini-3.5-flash-lite",
+      "name": "[按次]gemini-3-flash",
       "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
@@ -2816,6 +3952,201 @@
       ]
     },
     {
+      "name": "[按次]kimi-k2.7-code",
+      "vendor": "Moonshot",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "grok-imagine-image-2026-03-02",
+      "vendor": "xAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.02
+        },
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.02
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-opus-5-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "Kiro企业高智商分组",
+          "label": "目前为反重力claude，懒得改分组名了，为避免纠纷，使用前请自测，使用前请自测，使用前请自测，测满意再用。",
+          "input_per_1m": 0.64,
+          "output_per_1m": 3.2,
+          "cache_per_1m": 0.032,
+          "cache_write_per_1m": 0.8
+        },
+        {
+          "name": "限时活动",
+          "label": "一直撞甲就来这里练练吧，新手村分组，此分组会经常刷新活动，所以请拉取模型列表",
+          "input_per_1m": 0.04,
+          "output_per_1m": 0.2,
+          "cache_per_1m": 0.002,
+          "cache_write_per_1m": 0.05
+        },
+        {
+          "name": "低价小克",
+          "label": "低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。",
+          "input_per_1m": 0.24,
+          "output_per_1m": 1.2,
+          "cache_per_1m": 0.012,
+          "cache_write_per_1m": 0.3
+        },
+        {
+          "name": "Vertex-Claude",
+          "label": "Vertex渠道claude和满血没区别",
+          "input_per_1m": 4,
+          "output_per_1m": 20,
+          "cache_per_1m": 0.2,
+          "cache_write_per_1m": 5
+        },
+        {
+          "name": "AWS",
+          "label": "AWS渠道claude",
+          "input_per_1m": 2,
+          "output_per_1m": 10,
+          "cache_per_1m": 0.1,
+          "cache_write_per_1m": 2.5
+        },
+        {
+          "name": "满血小克",
+          "label": "绝对满血不掺，随便测",
+          "input_per_1m": 6,
+          "output_per_1m": 30,
+          "cache_per_1m": 0.3,
+          "cache_write_per_1m": 7.5
+        },
+        {
+          "name": "Kiro企业高智商高缓分组",
+          "label": "Kiro企业，高智商高缓存（酒馆不一定），满血小克下的最好替代。为避免纠纷，使用前请��测，使用前请自测，使用前请自测，测满意再用。",
+          "input_per_1m": 2.4,
+          "output_per_1m": 12,
+          "cache_per_1m": 0.12,
+          "cache_write_per_1m": 3
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次]Qwen3.8-Max",
+      "vendor": "阿里巴巴",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.02
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-3.1-flash-lite-preview",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "Vertex-Gemini-正价",
+          "label": "老实交钱的vertex正价",
+          "input_per_1m": 0.625,
+          "output_per_1m": 3.75,
+          "cache_per_1m": 0.0625,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-fable-5-1",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "满血小克",
+          "label": "绝对满血不掺，随便测",
+          "input_per_1m": 15,
+          "output_per_1m": 75,
+          "cache_per_1m": 0.375,
+          "cache_write_per_1m": 18.75
+        },
+        {
+          "name": "AWS",
+          "label": "AWS渠道claude",
+          "input_per_1m": 5,
+          "output_per_1m": 25,
+          "cache_per_1m": 0.125,
+          "cache_write_per_1m": 6.25
+        },
+        {
+          "name": "Vertex-Claude",
+          "label": "Vertex渠道claude和满血没区别",
+          "input_per_1m": 10,
+          "output_per_1m": 50,
+          "cache_per_1m": 0.25,
+          "cache_write_per_1m": 12.5
+        },
+        {
+          "name": "低价小克",
+          "label": "低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。",
+          "input_per_1m": 0.6,
+          "output_per_1m": 3,
+          "cache_per_1m": 0.015,
+          "cache_write_per_1m": 0.75
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "[按次-低]claude-opus-4-7",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "按次大分组-注意embedding模型不是按次",
+          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "price_per_request": 0.02
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
       "name": "[按次-低]claude-fable-5-1",
       "vendor": "Anthropic",
       "quota_type": "per_request",
@@ -2832,267 +4163,7 @@
       ]
     },
     {
-      "name": "gemini-3.1-pro-preview",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "Gemini-4-专用分组",
-          "label": "全Ultra，gemini4系列，比普通分组的稳定",
-          "input_per_1m": 1,
-          "output_per_1m": 6,
-          "cache_per_1m": 0.1,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Vertex-Gemini-正价",
-          "label": "老实交钱的vertex正价",
-          "input_per_1m": 5,
-          "output_per_1m": 30,
-          "cache_per_1m": 0.5,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3.7-flash",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "Gemini-按量",
-          "label": "24小时稳定",
-          "input_per_1m": 0.225,
-          "output_per_1m": 1.125,
-          "cache_per_1m": 0.0225,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Vertex-Gemini-正价",
-          "label": "老实交钱的vertex正价",
-          "input_per_1m": 1.875,
-          "output_per_1m": 9.375,
-          "cache_per_1m": 0.1875,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Vertex-Gemini",
-          "label": "只有外审算是甲最薄的Gemini了",
-          "input_per_1m": 0.6,
-          "output_per_1m": 3,
-          "cache_per_1m": 0.06,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]GLM-5.3-flash",
-      "vendor": "智谱",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-2.5-flash-lite",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "Gemini-按量",
-          "label": "24小时稳定",
-          "input_per_1m": 0.03,
-          "output_per_1m": 0.12,
-          "cache_per_1m": 0.03,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Vertex-Gemini",
-          "label": "只有外审算是甲最薄的Gemini了",
-          "input_per_1m": 0.08,
-          "output_per_1m": 0.32,
-          "cache_per_1m": 0.08,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Vertex-Gemini-正价",
-          "label": "老实交钱的vertex正价",
-          "input_per_1m": 0.25,
-          "output_per_1m": 1,
-          "cache_per_1m": 0.25,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Gemini-4-专用分组",
-          "label": "全Ultra，gemini4系列，比普通分组的稳定",
-          "input_per_1m": 0.05,
-          "output_per_1m": 0.2,
-          "cache_per_1m": 0.05,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "[薄甲]deepseek-v4-flash",
-      "vendor": "DeepSeek",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "薄甲系列",
-          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
-          "price_per_request": 0.015
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[薄甲]claude-opus-4-6",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "薄甲系列",
-          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
-          "input_per_1m": 2.5,
-          "output_per_1m": 12.5,
-          "cache_per_1m": 0.25,
-          "cache_write_per_1m": 3.125
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]gemini-4-hydrogen-search-enterprise",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3.5-flash",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "Gemini-按量",
-          "label": "24小时稳定",
-          "input_per_1m": 0.225,
-          "output_per_1m": 1.125,
-          "cache_per_1m": 0.0225,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Vertex-Gemini-正价",
-          "label": "老实交钱的vertex正价",
-          "input_per_1m": 1.875,
-          "output_per_1m": 9.375,
-          "cache_per_1m": 0.1875,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Vertex-Gemini",
-          "label": "只有外审算是甲最薄的Gemini了",
-          "input_per_1m": 0.6,
-          "output_per_1m": 3,
-          "cache_per_1m": 0.06,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Gemini-4-专用分组",
-          "label": "全Ultra，gemini4系列，比普通分组的稳定",
-          "input_per_1m": 0.375,
-          "output_per_1m": 1.875,
-          "cache_per_1m": 0.0375,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "wan2-7-image-pro",
-      "vendor": "Unknown",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.09
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]gemini-2.5-flash",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]gemini-3-flash",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.03
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次-低]claude-opus-4-6",
+      "name": "[按次-低]claude-sonnet-5-5",
       "vendor": "Anthropic",
       "quota_type": "per_request",
       "groups": [
@@ -3129,146 +4200,29 @@
       ]
     },
     {
-      "name": "[按次]claude-sonnet-5-5",
-      "vendor": "Anthropic",
+      "name": "dynavision-xl",
+      "vendor": "Unknown",
       "quota_type": "per_request",
       "groups": [
         {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
           "price_per_request": 0.06
         }
       ],
       "supported_endpoints": [
-        "anthropic",
         "openai"
       ]
     },
     {
-      "name": "[薄甲]deepseek-v4.1-flash",
-      "vendor": "DeepSeek",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "薄甲系列",
-          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
-          "input_per_1m": 0.8,
-          "output_per_1m": 3.2,
-          "cache_per_1m": 0.016,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[薄甲]claude-sonnet-5-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "薄甲系列",
-          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
-          "input_per_1m": 1,
-          "output_per_1m": 5,
-          "cache_per_1m": 0.05,
-          "cache_write_per_1m": 1.25
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "deepseek-v4-1-flash-1017-uncensored",
-      "vendor": "DeepSeek",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "薄甲系列",
-          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
-          "input_per_1m": 3,
-          "output_per_1m": 12,
-          "cache_per_1m": 0.06,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次-低]claude-opus-5-5",
-      "vendor": "Anthropic",
+      "name": "[按次]gemini-4-neon",
+      "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "按次大分组-注意embedding模型不是按次",
           "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-6.2-astra",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "GPT",
-          "label": "没有luna",
-          "input_per_1m": 0.72,
-          "output_per_1m": 3.6,
-          "cache_per_1m": 0.036,
-          "cache_write_per_1m": 0.9
-        },
-        {
-          "name": "GPT-官key",
-          "label": "超高缓-不卡不降智-(卡了是官方问题，已经是尊贵的官key了允许向openai官方哈气)-不许破限-检测到破限封号不退款！！",
-          "input_per_1m": 4.8,
-          "output_per_1m": 24,
-          "cache_per_1m": 0.24,
-          "cache_write_per_1m": 6
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-4-carbon",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "Vertex-Gemini-正价",
-          "label": "老实交钱的vertex正价",
-          "input_per_1m": 10,
-          "output_per_1m": 50,
-          "cache_per_1m": 0.5,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Gemini-4-专用分组",
-          "label": "全Ultra，gemini4系列，比普通分组的稳定",
-          "input_per_1m": 2,
-          "output_per_1m": 10,
-          "cache_per_1m": 0.1,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Vertex-Gemini",
-          "label": "只有外审算是甲最薄的Gemini了",
-          "input_per_1m": 3.2,
-          "output_per_1m": 16,
-          "cache_per_1m": 0.16,
-          "cache_write_per_1m": null
+          "price_per_request": 0.08
         }
       ],
       "supported_endpoints": [
@@ -3277,1017 +4231,61 @@
       ]
     },
     {
-      "name": "agnes-image-2.1-flash",
-      "vendor": "Unknown",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.04
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-2.5-flash",
-      "vendor": "Google",
+      "name": "[薄甲]claude-opus-4-8",
+      "vendor": "Anthropic",
       "quota_type": "token",
       "groups": [
         {
-          "name": "Gemini-按量",
-          "label": "24小时稳定",
-          "input_per_1m": 0.3,
-          "output_per_1m": 0.75,
-          "cache_per_1m": 0.009,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Vertex-Gemini-正价",
-          "label": "老实交钱的vertex正价",
+          "name": "薄甲系列",
+          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
           "input_per_1m": 2.5,
-          "output_per_1m": 6.25,
-          "cache_per_1m": 0.075,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Vertex-Gemini",
-          "label": "只有外审算是甲最薄的Gemini了",
-          "input_per_1m": 0.8,
-          "output_per_1m": 2,
-          "cache_per_1m": 0.024,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Gemini-4-专用分组",
-          "label": "全Ultra，gemini4系列，比普通分组的稳定",
-          "input_per_1m": 0.5,
-          "output_per_1m": 1.25,
-          "cache_per_1m": 0.015,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按量]glm-5.1",
-      "vendor": "智谱",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "国模",
-          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
-          "input_per_1m": 4,
-          "output_per_1m": 14,
-          "cache_per_1m": 1,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]gemini-3.1-flash-lite-preview",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.03
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]claude-opus-5",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]gemini-3.1-pro",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3.1-flash-lite",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "Gemini-按量",
-          "label": "24小时稳定",
-          "input_per_1m": 0.075,
-          "output_per_1m": 0.45,
-          "cache_per_1m": 0.0135,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Vertex-Gemini-正价",
-          "label": "老实交钱的vertex正价",
-          "input_per_1m": 0.625,
-          "output_per_1m": 3.75,
-          "cache_per_1m": 0.1125,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Vertex-Gemini",
-          "label": "只有外审算是甲最薄的Gemini了",
-          "input_per_1m": 0.2,
-          "output_per_1m": 1.2,
-          "cache_per_1m": 0.036,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Gemini-4-专用分组",
-          "label": "全Ultra，gemini4系列，比普通分组的稳定",
-          "input_per_1m": 0.125,
-          "output_per_1m": 0.75,
-          "cache_per_1m": 0.0225,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]Qwen3.7-Max",
-      "vendor": "阿里巴巴",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-5.6-terra",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "GPT",
-          "label": "没有luna",
-          "input_per_1m": 0.18,
-          "output_per_1m": 1.08,
-          "cache_per_1m": 0.018,
-          "cache_write_per_1m": 0.225
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-image-2.6-sunburst",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.02
-        },
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "image-generation",
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-opus-5-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "Vertex-Claude",
-          "label": "Vertex渠道claude和满血没区别",
-          "input_per_1m": 4,
-          "output_per_1m": 20,
-          "cache_per_1m": 0.2,
-          "cache_write_per_1m": 5
-        },
-        {
-          "name": "AWS",
-          "label": "AWS渠道claude",
-          "input_per_1m": 2,
-          "output_per_1m": 10,
-          "cache_per_1m": 0.1,
-          "cache_write_per_1m": 2.5
-        },
-        {
-          "name": "满血小克",
-          "label": "绝对满血不掺，随便测",
-          "input_per_1m": 6,
-          "output_per_1m": 30,
-          "cache_per_1m": 0.3,
-          "cache_write_per_1m": 7.5
-        },
-        {
-          "name": "Kiro企业高智商高缓分组",
-          "label": "Kiro企业，高智商高缓存（酒馆不一定），满血小克下的最好替代。为避免纠纷，使用前请自测，使用前请自测，使用前请自测，测满意再用。",
-          "input_per_1m": 2.4,
-          "output_per_1m": 12,
-          "cache_per_1m": 0.12,
-          "cache_write_per_1m": 3
-        },
-        {
-          "name": "低价小克",
-          "label": "低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。",
-          "input_per_1m": 0.24,
-          "output_per_1m": 1.2,
-          "cache_per_1m": 0.012,
-          "cache_write_per_1m": 0.3
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "agnes-image-2.0-flash",
-      "vendor": "Unknown",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.04
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[按量]glm-5.2",
-      "vendor": "智谱",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "国模",
-          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
-          "input_per_1m": 4,
-          "output_per_1m": 14,
-          "cache_per_1m": 1,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-opus-4-8",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "满血小克",
-          "label": "绝对满血不掺，随便测",
-          "input_per_1m": 7.5,
-          "output_per_1m": 37.5,
-          "cache_per_1m": 0.75,
-          "cache_write_per_1m": 9.375
-        },
-        {
-          "name": "Kiro企业高智商高缓分组",
-          "label": "Kiro企业，高智商高缓存（酒馆不一定），满血小克下的最好替代。为避免纠纷，使用前请自测，使用前请自测，使用前请自测，测满意再用。",
-          "input_per_1m": 3,
-          "output_per_1m": 15,
-          "cache_per_1m": 0.3,
-          "cache_write_per_1m": 3.75
-        },
-        {
-          "name": "Vertex-Claude",
-          "label": "Vertex渠道claude和满血没区别",
-          "input_per_1m": 5,
-          "output_per_1m": 25,
-          "cache_per_1m": 0.5,
-          "cache_write_per_1m": 6.25
-        },
-        {
-          "name": "低价小克",
-          "label": "低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。",
-          "input_per_1m": 0.3,
-          "output_per_1m": 1.5,
-          "cache_per_1m": 0.03,
-          "cache_write_per_1m": 0.375
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]gemini-4-argon-enterprise",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]gemini-4-carbon-enterprise",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]gemini-3.1-pro-preview-enterprise",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次-低]claude-opus-5",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "wai-ani-nsfw-ponyxl",
-      "vendor": "Unknown",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]gemini-3.5-flash",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        },
-        {
-          "name": "限时活动",
-          "label": "一直撞甲就来这里练练吧，新手村分组，此分组会经常刷新活动，所以请拉取模型列表",
-          "price_per_request": 0.0036
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]gemini-2.5-pro-enterprise",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "cf/embeddinggemma-300m",
-      "vendor": "Unknown",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "神奇分组-里面啥都有",
-          "label": "神奇分组-里面啥都有",
-          "input_per_1m": 0.015,
-          "output_per_1m": 0.015,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "input_per_1m": 0.015,
-          "output_per_1m": 0.015,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次-低]claude-opus-4-7",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-image-2.6",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.02
-        },
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "image-generation",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]claude-sonnet-5",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]gemini-3.8-flash",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]deepseek-v4-pro",
-      "vendor": "DeepSeek",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.03
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]Qwen3.8-Max",
-      "vendor": "阿里巴巴",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "qwen-image-plus",
-      "vendor": "阿里巴巴",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.05
-        }
-      ],
-      "supported_endpoints": [
-        "image-generation",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]MiniMax-M2.7",
-      "vendor": "MiniMax",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[按量]kimi-k3",
-      "vendor": "Moonshot",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "限时活动",
-          "label": "一直撞甲就来这里练练吧，新手村分组，此分组会经常刷新活动，所以请拉取模型列表",
-          "input_per_1m": 1.2,
-          "output_per_1m": 6,
-          "cache_per_1m": 0.12,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "国模",
-          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
-          "input_per_1m": 10,
-          "output_per_1m": 50,
-          "cache_per_1m": 1,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3.1-flash-lite-image",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.04
-        },
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.04
-        }
-      ],
-      "supported_endpoints": [
-        "openai",
-        "image-generation",
-        "gemini"
-      ]
-    },
-    {
-      "name": "[24k]gpt-image-2.6",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.04
-        },
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.04
-        }
-      ],
-      "supported_endpoints": [
-        "image-generation",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]gemini-4-argon",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "[薄甲]claude-sonnet-4-6",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "薄甲系列",
-          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
-          "input_per_1m": 1.5,
-          "output_per_1m": 7.5,
-          "cache_per_1m": 0.15,
-          "cache_write_per_1m": 1.875
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]claude-opus-4-6",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]gemini-2.5-flash-lite",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]grok-4.7",
-      "vendor": "xAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.04
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "grok-4.7",
-      "vendor": "xAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "Grok-按量",
-          "label": "Grok Ultra满血版",
-          "input_per_1m": 0.4,
-          "output_per_1m": 1.2,
-          "cache_per_1m": 0.1,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "限时活动",
-          "label": "一直撞甲就来这里练练吧，新手村分组，此分组会经常刷新活动，所以请拉取模型列表",
-          "input_per_1m": 0.12,
-          "output_per_1m": 0.36,
-          "cache_per_1m": 0.03,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai",
-        "openai-response"
-      ]
-    },
-    {
-      "name": "grok-imagine-image-2.0",
-      "vendor": "xAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.02
-        },
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]gemini-3-flash-preview",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.03
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "openart-photorealistic",
-      "vendor": "Unknown",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-sonnet-4-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "低价小克",
-          "label": "低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。",
-          "input_per_1m": 0.18,
-          "output_per_1m": 0.9,
-          "cache_per_1m": 0.018,
-          "cache_write_per_1m": 0.225
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]claude-sonnet-4-6",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]kimi-k2.7-code",
-      "vendor": "Moonshot",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3.8-flash",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "Gemini-4-专用分组",
-          "label": "全Ultra，gemini4系列，比普通分组的稳定",
-          "input_per_1m": 0.375,
-          "output_per_1m": 1.875,
-          "cache_per_1m": 0.0375,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Vertex-Gemini-正价",
-          "label": "老实交钱的vertex正价",
-          "input_per_1m": 1.875,
-          "output_per_1m": 9.375,
-          "cache_per_1m": 0.1875,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Vertex-Gemini",
-          "label": "只有外审算是甲最薄的Gemini了",
-          "input_per_1m": 0.6,
-          "output_per_1m": 3,
-          "cache_per_1m": 0.06,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "Gemini-按量",
-          "label": "24小时稳定",
-          "input_per_1m": 0.225,
-          "output_per_1m": 1.125,
-          "cache_per_1m": 0.0225,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "juggernaut-flux-pro",
-      "vendor": "Unknown",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "image-generation",
-        "openai"
-      ]
-    },
-    {
-      "name": "byte-plus-seedream-5-lite",
-      "vendor": "Unknown",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "生图",
-          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
-          "price_per_request": 0.04
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[按次]gemini-3.7-flash",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "[按量]deepseek-v3.1",
-      "vendor": "DeepSeek",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "国模",
-          "label": "自部署已更新，Deepseek速度可达190t/s，缓存99%",
-          "input_per_1m": 2,
-          "output_per_1m": 6,
+          "output_per_1m": 12.5,
           "cache_per_1m": 0.25,
-          "cache_write_per_1m": null
+          "cache_write_per_1m": 3.125
         }
       ],
       "supported_endpoints": [
+        "anthropic",
         "openai"
       ]
     },
     {
-      "name": "[按次-低]claude-haiku-4-5-20251001",
-      "vendor": "Anthropic",
+      "name": "gemini-2.5-pro",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "Vertex-Gemini",
+          "label": "只有外审算是甲最薄的Gemini了",
+          "input_per_1m": 1,
+          "output_per_1m": 8,
+          "cache_per_1m": 0.1,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "Vertex-Gemini-正价",
+          "label": "老实交钱的vertex正价",
+          "input_per_1m": 3.125,
+          "output_per_1m": 25,
+          "cache_per_1m": 0.3125,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-image-2.5-flare",
+      "vendor": "OpenAI",
       "quota_type": "per_request",
       "groups": [
+        {
+          "name": "生图",
+          "label": "有gemini image，gpt-image2,24k非原生介意勿用，生图为防止取图纠纷，请用魔法。",
+          "price_per_request": 0.02
+        },
         {
           "name": "按次大分组-注意embedding模型不是按次",
           "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
@@ -4295,28 +4293,12 @@
         }
       ],
       "supported_endpoints": [
-        "anthropic",
+        "image-generation",
         "openai"
       ]
     },
     {
-      "name": "[按次]claude-opus-4-8",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "按次大分组-注意embedding模型不是按次",
-          "label": "次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "openart-sdxl",
+      "name": "flux-pro-v1.1",
       "vendor": "Unknown",
       "quota_type": "per_request",
       "groups": [
@@ -4327,28 +4309,10 @@
         }
       ],
       "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[薄甲]claude-fable-5-1",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "薄甲系列",
-          "label": "内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。",
-          "input_per_1m": 5,
-          "output_per_1m": 25,
-          "cache_per_1m": 0.125,
-          "cache_write_per_1m": 6.25
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
+        "image-generation",
         "openai"
       ]
     }
   ],
-  "fetched_at": "2026-12-11T09:35:29.949Z"
+  "fetched_at": "2026-12-12T10:01:39.072Z"
 }
