@@ -16,6 +16,10 @@
       "ratio": 1,
       "label": "🦋按量DeepSeek"
     },
+    "gemini逆向按量": {
+      "ratio": 1,
+      "label": "🦋按量Gemini：逆向"
+    },
     "gpt-ultra-fast": {
       "ratio": 1,
       "label": "🦋按量GPT：ultra-fast"
@@ -55,7 +59,100 @@
   },
   "models": [
     {
-      "name": "按次k-claude-opus-4-7",
+      "name": "按次-gpt-6-sol",
+      "vendor": "OpenAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.05
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.05
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "按次满血k-claude-opus-4-8",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "勿选",
+          "label": null,
+          "price_per_request": 0.25
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.25
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.25
+        }
+      ],
+      "supported_endpoints": [
+        "openai",
+        "anthropic"
+      ]
+    },
+    {
+      "name": "【逆向按量】gemini-4-hydrogen",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 1.65,
+          "output_per_1m": 8.25,
+          "cache_per_1m": 0.0825,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "gemini逆向按量",
+          "label": "🦋按量Gemini：逆向",
+          "input_per_1m": 1.65,
+          "output_per_1m": 8.25,
+          "cache_per_1m": 0.0825,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "【Ais按次】gemini-4-hydrogen",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.04
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.04
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "按次k-claude-opus-4-8",
       "vendor": "Anthropic",
       "quota_type": "per_request",
       "groups": [
@@ -75,19 +172,19 @@
       ]
     },
     {
-      "name": "按次k-claude-opus-5-thinking",
+      "name": "按次k-claude-sonnet-5",
       "vendor": "Anthropic",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "default",
           "label": "🦋包含站内全部模型",
-          "price_per_request": 0.08
+          "price_per_request": 0.06
         },
         {
           "name": "所有按次",
           "label": "🦋所有按次计费模型",
-          "price_per_request": 0.08
+          "price_per_request": 0.06
         }
       ],
       "supported_endpoints": [
@@ -95,25 +192,158 @@
       ]
     },
     {
-      "name": "【爱神的箭】claude-sonnet-4-6",
+      "name": "【机械信使】claude-sonnet-5-5",
       "vendor": "Anthropic",
       "quota_type": "token",
       "groups": [
         {
           "name": "default",
           "label": "🦋包含站内全部模型",
-          "input_per_1m": 4.2,
-          "output_per_1m": 21,
-          "cache_per_1m": 0.42,
-          "cache_write_per_1m": 5.25
+          "input_per_1m": 0.74,
+          "output_per_1m": 3.7,
+          "cache_per_1m": 0.037,
+          "cache_write_per_1m": 0.925
         },
         {
-          "name": "爱神的箭",
-          "label": "🦋按量Claude：逆向混合CC",
-          "input_per_1m": 4.2,
-          "output_per_1m": 21,
-          "cache_per_1m": 0.42,
-          "cache_write_per_1m": 5.25
+          "name": "机械信使",
+          "label": "🦋按量Claude：按量kiro，带缓存",
+          "input_per_1m": 0.74,
+          "output_per_1m": 3.7,
+          "cache_per_1m": 0.037,
+          "cache_write_per_1m": 0.925
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "【蝴蝶人偶】claude-fable-5-2",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "蝴蝶人偶",
+          "label": "🦋按量Claude：CCMAX号池",
+          "input_per_1m": 14.4,
+          "output_per_1m": 72,
+          "cache_per_1m": 0.36,
+          "cache_write_per_1m": 18
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 14.4,
+          "output_per_1m": 72,
+          "cache_per_1m": 0.36,
+          "cache_write_per_1m": 18
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "【抗截断按次】gemini-4-hydrogen",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.06
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【正ver按次】gemini-4-neon",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.7
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.7
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【Ais按次】gemini-3.1-pro-preview",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.06
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.06
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【Anti按次】gemini-4-neon",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.1
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.1
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "按次满血k-claude-opus-5-5",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "勿选",
+          "label": null,
+          "price_per_request": 0.25
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.25
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.25
         }
       ],
       "supported_endpoints": [
@@ -127,149 +357,20 @@
       "quota_type": "token",
       "groups": [
         {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 75,
-          "output_per_1m": 75,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
           "name": "gpt-ultra-fast",
           "label": "🦋按量GPT：ultra-fast",
           "input_per_1m": 75,
           "output_per_1m": 75,
           "cache_per_1m": null,
           "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "【Ver按次】gemini-3.1-pro-preview",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.1
         },
         {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.1
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "【仿生玫瑰-anti】gemini-3.8-flash",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
           "name": "default",
           "label": "🦋包含站内全部模型",
-          "input_per_1m": 0.54,
-          "output_per_1m": 2.7,
-          "cache_per_1m": 0.054,
+          "input_per_1m": 75,
+          "output_per_1m": 75,
+          "cache_per_1m": null,
           "cache_write_per_1m": null
-        },
-        {
-          "name": "仿生玫瑰",
-          "label": "🦋按量Gemini：anti和gcp",
-          "input_per_1m": 0.54,
-          "output_per_1m": 2.7,
-          "cache_per_1m": 0.054,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "【Ais按次】gemini-4-carbon",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.24
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.24
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-image-2.6-sunburst",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.08
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.08
-        }
-      ],
-      "supported_endpoints": [
-        "image-generation",
-        "openai"
-      ]
-    },
-    {
-      "name": "按次-gpt-6.3-astra",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.2
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.2
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "【Ais按次】gemini-helium",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.03
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.03
         }
       ],
       "supported_endpoints": [
@@ -303,115 +404,8 @@
       ]
     },
     {
-      "name": "【机械信使】claude-sonnet-4-6",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 1.11,
-          "output_per_1m": 5.55,
-          "cache_per_1m": 0.11,
-          "cache_write_per_1m": 1.3875
-        },
-        {
-          "name": "机械信使",
-          "label": "🦋按量Claude：按量kiro，带缓存",
-          "input_per_1m": 1.11,
-          "output_per_1m": 5.55,
-          "cache_per_1m": 0.11,
-          "cache_write_per_1m": 1.3875
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【发条夜莺】gemini-4-carbon",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "发条夜莺",
-          "label": null,
-          "input_per_1m": 11.6,
-          "output_per_1m": 58,
-          "cache_per_1m": 0.58,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 11.6,
-          "output_per_1m": 58,
-          "cache_per_1m": 0.58,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "【按量】deepseek-v4.1-flash-1214",
+      "name": "【按次】deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 1.5,
-          "output_per_1m": 6,
-          "cache_per_1m": 0.03,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "ds按量",
-          "label": "🦋按量DeepSeek",
-          "input_per_1m": 1.5,
-          "output_per_1m": 6,
-          "cache_per_1m": 0.03,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "【爱神的箭】claude-haiku-4-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 1.4,
-          "output_per_1m": 7,
-          "cache_per_1m": 0.14,
-          "cache_write_per_1m": 1.75
-        },
-        {
-          "name": "爱神的箭",
-          "label": "🦋按量Claude：逆向混合CC",
-          "input_per_1m": 1.4,
-          "output_per_1m": 7,
-          "cache_per_1m": 0.14,
-          "cache_write_per_1m": 1.75
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【官逆按次】gemini-4-neon",
-      "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
         {
@@ -430,196 +424,10 @@
       ]
     },
     {
-      "name": "【仿生玫瑰-gcp】gemini-3.1-pro-preview",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "仿生玫瑰",
-          "label": "🦋按量Gemini：anti和gcp",
-          "input_per_1m": 75,
-          "output_per_1m": 75,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 75,
-          "output_per_1m": 75,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "【按量】deepseek-v3.2",
-      "vendor": "DeepSeek",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 4.8,
-          "output_per_1m": 7.2,
-          "cache_per_1m": 0.48,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "ds按量",
-          "label": "🦋按量DeepSeek",
-          "input_per_1m": 4.8,
-          "output_per_1m": 7.2,
-          "cache_per_1m": 0.48,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "【蝴蝶人偶】claude-opus-4-7",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "蝴蝶人偶",
-          "label": "🦋按量Claude：CCMAX号池",
-          "input_per_1m": 9,
-          "output_per_1m": 45,
-          "cache_per_1m": 0.9,
-          "cache_write_per_1m": 11.25
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 9,
-          "output_per_1m": 45,
-          "cache_per_1m": 0.9,
-          "cache_write_per_1m": 11.25
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【混合按次】gemini-4-neon",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.5
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.5
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "按次满血k-claude-opus-4-6",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.25
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.25
-        },
-        {
-          "name": "勿选",
-          "label": null,
-          "price_per_request": 0.25
-        }
-      ],
-      "supported_endpoints": [
-        "openai",
-        "anthropic"
-      ]
-    },
-    {
-      "name": "【T-蝴蝶人偶】claude-sonnet-5-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 2.8,
-          "output_per_1m": 14,
-          "cache_per_1m": 0.28,
-          "cache_write_per_1m": 3.5
-        },
-        {
-          "name": "蝴蝶人偶",
-          "label": "🦋按量Claude：CCMAX号池",
-          "input_per_1m": 2.8,
-          "output_per_1m": 14,
-          "cache_per_1m": 0.28,
-          "cache_write_per_1m": 3.5
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【爱神的箭】claude-opus-4-7",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 7,
-          "output_per_1m": 35,
-          "cache_per_1m": 0.7,
-          "cache_write_per_1m": 8.75
-        },
-        {
-          "name": "爱神的箭",
-          "label": "🦋按量Claude：逆向混合CC",
-          "input_per_1m": 7,
-          "output_per_1m": 35,
-          "cache_per_1m": 0.7,
-          "cache_write_per_1m": 8.75
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-image-2.6-flare",
+      "name": "gpt-image-2.6-sunburst",
       "vendor": "OpenAI",
       "quota_type": "per_request",
       "groups": [
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.08
-        },
         {
           "name": "default",
           "label": "🦋包含站内全部模型",
@@ -632,40 +440,19 @@
       ]
     },
     {
-      "name": "【正ver按次】gemini-4-neon",
+      "name": "【官逆按次】gemini-3.8-flash",
       "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
         {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.7
-        },
-        {
           "name": "default",
           "label": "🦋包含站内全部模型",
-          "price_per_request": 0.7
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "按次k-claude-opus-5-5",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.08
+          "price_per_request": 0.02
         },
         {
           "name": "所有按次",
           "label": "🦋所有按次计费模型",
-          "price_per_request": 0.08
+          "price_per_request": 0.02
         }
       ],
       "supported_endpoints": [
@@ -673,177 +460,50 @@
       ]
     },
     {
-      "name": "按次满血k-claude-opus-4-6-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.25
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.25
-        },
-        {
-          "name": "勿选",
-          "label": null,
-          "price_per_request": 0.25
-        }
-      ],
-      "supported_endpoints": [
-        "openai",
-        "anthropic"
-      ]
-    },
-    {
-      "name": "【蝴蝶人偶】claude-opus-4-8-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "蝴蝶人偶",
-          "label": "🦋按量Claude：CCMAX号池",
-          "input_per_1m": 9,
-          "output_per_1m": 45,
-          "cache_per_1m": 0.9,
-          "cache_write_per_1m": 11.25
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 9,
-          "output_per_1m": 45,
-          "cache_per_1m": 0.9,
-          "cache_write_per_1m": 11.25
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "按次-gpt-5.5",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.05
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.05
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "【蝴蝶人偶】claude-opus-4-7-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "蝴蝶人偶",
-          "label": "🦋按量Claude：CCMAX号池",
-          "input_per_1m": 9,
-          "output_per_1m": 45,
-          "cache_per_1m": 0.9,
-          "cache_write_per_1m": 11.25
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 9,
-          "output_per_1m": 45,
-          "cache_per_1m": 0.9,
-          "cache_write_per_1m": 11.25
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "按次满血k-claude-opus-4-7-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.25
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.25
-        },
-        {
-          "name": "勿选",
-          "label": null,
-          "price_per_request": 0.25
-        }
-      ],
-      "supported_endpoints": [
-        "openai",
-        "anthropic"
-      ]
-    },
-    {
-      "name": "【T-蝴蝶人偶】claude-sonnet-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 2.8,
-          "output_per_1m": 14,
-          "cache_per_1m": 0.28,
-          "cache_write_per_1m": 3.5
-        },
-        {
-          "name": "蝴蝶人偶",
-          "label": "🦋按量Claude：CCMAX号池",
-          "input_per_1m": 2.8,
-          "output_per_1m": 14,
-          "cache_per_1m": 0.28,
-          "cache_write_per_1m": 3.5
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【仿生玫瑰-anti】gemini-4-carbon",
+      "name": "【发条夜莺】gemini-4-hydrogen",
       "vendor": "Google",
       "quota_type": "token",
       "groups": [
         {
-          "name": "仿生玫瑰",
-          "label": "🦋按量Gemini：anti和gcp",
-          "input_per_1m": 2.88,
-          "output_per_1m": 14.4,
-          "cache_per_1m": 0.144,
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 4.35,
+          "output_per_1m": 21.75,
+          "cache_per_1m": 0.2175,
           "cache_write_per_1m": null
         },
         {
+          "name": "发条夜莺",
+          "label": null,
+          "input_per_1m": 4.35,
+          "output_per_1m": 21.75,
+          "cache_per_1m": 0.2175,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【逆向按量】gemini-3.8-flash",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
           "name": "default",
           "label": "🦋包含站内全部模型",
-          "input_per_1m": 2.88,
-          "output_per_1m": 14.4,
-          "cache_per_1m": 0.144,
+          "input_per_1m": 0.825,
+          "output_per_1m": 4.125,
+          "cache_per_1m": 0.0825,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "gemini逆向按量",
+          "label": "🦋按量Gemini：逆向",
+          "input_per_1m": 0.825,
+          "output_per_1m": 4.125,
+          "cache_per_1m": 0.0825,
           "cache_write_per_1m": null
         }
       ],
@@ -907,24 +567,72 @@
       ]
     },
     {
-      "name": "按次满血k-claude-sonnet-5",
-      "vendor": "Anthropic",
+      "name": "【仿生玫瑰-gcp】gemini-3.1-pro-preview",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 75,
+          "output_per_1m": 75,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "仿生玫瑰",
+          "label": "🦋按量Gemini：anti和gcp",
+          "input_per_1m": 75,
+          "output_per_1m": 75,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "【按次】deepseek-v4.1-flash-1017",
+      "vendor": "DeepSeek",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "default",
           "label": "🦋包含站内全部模型",
-          "price_per_request": 0.2
+          "price_per_request": 0.04
         },
         {
           "name": "所有按次",
           "label": "🦋所有按次计费模型",
-          "price_per_request": 0.2
+          "price_per_request": 0.04
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【爱神的箭】claude-opus-5-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 5.6,
+          "output_per_1m": 28,
+          "cache_per_1m": 0.28,
+          "cache_write_per_1m": 7
         },
         {
-          "name": "勿选",
-          "label": null,
-          "price_per_request": 0.2
+          "name": "爱神的箭",
+          "label": "🦋按量Claude：逆向混合CC",
+          "input_per_1m": 5.6,
+          "output_per_1m": 28,
+          "cache_per_1m": 0.28,
+          "cache_write_per_1m": 7
         }
       ],
       "supported_endpoints": [
@@ -933,34 +641,8 @@
       ]
     },
     {
-      "name": "【按量】deepseek-v4.1-flash-1017",
-      "vendor": "DeepSeek",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 1.5,
-          "output_per_1m": 6,
-          "cache_per_1m": 0.03,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "ds按量",
-          "label": "🦋按量DeepSeek",
-          "input_per_1m": 1.5,
-          "output_per_1m": 6,
-          "cache_per_1m": 0.03,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "按次k-claude-opus-4-8-thinking",
-      "vendor": "Anthropic",
+      "name": "按次2-gpt-6.1-terra",
+      "vendor": "OpenAI",
       "quota_type": "per_request",
       "groups": [
         {
@@ -979,7 +661,53 @@
       ]
     },
     {
-      "name": "【蝴蝶人偶】claude-opus-4-8",
+      "name": "【发条夜莺】gemini-3.1-pro-preview",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 4.4,
+          "output_per_1m": 26.4,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "发条夜莺",
+          "label": null,
+          "input_per_1m": 4.4,
+          "output_per_1m": 26.4,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【按次】gemini-3-flash-preview",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.025
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.025
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【蝴蝶人偶】claude-opus-4-6",
       "vendor": "Anthropic",
       "quota_type": "token",
       "groups": [
@@ -1033,367 +761,79 @@
       ]
     },
     {
-      "name": "【按量】gpt-6.3-astra",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 75,
-          "output_per_1m": 75,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "gpt-ultra-fast",
-          "label": "🦋按量GPT：ultra-fast",
-          "input_per_1m": 75,
-          "output_per_1m": 75,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "按次-gpt-6-astra",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.15
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.15
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "按次k-claude-opus-4-8",
+      "name": "【蝴蝶人偶】claude-sonnet-5",
       "vendor": "Anthropic",
-      "quota_type": "per_request",
+      "quota_type": "token",
       "groups": [
         {
           "name": "default",
           "label": "🦋包含站内全部模型",
-          "price_per_request": 0.08
+          "input_per_1m": 3.6,
+          "output_per_1m": 18,
+          "cache_per_1m": 0.36,
+          "cache_write_per_1m": 4.5
         },
         {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.08
+          "name": "蝴蝶人偶",
+          "label": "🦋按量Claude：CCMAX号池",
+          "input_per_1m": 3.6,
+          "output_per_1m": 18,
+          "cache_per_1m": 0.36,
+          "cache_write_per_1m": 4.5
         }
       ],
       "supported_endpoints": [
+        "anthropic",
         "openai"
       ]
     },
     {
-      "name": "按次2-gpt-6.1-terra",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.08
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.08
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "【Ais按次】gemini-4-hydrogen",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.04
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.04
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "【官逆按量】gemini-4-carbon",
+      "name": "【Ais按量】gemini-3.8-flash",
       "vendor": "Google",
       "quota_type": "token",
       "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 0.525,
+          "output_per_1m": 2.625,
+          "cache_per_1m": 0.0525,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "ais按量",
+          "label": "🦋按量Gemini：ais逆向",
+          "input_per_1m": 0.525,
+          "output_per_1m": 2.625,
+          "cache_per_1m": 0.0525,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "【官逆按量】gemini-4-hydrogen",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 0.6,
+          "output_per_1m": 3,
+          "cache_per_1m": 0.03,
+          "cache_write_per_1m": null
+        },
         {
           "name": "官逆按量",
           "label": "🦋按量Gemini：官逆",
-          "input_per_1m": 1.6,
-          "output_per_1m": 8,
-          "cache_per_1m": 0.08,
+          "input_per_1m": 0.6,
+          "output_per_1m": 3,
+          "cache_per_1m": 0.03,
           "cache_write_per_1m": null
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 1.6,
-          "output_per_1m": 8,
-          "cache_per_1m": 0.08,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "【发条夜莺】gemini-4-neon",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "发条夜莺",
-          "label": null,
-          "input_per_1m": 8.7,
-          "output_per_1m": 43.5,
-          "cache_per_1m": 0.435,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 8.7,
-          "output_per_1m": 43.5,
-          "cache_per_1m": 0.435,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "【Ais按次】gemini-3.8-flash",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.04
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.04
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "【混合按次】gemini-4-argon",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.5
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.5
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "【机械信使】claude-sonnet-5-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 0.74,
-          "output_per_1m": 3.7,
-          "cache_per_1m": 0.037,
-          "cache_write_per_1m": 0.925
-        },
-        {
-          "name": "机械信使",
-          "label": "🦋按量Claude：按量kiro，带缓存",
-          "input_per_1m": 0.74,
-          "output_per_1m": 3.7,
-          "cache_per_1m": 0.037,
-          "cache_write_per_1m": 0.925
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【发条夜莺】gemini-3.8-flash",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 2.175,
-          "output_per_1m": 10.875,
-          "cache_per_1m": 0.2175,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "按次k-claude-opus-4-6-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.08
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.08
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "【T-蝴蝶人偶】claude-opus-5-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "蝴蝶人偶",
-          "label": "🦋按量Claude：CCMAX号池",
-          "input_per_1m": 7,
-          "output_per_1m": 35,
-          "cache_per_1m": 0.7,
-          "cache_write_per_1m": 8.75
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 7,
-          "output_per_1m": 35,
-          "cache_per_1m": 0.7,
-          "cache_write_per_1m": 8.75
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【蝴蝶人偶】claude-sonnet-4-6-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "蝴蝶人偶",
-          "label": "🦋按量Claude：CCMAX号池",
-          "input_per_1m": 5.4,
-          "output_per_1m": 27,
-          "cache_per_1m": 0.54,
-          "cache_write_per_1m": 6.75
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 5.4,
-          "output_per_1m": 27,
-          "cache_per_1m": 0.54,
-          "cache_write_per_1m": 6.75
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【蝴蝶人偶】claude-fable-5-2",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "蝴蝶人偶",
-          "label": "🦋按量Claude：CCMAX号池",
-          "input_per_1m": 14.4,
-          "output_per_1m": 72,
-          "cache_per_1m": 0.36,
-          "cache_write_per_1m": 18
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 14.4,
-          "output_per_1m": 72,
-          "cache_per_1m": 0.36,
-          "cache_write_per_1m": 18
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【混合按次】gemini-4-carbon",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.5
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.5
         }
       ],
       "supported_endpoints": [
@@ -1429,8 +869,142 @@
       ]
     },
     {
-      "name": "按次-grok-4.6",
-      "vendor": "xAI",
+      "name": "【仿生玫瑰-gcp】gemini-3.8-flash",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 0.54,
+          "output_per_1m": 2.7,
+          "cache_per_1m": 0.054,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "仿生玫瑰",
+          "label": "🦋按量Gemini：anti和gcp",
+          "input_per_1m": 0.54,
+          "output_per_1m": 2.7,
+          "cache_per_1m": 0.054,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "【仿生玫瑰-anti】gemini-3.8-flash",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 0.54,
+          "output_per_1m": 2.7,
+          "cache_per_1m": 0.054,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "仿生玫瑰",
+          "label": "🦋按量Gemini：anti和gcp",
+          "input_per_1m": 0.54,
+          "output_per_1m": 2.7,
+          "cache_per_1m": 0.054,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "【机械信使】claude-opus-5-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 1.48,
+          "output_per_1m": 7.4,
+          "cache_per_1m": 0.074,
+          "cache_write_per_1m": 1.85
+        },
+        {
+          "name": "机械信使",
+          "label": "🦋按量Claude：按量kiro，带缓存",
+          "input_per_1m": 1.48,
+          "output_per_1m": 7.4,
+          "cache_per_1m": 0.074,
+          "cache_write_per_1m": 1.85
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "按次满血k-claude-opus-4-6-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.25
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.25
+        },
+        {
+          "name": "勿选",
+          "label": null,
+          "price_per_request": 0.25
+        }
+      ],
+      "supported_endpoints": [
+        "openai",
+        "anthropic"
+      ]
+    },
+    {
+      "name": "【官逆按量】gemini-4-neon",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 1.2,
+          "output_per_1m": 6,
+          "cache_per_1m": 0.06,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "官逆按量",
+          "label": "🦋按量Gemini：官逆",
+          "input_per_1m": 1.2,
+          "output_per_1m": 6,
+          "cache_per_1m": 0.06,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "按次-gpt-6.1-terra",
+      "vendor": "OpenAI",
       "quota_type": "per_request",
       "groups": [
         {
@@ -1475,119 +1049,78 @@
       ]
     },
     {
-      "name": "【仿生玫瑰-gcp】gemini-3.8-flash",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 0.54,
-          "output_per_1m": 2.7,
-          "cache_per_1m": 0.054,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "仿生玫瑰",
-          "label": "🦋按量Gemini：anti和gcp",
-          "input_per_1m": 0.54,
-          "output_per_1m": 2.7,
-          "cache_per_1m": 0.054,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "【Ais按量】gemini-4-hydrogen",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 1.05,
-          "output_per_1m": 5.25,
-          "cache_per_1m": 0.0525,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "ais按量",
-          "label": "🦋按量Gemini：ais逆向",
-          "input_per_1m": 1.05,
-          "output_per_1m": 5.25,
-          "cache_per_1m": 0.0525,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "【官逆按次】gemini-3.8-flash",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.02
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "【按次】gemini-3-flash-preview",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.025
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.025
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "【T-蝴蝶人偶】claude-fable-5-2",
+      "name": "【机械信使】claude-opus-4-8",
       "vendor": "Anthropic",
       "quota_type": "token",
       "groups": [
         {
           "name": "default",
           "label": "🦋包含站内全部模型",
-          "input_per_1m": 11.2,
-          "output_per_1m": 56,
-          "cache_per_1m": 0.28,
-          "cache_write_per_1m": 14
+          "input_per_1m": 1.85,
+          "output_per_1m": 9.25,
+          "cache_per_1m": 0.185,
+          "cache_write_per_1m": 2.3125
         },
+        {
+          "name": "机械信使",
+          "label": "🦋按量Claude：按量kiro，带缓存",
+          "input_per_1m": 1.85,
+          "output_per_1m": 9.25,
+          "cache_per_1m": 0.185,
+          "cache_write_per_1m": 2.3125
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "【按量】gpt-6-astra",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 75,
+          "output_per_1m": 75,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "gpt-ultra-fast",
+          "label": "🦋按量GPT：ultra-fast",
+          "input_per_1m": 75,
+          "output_per_1m": 75,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【蝴蝶人偶】claude-sonnet-5-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
         {
           "name": "蝴蝶人偶",
           "label": "🦋按量Claude：CCMAX号池",
-          "input_per_1m": 11.2,
-          "output_per_1m": 56,
-          "cache_per_1m": 0.28,
-          "cache_write_per_1m": 14
+          "input_per_1m": 3.6,
+          "output_per_1m": 18,
+          "cache_per_1m": 0.36,
+          "cache_write_per_1m": 4.5
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 3.6,
+          "output_per_1m": 18,
+          "cache_per_1m": 0.36,
+          "cache_write_per_1m": 4.5
         }
       ],
       "supported_endpoints": [
@@ -1601,13 +1134,13 @@
       "quota_type": "per_request",
       "groups": [
         {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
           "price_per_request": 0.08
         },
         {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
+          "name": "default",
+          "label": "🦋包含站内全部模型",
           "price_per_request": 0.08
         }
       ],
@@ -1617,25 +1150,177 @@
       ]
     },
     {
-      "name": "【机械信使】claude-opus-5",
+      "name": "按次2-gpt-6-sol",
+      "vendor": "OpenAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.09
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.09
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【蝴蝶人偶】claude-opus-5-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "蝴蝶人偶",
+          "label": "🦋按量Claude：CCMAX号池",
+          "input_per_1m": 7.2,
+          "output_per_1m": 36,
+          "cache_per_1m": 0.36,
+          "cache_write_per_1m": 9
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 7.2,
+          "output_per_1m": 36,
+          "cache_per_1m": 0.36,
+          "cache_write_per_1m": 9
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "【按量】gpt-6.2-astra",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "gpt-ultra-fast",
+          "label": "🦋按量GPT：ultra-fast",
+          "input_per_1m": 75,
+          "output_per_1m": 75,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 75,
+          "output_per_1m": 75,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【按量】gpt-6.3-astra",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 75,
+          "output_per_1m": 75,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "gpt-ultra-fast",
+          "label": "🦋按量GPT：ultra-fast",
+          "input_per_1m": 75,
+          "output_per_1m": 75,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【机械信使】claude-sonnet-4-6-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "机械信使",
+          "label": "🦋按量Claude：按量kiro，带缓存",
+          "input_per_1m": 1.11,
+          "output_per_1m": 5.55,
+          "cache_per_1m": 0.11,
+          "cache_write_per_1m": 1.3875
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 1.11,
+          "output_per_1m": 5.55,
+          "cache_per_1m": 0.11,
+          "cache_write_per_1m": 1.3875
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "【按量】deepseek-v4.1-flash-1017",
+      "vendor": "DeepSeek",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 1.5,
+          "output_per_1m": 6,
+          "cache_per_1m": 0.03,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "ds按量",
+          "label": "🦋按量DeepSeek",
+          "input_per_1m": 1.5,
+          "output_per_1m": 6,
+          "cache_per_1m": 0.03,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【爱神的箭】claude-opus-4-6",
       "vendor": "Anthropic",
       "quota_type": "token",
       "groups": [
         {
           "name": "default",
           "label": "🦋包含站内全部模型",
-          "input_per_1m": 1.85,
-          "output_per_1m": 9.25,
-          "cache_per_1m": 0.185,
-          "cache_write_per_1m": 2.313
+          "input_per_1m": 7,
+          "output_per_1m": 35,
+          "cache_per_1m": 0.7,
+          "cache_write_per_1m": 8.75
         },
         {
-          "name": "机械信使",
-          "label": "🦋按量Claude：按量kiro，带缓存",
-          "input_per_1m": 1.85,
-          "output_per_1m": 9.25,
-          "cache_per_1m": 0.185,
-          "cache_write_per_1m": 2.313
+          "name": "爱神的箭",
+          "label": "🦋按量Claude：逆向混合CC",
+          "input_per_1m": 7,
+          "output_per_1m": 35,
+          "cache_per_1m": 0.7,
+          "cache_write_per_1m": 8.75
         }
       ],
       "supported_endpoints": [
@@ -1671,51 +1356,25 @@
       ]
     },
     {
-      "name": "按次满血k-claude-opus-5",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "勿选",
-          "label": null,
-          "price_per_request": 0.25
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.25
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.25
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【蝴蝶人偶】claude-sonnet-5",
+      "name": "【T-蝴蝶人偶】claude-opus-5-5-thinking",
       "vendor": "Anthropic",
       "quota_type": "token",
       "groups": [
         {
           "name": "蝴蝶人偶",
           "label": "🦋按量Claude：CCMAX号池",
-          "input_per_1m": 3.6,
-          "output_per_1m": 18,
-          "cache_per_1m": 0.36,
-          "cache_write_per_1m": 4.5
+          "input_per_1m": 5.6,
+          "output_per_1m": 28,
+          "cache_per_1m": 0.28,
+          "cache_write_per_1m": 7
         },
         {
           "name": "default",
           "label": "🦋包含站内全部模型",
-          "input_per_1m": 3.6,
-          "output_per_1m": 18,
-          "cache_per_1m": 0.36,
-          "cache_write_per_1m": 4.5
+          "input_per_1m": 5.6,
+          "output_per_1m": 28,
+          "cache_per_1m": 0.28,
+          "cache_write_per_1m": 7
         }
       ],
       "supported_endpoints": [
@@ -1724,67 +1383,52 @@
       ]
     },
     {
-      "name": "【Ver按次】gemini-2.5-pro",
-      "vendor": "Google",
-      "quota_type": "per_request",
+      "name": "【蝴蝶人偶】claude-opus-4-8",
+      "vendor": "Anthropic",
+      "quota_type": "token",
       "groups": [
         {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.1
+          "name": "蝴蝶人偶",
+          "label": "🦋按量Claude：CCMAX号池",
+          "input_per_1m": 9,
+          "output_per_1m": 45,
+          "cache_per_1m": 0.9,
+          "cache_write_per_1m": 11.25
         },
         {
           "name": "default",
           "label": "🦋包含站内全部模型",
-          "price_per_request": 0.1
+          "input_per_1m": 9,
+          "output_per_1m": 45,
+          "cache_per_1m": 0.9,
+          "cache_write_per_1m": 11.25
         }
       ],
       "supported_endpoints": [
-        "gemini",
+        "anthropic",
         "openai"
       ]
     },
     {
-      "name": "【爱神的箭】claude-opus-5-5",
-      "vendor": "Anthropic",
+      "name": "【发条夜莺】gemini-4-neon",
+      "vendor": "Google",
       "quota_type": "token",
       "groups": [
         {
           "name": "default",
           "label": "🦋包含站内全部模型",
-          "input_per_1m": 5.6,
-          "output_per_1m": 28,
-          "cache_per_1m": 0.28,
-          "cache_write_per_1m": 7
+          "input_per_1m": 8.7,
+          "output_per_1m": 43.5,
+          "cache_per_1m": 0.435,
+          "cache_write_per_1m": null
         },
         {
-          "name": "爱神的箭",
-          "label": "🦋按量Claude：逆向混合CC",
-          "input_per_1m": 5.6,
-          "output_per_1m": 28,
-          "cache_per_1m": 0.28,
-          "cache_write_per_1m": 7
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【Anti按次】gemini-4-hydrogen",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.05
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.05
+          "name": "发条夜莺",
+          "label": null,
+          "input_per_1m": 8.7,
+          "output_per_1m": 43.5,
+          "cache_per_1m": 0.435,
+          "cache_write_per_1m": null
         }
       ],
       "supported_endpoints": [
@@ -1818,728 +1462,95 @@
       ]
     },
     {
-      "name": "gpt-image-2.5-flare",
+      "name": "【Ais按次】gemini-3.8-flash",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.04
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.04
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【蝴蝶人偶】claude-sonnet-4-6",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "蝴蝶人偶",
+          "label": "🦋按量Claude：CCMAX号池",
+          "input_per_1m": 5.4,
+          "output_per_1m": 27,
+          "cache_per_1m": 0.54,
+          "cache_write_per_1m": 6.75
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 5.4,
+          "output_per_1m": 27,
+          "cache_per_1m": 0.54,
+          "cache_write_per_1m": 6.75
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "按次满血k-claude-opus-5",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "勿选",
+          "label": null,
+          "price_per_request": 0.25
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.25
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.25
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "按次-gpt-6-astra",
       "vendor": "OpenAI",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "所有按次",
           "label": "🦋所有按次计费模型",
-          "price_per_request": 0.08
+          "price_per_request": 0.15
         },
         {
           "name": "default",
           "label": "🦋包含站内全部模型",
-          "price_per_request": 0.08
+          "price_per_request": 0.15
         }
       ],
       "supported_endpoints": [
-        "image-generation",
-        "openai"
-      ]
-    },
-    {
-      "name": "【蝴蝶人偶】claude-opus-5-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 7.2,
-          "output_per_1m": 36,
-          "cache_per_1m": 0.36,
-          "cache_write_per_1m": 9
-        },
-        {
-          "name": "蝴蝶人偶",
-          "label": "🦋按量Claude：CCMAX号池",
-          "input_per_1m": 7.2,
-          "output_per_1m": 36,
-          "cache_per_1m": 0.36,
-          "cache_write_per_1m": 9
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【发条夜莺】gemini-3.1-pro-preview",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "发条夜莺",
-          "label": null,
-          "input_per_1m": 4.4,
-          "output_per_1m": 26.4,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 4.4,
-          "output_per_1m": 26.4,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "【蝴蝶人偶】claude-opus-4-6",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 9,
-          "output_per_1m": 45,
-          "cache_per_1m": 0.9,
-          "cache_write_per_1m": 11.25
-        },
-        {
-          "name": "蝴蝶人偶",
-          "label": "🦋按量Claude：CCMAX号池",
-          "input_per_1m": 9,
-          "output_per_1m": 45,
-          "cache_per_1m": 0.9,
-          "cache_write_per_1m": 11.25
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【正ver按次】gemini-4-carbon",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.8
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.8
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "【T-蝴蝶人偶】claude-opus-5-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 5.6,
-          "output_per_1m": 28,
-          "cache_per_1m": 0.28,
-          "cache_write_per_1m": 7
-        },
-        {
-          "name": "蝴蝶人偶",
-          "label": "🦋按量Claude：CCMAX号池",
-          "input_per_1m": 5.6,
-          "output_per_1m": 28,
-          "cache_per_1m": 0.28,
-          "cache_write_per_1m": 7
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【爱神的箭】claude-opus-4-6",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 7,
-          "output_per_1m": 35,
-          "cache_per_1m": 0.7,
-          "cache_write_per_1m": 8.75
-        },
-        {
-          "name": "爱神的箭",
-          "label": "🦋按量Claude：逆向混合CC",
-          "input_per_1m": 7,
-          "output_per_1m": 35,
-          "cache_per_1m": 0.7,
-          "cache_write_per_1m": 8.75
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "按次满血k-claude-opus-5-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "勿选",
-          "label": null,
-          "price_per_request": 0.25
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.25
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.25
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【官逆按次】gemini-4-carbon",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.04
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.04
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "【发条夜莺】gemini-4-hydrogen",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 4.35,
-          "output_per_1m": 21.75,
-          "cache_per_1m": 0.2175,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "发条夜莺",
-          "label": null,
-          "input_per_1m": 4.35,
-          "output_per_1m": 21.75,
-          "cache_per_1m": 0.2175,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "【机械信使】claude-opus-4-8",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 1.85,
-          "output_per_1m": 9.25,
-          "cache_per_1m": 0.185,
-          "cache_write_per_1m": 2.3125
-        },
-        {
-          "name": "机械信使",
-          "label": "🦋按量Claude：按量kiro，带缓存",
-          "input_per_1m": 1.85,
-          "output_per_1m": 9.25,
-          "cache_per_1m": 0.185,
-          "cache_write_per_1m": 2.3125
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【按次】deepseek-v4.1-flash-1017",
-      "vendor": "DeepSeek",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.04
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.04
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "按次k-claude-sonnet-5",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.06
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.06
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "【Ais按量】gemini-3.8-flash",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 0.525,
-          "output_per_1m": 2.625,
-          "cache_per_1m": 0.0525,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "ais按量",
-          "label": "🦋按量Gemini：ais逆向",
-          "input_per_1m": 0.525,
-          "output_per_1m": 2.625,
-          "cache_per_1m": 0.0525,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "按次满血k-claude-opus-4-7",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "勿选",
-          "label": null,
-          "price_per_request": 0.25
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.25
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.25
-        }
-      ],
-      "supported_endpoints": [
-        "openai",
-        "anthropic"
-      ]
-    },
-    {
-      "name": "按次满血k-claude-sonnet-5-5",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "勿选",
-          "label": null,
-          "price_per_request": 0.2
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.2
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.2
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【仿生玫瑰-anti】gemini-4-hydrogen",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 1.08,
-          "output_per_1m": 5.4,
-          "cache_per_1m": 0.054,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "仿生玫瑰",
-          "label": "🦋按量Gemini：anti和gcp",
-          "input_per_1m": 1.08,
-          "output_per_1m": 5.4,
-          "cache_per_1m": 0.054,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "【Ais按次】gemini-4-neon",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.13
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.13
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "【机械信使】claude-opus-5-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 1.85,
-          "output_per_1m": 9.25,
-          "cache_per_1m": 0.185,
-          "cache_write_per_1m": 2.313
-        },
-        {
-          "name": "机械信使",
-          "label": "🦋按量Claude：按量kiro，带缓存",
-          "input_per_1m": 1.85,
-          "output_per_1m": 9.25,
-          "cache_per_1m": 0.185,
-          "cache_write_per_1m": 2.313
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【蝴蝶人偶】claude-opus-4-6-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "蝴蝶人偶",
-          "label": "🦋按量Claude：CCMAX号池",
-          "input_per_1m": 9,
-          "output_per_1m": 45,
-          "cache_per_1m": 0.9,
-          "cache_write_per_1m": 11.25
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 9,
-          "output_per_1m": 45,
-          "cache_per_1m": 0.9,
-          "cache_write_per_1m": 11.25
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【仿生玫瑰-gcp】gemini-4-hydrogen",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 1.08,
-          "output_per_1m": 5.4,
-          "cache_per_1m": 0.054,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "仿生玫瑰",
-          "label": "🦋按量Gemini：anti和gcp",
-          "input_per_1m": 1.08,
-          "output_per_1m": 5.4,
-          "cache_per_1m": 0.054,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "【发条夜莺】gemini-4-argon",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "发条夜莺",
-          "label": null,
-          "input_per_1m": 11.6,
-          "output_per_1m": 58,
-          "cache_per_1m": 0.58,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 11.6,
-          "output_per_1m": 58,
-          "cache_per_1m": 0.58,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "【蝴蝶人偶】claude-opus-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "蝴蝶人偶",
-          "label": "🦋按量Claude：CCMAX号池",
-          "input_per_1m": 9,
-          "output_per_1m": 45,
-          "cache_per_1m": 0.9,
-          "cache_write_per_1m": 11.25
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 9,
-          "output_per_1m": 45,
-          "cache_per_1m": 0.9,
-          "cache_write_per_1m": 11.25
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【蝴蝶人偶】claude-sonnet-5-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "蝴蝶人偶",
-          "label": "🦋按量Claude：CCMAX号池",
-          "input_per_1m": 3.6,
-          "output_per_1m": 18,
-          "cache_per_1m": 0.36,
-          "cache_write_per_1m": 4.5
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 3.6,
-          "output_per_1m": 18,
-          "cache_per_1m": 0.36,
-          "cache_write_per_1m": 4.5
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【机械信使】claude-opus-4-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 1.85,
-          "output_per_1m": 9.25,
-          "cache_per_1m": 0.185,
-          "cache_write_per_1m": 2.3125
-        },
-        {
-          "name": "机械信使",
-          "label": "🦋按量Claude：按量kiro，带缓存",
-          "input_per_1m": 1.85,
-          "output_per_1m": 9.25,
-          "cache_per_1m": 0.185,
-          "cache_write_per_1m": 2.3125
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "按次2-gpt-6.1-sol",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.11
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.11
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "按次k-claude-opus-4-6",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.08
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.08
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "【机械信使】claude-opus-4-7",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 1.85,
-          "output_per_1m": 9.25,
-          "cache_per_1m": 0.185,
-          "cache_write_per_1m": 2.3125
-        },
-        {
-          "name": "机械信使",
-          "label": "🦋按量Claude：按量kiro，带缓存",
-          "input_per_1m": 1.85,
-          "output_per_1m": 9.25,
-          "cache_per_1m": 0.185,
-          "cache_write_per_1m": 2.3125
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【机械信使】claude-sonnet-4-6-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 1.11,
-          "output_per_1m": 5.55,
-          "cache_per_1m": 0.11,
-          "cache_write_per_1m": 1.3875
-        },
-        {
-          "name": "机械信使",
-          "label": "🦋按量Claude：按量kiro，带缓存",
-          "input_per_1m": 1.11,
-          "output_per_1m": 5.55,
-          "cache_per_1m": 0.11,
-          "cache_write_per_1m": 1.3875
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
         "openai"
       ]
     },
@@ -2564,338 +1575,25 @@
       ]
     },
     {
-      "name": "【按次】deepseek-v4.1-flash-1214",
-      "vendor": "DeepSeek",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.04
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.04
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "【T-蝴蝶人偶】claude-opus-5-5-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "蝴蝶人偶",
-          "label": "🦋按量Claude：CCMAX号池",
-          "input_per_1m": 5.6,
-          "output_per_1m": 28,
-          "cache_per_1m": 0.28,
-          "cache_write_per_1m": 7
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 5.6,
-          "output_per_1m": 28,
-          "cache_per_1m": 0.28,
-          "cache_write_per_1m": 7
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【Anti按次】gemini-4-neon",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.1
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.1
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "【官逆按量】gemini-4-neon",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 1.2,
-          "output_per_1m": 6,
-          "cache_per_1m": 0.06,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "官逆按量",
-          "label": "🦋按量Gemini：官逆",
-          "input_per_1m": 1.2,
-          "output_per_1m": 6,
-          "cache_per_1m": 0.06,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "按次-gpt-6-sol",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.05
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.05
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "按次-grok-4.7",
-      "vendor": "xAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.04
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.04
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "【仿生玫瑰-anti】gemini-4-neon",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 2.16,
-          "output_per_1m": 10.8,
-          "cache_per_1m": 0.108,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "仿生玫瑰",
-          "label": "🦋按量Gemini：anti和gcp",
-          "input_per_1m": 2.16,
-          "output_per_1m": 10.8,
-          "cache_per_1m": 0.108,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "【爱神的箭】claude-opus-5",
+      "name": "【机械信使】claude-opus-4-6",
       "vendor": "Anthropic",
       "quota_type": "token",
       "groups": [
         {
           "name": "default",
           "label": "🦋包含站内全部模型",
-          "input_per_1m": 7,
-          "output_per_1m": 35,
-          "cache_per_1m": 0.7,
-          "cache_write_per_1m": 8.75
+          "input_per_1m": 1.85,
+          "output_per_1m": 9.25,
+          "cache_per_1m": 0.185,
+          "cache_write_per_1m": 2.3125
         },
         {
-          "name": "爱神的箭",
-          "label": "🦋按量Claude：逆向混合CC",
-          "input_per_1m": 7,
-          "output_per_1m": 35,
-          "cache_per_1m": 0.7,
-          "cache_write_per_1m": 8.75
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【蝴蝶人偶】claude-fable-5-1",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 18,
-          "output_per_1m": 90,
-          "cache_per_1m": 0.45,
-          "cache_write_per_1m": 22.5
-        },
-        {
-          "name": "蝴蝶人偶",
-          "label": "🦋按量Claude：CCMAX号池",
-          "input_per_1m": 18,
-          "output_per_1m": 90,
-          "cache_per_1m": 0.45,
-          "cache_write_per_1m": 22.5
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "【按量】gpt-6-astra",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 75,
-          "output_per_1m": 75,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "gpt-ultra-fast",
-          "label": "🦋按量GPT：ultra-fast",
-          "input_per_1m": 75,
-          "output_per_1m": 75,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "按次-gpt-6.1-terra",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.04
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.04
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "按次满血k-claude-opus-4-8",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.25
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.25
-        },
-        {
-          "name": "勿选",
-          "label": null,
-          "price_per_request": 0.25
-        }
-      ],
-      "supported_endpoints": [
-        "openai",
-        "anthropic"
-      ]
-    },
-    {
-      "name": "【按量】gpt-6.2-astra",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 75,
-          "output_per_1m": 75,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "gpt-ultra-fast",
-          "label": "🦋按量GPT：ultra-fast",
-          "input_per_1m": 75,
-          "output_per_1m": 75,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "【蝴蝶人偶】claude-fable-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "蝴蝶人偶",
-          "label": "🦋按量Claude：CCMAX号池",
-          "input_per_1m": 18,
-          "output_per_1m": 90,
-          "cache_per_1m": 1.8,
-          "cache_write_per_1m": 22.5
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 18,
-          "output_per_1m": 90,
-          "cache_per_1m": 1.8,
-          "cache_write_per_1m": 22.5
+          "name": "机械信使",
+          "label": "🦋按量Claude：按量kiro，带缓存",
+          "input_per_1m": 1.85,
+          "output_per_1m": 9.25,
+          "cache_per_1m": 0.185,
+          "cache_write_per_1m": 2.3125
         }
       ],
       "supported_endpoints": [
@@ -2931,19 +1629,126 @@
       ]
     },
     {
-      "name": "【Ais按次】gemini-3.1-pro-preview",
-      "vendor": "Google",
+      "name": "按次满血k-claude-opus-4-6",
+      "vendor": "Anthropic",
       "quota_type": "per_request",
       "groups": [
         {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.25
+        },
+        {
           "name": "所有按次",
           "label": "🦋所有按次计费模型",
-          "price_per_request": 0.06
+          "price_per_request": 0.25
+        },
+        {
+          "name": "勿选",
+          "label": null,
+          "price_per_request": 0.25
+        }
+      ],
+      "supported_endpoints": [
+        "openai",
+        "anthropic"
+      ]
+    },
+    {
+      "name": "【T-蝴蝶人偶】claude-fable-5-2",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 11.2,
+          "output_per_1m": 56,
+          "cache_per_1m": 0.28,
+          "cache_write_per_1m": 14
+        },
+        {
+          "name": "蝴蝶人偶",
+          "label": "🦋按量Claude：CCMAX号池",
+          "input_per_1m": 11.2,
+          "output_per_1m": 56,
+          "cache_per_1m": 0.28,
+          "cache_write_per_1m": 14
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "【蝴蝶人偶】claude-fable-5-1",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "蝴蝶人偶",
+          "label": "🦋按量Claude：CCMAX号池",
+          "input_per_1m": 18,
+          "output_per_1m": 90,
+          "cache_per_1m": 0.45,
+          "cache_write_per_1m": 22.5
         },
         {
           "name": "default",
           "label": "🦋包含站内全部模型",
-          "price_per_request": 0.06
+          "input_per_1m": 18,
+          "output_per_1m": 90,
+          "cache_per_1m": 0.45,
+          "cache_write_per_1m": 22.5
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "【蝴蝶人偶】claude-opus-4-6-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "蝴蝶人偶",
+          "label": "🦋按量Claude：CCMAX号池",
+          "input_per_1m": 9,
+          "output_per_1m": 45,
+          "cache_per_1m": 0.9,
+          "cache_write_per_1m": 11.25
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 9,
+          "output_per_1m": 45,
+          "cache_per_1m": 0.9,
+          "cache_write_per_1m": 11.25
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "按次-grok-4.6",
+      "vendor": "xAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.04
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.04
         }
       ],
       "supported_endpoints": [
@@ -2951,19 +1756,199 @@
       ]
     },
     {
-      "name": "按次2-gpt-5.6-sol",
+      "name": "【Ais按量】gemini-4-hydrogen",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 1.05,
+          "output_per_1m": 5.25,
+          "cache_per_1m": 0.0525,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "ais按量",
+          "label": "🦋按量Gemini：ais逆向",
+          "input_per_1m": 1.05,
+          "output_per_1m": 5.25,
+          "cache_per_1m": 0.0525,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "【发条夜莺】gemini-3.8-flash",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 2.175,
+          "output_per_1m": 10.875,
+          "cache_per_1m": 0.2175,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "发条夜莺",
+          "label": null,
+          "input_per_1m": 2.175,
+          "output_per_1m": 10.875,
+          "cache_per_1m": 0.2175,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "按次满血k-claude-sonnet-5-5",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "勿选",
+          "label": null,
+          "price_per_request": 0.2
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.2
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.2
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "【Anti按次】gemini-4-hydrogen",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.05
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.05
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【仿生玫瑰-anti】gemini-4-carbon",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "仿生玫瑰",
+          "label": "🦋按量Gemini：anti和gcp",
+          "input_per_1m": 2.88,
+          "output_per_1m": 14.4,
+          "cache_per_1m": 0.144,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 2.88,
+          "output_per_1m": 14.4,
+          "cache_per_1m": 0.144,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "【机械信使】claude-sonnet-4-6",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 1.11,
+          "output_per_1m": 5.55,
+          "cache_per_1m": 0.11,
+          "cache_write_per_1m": 1.3875
+        },
+        {
+          "name": "机械信使",
+          "label": "🦋按量Claude：按量kiro，带缓存",
+          "input_per_1m": 1.11,
+          "output_per_1m": 5.55,
+          "cache_per_1m": 0.11,
+          "cache_write_per_1m": 1.3875
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "【蝴蝶人偶】claude-opus-5-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 9,
+          "output_per_1m": 45,
+          "cache_per_1m": 0.9,
+          "cache_write_per_1m": 11.25
+        },
+        {
+          "name": "蝴蝶人偶",
+          "label": "🦋按量Claude：CCMAX号池",
+          "input_per_1m": 9,
+          "output_per_1m": 45,
+          "cache_per_1m": 0.9,
+          "cache_write_per_1m": 11.25
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "按次-gpt-6.3-astra",
       "vendor": "OpenAI",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "所有按次",
           "label": "🦋所有按次计费模型",
-          "price_per_request": 0.1
+          "price_per_request": 0.2
         },
         {
           "name": "default",
           "label": "🦋包含站内全部模型",
-          "price_per_request": 0.1
+          "price_per_request": 0.2
         }
       ],
       "supported_endpoints": [
@@ -2971,19 +1956,427 @@
       ]
     },
     {
-      "name": "【官逆按次】gemini-4-hydrogen",
+      "name": "【抗截断按次】gemini-4-neon",
       "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "default",
           "label": "🦋包含站内全部模型",
-          "price_per_request": 0.035
+          "price_per_request": 0.16
         },
         {
           "name": "所有按次",
           "label": "🦋所有按次计费模型",
-          "price_per_request": 0.035
+          "price_per_request": 0.16
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "按次-grok-4.7",
+      "vendor": "xAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.04
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.04
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "按次k-claude-opus-4-6-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.08
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.08
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【T-蝴蝶人偶】claude-sonnet-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 2.8,
+          "output_per_1m": 14,
+          "cache_per_1m": 0.28,
+          "cache_write_per_1m": 3.5
+        },
+        {
+          "name": "蝴蝶人偶",
+          "label": "🦋按量Claude：CCMAX号池",
+          "input_per_1m": 2.8,
+          "output_per_1m": 14,
+          "cache_per_1m": 0.28,
+          "cache_write_per_1m": 3.5
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "【蝴蝶人偶】claude-sonnet-5-6",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "蝴蝶人偶",
+          "label": "🦋按量Claude：CCMAX号池",
+          "input_per_1m": 3.6,
+          "output_per_1m": 18,
+          "cache_per_1m": 0.36,
+          "cache_write_per_1m": 4.5
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 3.6,
+          "output_per_1m": 18,
+          "cache_per_1m": 0.36,
+          "cache_write_per_1m": 4.5
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "【发条夜莺】gemini-4-argon",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 11.6,
+          "output_per_1m": 58,
+          "cache_per_1m": 0.58,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "发条夜莺",
+          "label": null,
+          "input_per_1m": 11.6,
+          "output_per_1m": 58,
+          "cache_per_1m": 0.58,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【按量】deepseek-v4.1-flash-1214",
+      "vendor": "DeepSeek",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "ds按量",
+          "label": "🦋按量DeepSeek",
+          "input_per_1m": 1.5,
+          "output_per_1m": 6,
+          "cache_per_1m": 0.03,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 1.5,
+          "output_per_1m": 6,
+          "cache_per_1m": 0.03,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【官逆按次】gemini-4-carbon",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.04
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.04
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【逆��按量】gemini-3.1-pro-preview",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 75,
+          "output_per_1m": 75,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "gemini逆向按量",
+          "label": "🦋按量Gemini：逆向",
+          "input_per_1m": 75,
+          "output_per_1m": 75,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "【逆向按量】gemini-4-carbon",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 4.4,
+          "output_per_1m": 22,
+          "cache_per_1m": 0.22,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "gemini逆向按量",
+          "label": "🦋按量Gemini：逆向",
+          "input_per_1m": 4.4,
+          "output_per_1m": 22,
+          "cache_per_1m": 0.22,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "按次2-gpt-6-astra",
+      "vendor": "OpenAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.27
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.27
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【机械信使】claude-opus-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 1.85,
+          "output_per_1m": 9.25,
+          "cache_per_1m": 0.185,
+          "cache_write_per_1m": 2.313
+        },
+        {
+          "name": "机械信使",
+          "label": "🦋按量Claude：按量kiro，带缓存",
+          "input_per_1m": 1.85,
+          "output_per_1m": 9.25,
+          "cache_per_1m": 0.185,
+          "cache_write_per_1m": 2.313
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "【仿生玫瑰-anti】gemini-4-neon",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 2.16,
+          "output_per_1m": 10.8,
+          "cache_per_1m": 0.108,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "仿生玫瑰",
+          "label": "🦋按量Gemini：anti和gcp",
+          "input_per_1m": 2.16,
+          "output_per_1m": 10.8,
+          "cache_per_1m": 0.108,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "【蝴蝶人偶】claude-sonnet-4-6-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "蝴蝶人偶",
+          "label": "🦋按量Claude：CCMAX号池",
+          "input_per_1m": 5.4,
+          "output_per_1m": 27,
+          "cache_per_1m": 0.54,
+          "cache_write_per_1m": 6.75
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 5.4,
+          "output_per_1m": 27,
+          "cache_per_1m": 0.54,
+          "cache_write_per_1m": 6.75
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "按次满血k-claude-opus-4-7-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.25
+        },
+        {
+          "name": "勿选",
+          "label": null,
+          "price_per_request": 0.25
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.25
+        }
+      ],
+      "supported_endpoints": [
+        "openai",
+        "anthropic"
+      ]
+    },
+    {
+      "name": "gpt-image-2.5-sunburst",
+      "vendor": "OpenAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.08
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.08
+        }
+      ],
+      "supported_endpoints": [
+        "image-generation",
+        "openai"
+      ]
+    },
+    {
+      "name": "按次k-claude-opus-5",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.08
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.08
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "按次k-claude-opus-4-6",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.08
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.08
         }
       ],
       "supported_endpoints": [
@@ -3038,24 +2431,92 @@
       ]
     },
     {
-      "name": "按次满血k-claude-opus-5-5",
+      "name": "【T-蝴蝶人偶】claude-opus-5-5",
       "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 5.6,
+          "output_per_1m": 28,
+          "cache_per_1m": 0.28,
+          "cache_write_per_1m": 7
+        },
+        {
+          "name": "蝴蝶人偶",
+          "label": "🦋按量Claude：CCMAX号池",
+          "input_per_1m": 5.6,
+          "output_per_1m": 28,
+          "cache_per_1m": 0.28,
+          "cache_write_per_1m": 7
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "【官逆按次】gemini-4-neon",
+      "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "default",
           "label": "🦋包含站内全部模型",
-          "price_per_request": 0.25
+          "price_per_request": 0.04
         },
         {
           "name": "所有按次",
           "label": "🦋所有按次计费模型",
-          "price_per_request": 0.25
+          "price_per_request": 0.04
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【混合按次】gemini-4-carbon",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.5
         },
         {
-          "name": "勿选",
-          "label": null,
-          "price_per_request": 0.25
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.5
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【爱神的箭】claude-sonnet-4-6",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 4.2,
+          "output_per_1m": 21,
+          "cache_per_1m": 0.42,
+          "cache_write_per_1m": 5.25
+        },
+        {
+          "name": "爱神的箭",
+          "label": "🦋按量Claude：逆向混合CC",
+          "input_per_1m": 4.2,
+          "output_per_1m": 21,
+          "cache_per_1m": 0.42,
+          "cache_write_per_1m": 5.25
         }
       ],
       "supported_endpoints": [
@@ -3069,16 +2530,16 @@
       "quota_type": "token",
       "groups": [
         {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
+          "name": "蝴蝶人偶",
+          "label": "🦋按量Claude：CCMAX号池",
           "input_per_1m": 0.18,
           "output_per_1m": 0.9,
           "cache_per_1m": 0.018,
           "cache_write_per_1m": 0.225
         },
         {
-          "name": "蝴蝶人偶",
-          "label": "🦋按量Claude：CCMAX号池",
+          "name": "default",
+          "label": "🦋包含站内全部模型",
           "input_per_1m": 0.18,
           "output_per_1m": 0.9,
           "cache_per_1m": 0.018,
@@ -3087,26 +2548,6 @@
       ],
       "supported_endpoints": [
         "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "按次2-gpt-6-sol",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.09
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.09
-        }
-      ],
-      "supported_endpoints": [
         "openai"
       ]
     },
@@ -3131,7 +2572,313 @@
       ]
     },
     {
-      "name": "【机械信使】claude-opus-4-6",
+      "name": "按次2-gpt-6.1-sol",
+      "vendor": "OpenAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.11
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.11
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "按次满血k-claude-opus-5-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "勿选",
+          "label": null,
+          "price_per_request": 0.25
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.25
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.25
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "按次-gpt-5.5",
+      "vendor": "OpenAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.05
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.05
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【Ver按次】gemini-3.1-pro-preview",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.1
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.1
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【仿生玫瑰-gcp】gemini-4-hydrogen",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 1.08,
+          "output_per_1m": 5.4,
+          "cache_per_1m": 0.054,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "仿生玫瑰",
+          "label": "🦋按量Gemini：anti和gcp",
+          "input_per_1m": 1.08,
+          "output_per_1m": 5.4,
+          "cache_per_1m": 0.054,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "【T-蝴蝶人偶】claude-opus-5-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "蝴蝶人偶",
+          "label": "🦋按量Claude：CCMAX号池",
+          "input_per_1m": 7,
+          "output_per_1m": 35,
+          "cache_per_1m": 0.7,
+          "cache_write_per_1m": 8.75
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 7,
+          "output_per_1m": 35,
+          "cache_per_1m": 0.7,
+          "cache_write_per_1m": 8.75
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "【混合按次】gemini-4-neon",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.5
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.5
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "按次k-claude-opus-5-5",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.08
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.08
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【蝴蝶人偶】claude-opus-4-7",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "蝴蝶人偶",
+          "label": "🦋按量Claude：CCMAX号池",
+          "input_per_1m": 9,
+          "output_per_1m": 45,
+          "cache_per_1m": 0.9,
+          "cache_write_per_1m": 11.25
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 9,
+          "output_per_1m": 45,
+          "cache_per_1m": 0.9,
+          "cache_write_per_1m": 11.25
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "【官逆按次】gemini-helium",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.035
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.035
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "按次满血k-claude-sonnet-5",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.2
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.2
+        },
+        {
+          "name": "勿选",
+          "label": null,
+          "price_per_request": 0.2
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "【T-蝴蝶人偶】claude-sonnet-5-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "蝴蝶人偶",
+          "label": "🦋按量Claude：CCMAX号池",
+          "input_per_1m": 2.8,
+          "output_per_1m": 14,
+          "cache_per_1m": 0.28,
+          "cache_write_per_1m": 3.5
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 2.8,
+          "output_per_1m": 14,
+          "cache_per_1m": 0.28,
+          "cache_write_per_1m": 3.5
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "按次满血k-claude-opus-4-7",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.25
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.25
+        },
+        {
+          "name": "勿选",
+          "label": null,
+          "price_per_request": 0.25
+        }
+      ],
+      "supported_endpoints": [
+        "openai",
+        "anthropic"
+      ]
+    },
+    {
+      "name": "【机械信使】claude-opus-4-7",
       "vendor": "Anthropic",
       "quota_type": "token",
       "groups": [
@@ -3158,25 +2905,401 @@
       ]
     },
     {
-      "name": "【蝴蝶人偶】claude-sonnet-4-6",
+      "name": "【Ais按次】gemini-4-carbon",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.24
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.24
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【蝴蝶人偶】claude-fable-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "蝴蝶人偶",
+          "label": "🦋按量Claude：CCMAX号池",
+          "input_per_1m": 18,
+          "output_per_1m": 90,
+          "cache_per_1m": 1.8,
+          "cache_write_per_1m": 22.5
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 18,
+          "output_per_1m": 90,
+          "cache_per_1m": 1.8,
+          "cache_write_per_1m": 22.5
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "【Ais按次】gemini-helium",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.03
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.03
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【机械信使】claude-opus-5-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "机械信使",
+          "label": "🦋按量Claude：按量kiro，带缓存",
+          "input_per_1m": 1.85,
+          "output_per_1m": 9.25,
+          "cache_per_1m": 0.185,
+          "cache_write_per_1m": 2.313
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 1.85,
+          "output_per_1m": 9.25,
+          "cache_per_1m": 0.185,
+          "cache_write_per_1m": 2.313
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "【T-蝴蝶人偶】claude-opus-5",
       "vendor": "Anthropic",
       "quota_type": "token",
       "groups": [
         {
           "name": "default",
           "label": "🦋包含站内全部模型",
-          "input_per_1m": 5.4,
-          "output_per_1m": 27,
-          "cache_per_1m": 0.54,
-          "cache_write_per_1m": 6.75
+          "input_per_1m": 7,
+          "output_per_1m": 35,
+          "cache_per_1m": 0.7,
+          "cache_write_per_1m": 8.75
         },
         {
           "name": "蝴蝶人偶",
           "label": "🦋按量Claude：CCMAX号池",
-          "input_per_1m": 5.4,
-          "output_per_1m": 27,
-          "cache_per_1m": 0.54,
-          "cache_write_per_1m": 6.75
+          "input_per_1m": 7,
+          "output_per_1m": 35,
+          "cache_per_1m": 0.7,
+          "cache_write_per_1m": 8.75
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "【蝴蝶人偶】claude-opus-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "蝴蝶人偶",
+          "label": "🦋按量Claude：CCMAX号池",
+          "input_per_1m": 9,
+          "output_per_1m": 45,
+          "cache_per_1m": 0.9,
+          "cache_write_per_1m": 11.25
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 9,
+          "output_per_1m": 45,
+          "cache_per_1m": 0.9,
+          "cache_write_per_1m": 11.25
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "【仿生玫瑰-anti】gemini-4-hydrogen",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "仿生玫瑰",
+          "label": "🦋按量Gemini：anti和gcp",
+          "input_per_1m": 1.08,
+          "output_per_1m": 5.4,
+          "cache_per_1m": 0.054,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 1.08,
+          "output_per_1m": 5.4,
+          "cache_per_1m": 0.054,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "【爱神的箭】claude-opus-4-7",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 7,
+          "output_per_1m": 35,
+          "cache_per_1m": 0.7,
+          "cache_write_per_1m": 8.75
+        },
+        {
+          "name": "爱神的箭",
+          "label": "🦋按量Claude：逆向混合CC",
+          "input_per_1m": 7,
+          "output_per_1m": 35,
+          "cache_per_1m": 0.7,
+          "cache_write_per_1m": 8.75
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "【爱神的箭】claude-opus-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 7,
+          "output_per_1m": 35,
+          "cache_per_1m": 0.7,
+          "cache_write_per_1m": 8.75
+        },
+        {
+          "name": "爱神的箭",
+          "label": "🦋按量Claude：逆向混合CC",
+          "input_per_1m": 7,
+          "output_per_1m": 35,
+          "cache_per_1m": 0.7,
+          "cache_write_per_1m": 8.75
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "【蝴蝶人偶】claude-opus-4-8-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "蝴蝶人偶",
+          "label": "🦋按量Claude：CCMAX号池",
+          "input_per_1m": 9,
+          "output_per_1m": 45,
+          "cache_per_1m": 0.9,
+          "cache_write_per_1m": 11.25
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 9,
+          "output_per_1m": 45,
+          "cache_per_1m": 0.9,
+          "cache_write_per_1m": 11.25
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "【逆向按量】gemini-helium",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 1.65,
+          "output_per_1m": 8.25,
+          "cache_per_1m": 0.0825,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "gemini逆向按量",
+          "label": "🦋按量Gemini：逆向",
+          "input_per_1m": 1.65,
+          "output_per_1m": 8.25,
+          "cache_per_1m": 0.0825,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "【Ais按次】gemini-4-neon",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.13
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.13
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【按量】deepseek-v3.2",
+      "vendor": "DeepSeek",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 4.8,
+          "output_per_1m": 7.2,
+          "cache_per_1m": 0.48,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "ds按量",
+          "label": "🦋按量DeepSeek",
+          "input_per_1m": 4.8,
+          "output_per_1m": 7.2,
+          "cache_per_1m": 0.48,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "按次k-claude-opus-4-7-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.08
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.08
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【蝴蝶人偶】claude-opus-5-6",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "蝴蝶人偶",
+          "label": "🦋按量Claude：CCMAX号池",
+          "input_per_1m": 7.2,
+          "output_per_1m": 36,
+          "cache_per_1m": 0.36,
+          "cache_write_per_1m": 9
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 7.2,
+          "output_per_1m": 36,
+          "cache_per_1m": 0.36,
+          "cache_write_per_1m": 9
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "【机械信使】claude-opus-4-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 1.85,
+          "output_per_1m": 9.25,
+          "cache_per_1m": 0.185,
+          "cache_write_per_1m": 2.3125
+        },
+        {
+          "name": "机械信使",
+          "label": "🦋按量Claude：按量kiro，带缓存",
+          "input_per_1m": 1.85,
+          "output_per_1m": 9.25,
+          "cache_per_1m": 0.185,
+          "cache_write_per_1m": 2.3125
         }
       ],
       "supported_endpoints": [
@@ -3212,24 +3335,24 @@
       ]
     },
     {
-      "name": "【官逆按量】gemini-4-hydrogen",
+      "name": "【官逆按量】gemini-4-carbon",
       "vendor": "Google",
       "quota_type": "token",
       "groups": [
         {
           "name": "default",
           "label": "🦋包含站内全部模型",
-          "input_per_1m": 0.6,
-          "output_per_1m": 3,
-          "cache_per_1m": 0.03,
+          "input_per_1m": 1.6,
+          "output_per_1m": 8,
+          "cache_per_1m": 0.08,
           "cache_write_per_1m": null
         },
         {
           "name": "官逆按量",
           "label": "🦋按量Gemini：官逆",
-          "input_per_1m": 0.6,
-          "output_per_1m": 3,
-          "cache_per_1m": 0.03,
+          "input_per_1m": 1.6,
+          "output_per_1m": 8,
+          "cache_per_1m": 0.08,
           "cache_write_per_1m": null
         }
       ],
@@ -3239,46 +3362,59 @@
       ]
     },
     {
-      "name": "【机械信使】claude-opus-5-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
+      "name": "【官逆按次】gemini-4-hydrogen",
+      "vendor": "Google",
+      "quota_type": "per_request",
       "groups": [
         {
           "name": "default",
           "label": "🦋包含站内全部模型",
-          "input_per_1m": 1.48,
-          "output_per_1m": 7.4,
-          "cache_per_1m": 0.074,
-          "cache_write_per_1m": 1.85
+          "price_per_request": 0.035
         },
         {
-          "name": "机械信使",
-          "label": "🦋按量Claude：按量kiro，带缓存",
-          "input_per_1m": 1.48,
-          "output_per_1m": 7.4,
-          "cache_per_1m": 0.074,
-          "cache_write_per_1m": 1.85
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.035
         }
       ],
       "supported_endpoints": [
-        "anthropic",
         "openai"
       ]
     },
     {
-      "name": "按次k-claude-opus-4-7-thinking",
+      "name": "按次k-claude-opus-4-7",
       "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.08
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.08
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【Ver按次】gemini-2.5-pro",
+      "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "所有按次",
           "label": "🦋所有按次计费模型",
-          "price_per_request": 0.08
+          "price_per_request": 0.1
         },
         {
           "name": "default",
           "label": "🦋包含站内全部模型",
-          "price_per_request": 0.08
+          "price_per_request": 0.1
         }
       ],
       "supported_endpoints": [
@@ -3286,45 +3422,18 @@
       ]
     },
     {
-      "name": "【蝴蝶人偶】claude-opus-5-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "蝴蝶人偶",
-          "label": "🦋按量Claude：CCMAX号池",
-          "input_per_1m": 9,
-          "output_per_1m": 45,
-          "cache_per_1m": 0.9,
-          "cache_write_per_1m": 11.25
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "input_per_1m": 9,
-          "output_per_1m": 45,
-          "cache_per_1m": 0.9,
-          "cache_write_per_1m": 11.25
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-image-2.5-sunburst",
+      "name": "gpt-image-2.5-flare",
       "vendor": "OpenAI",
       "quota_type": "per_request",
       "groups": [
         {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
           "price_per_request": 0.08
         },
         {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
+          "name": "default",
+          "label": "🦋包含站内全部模型",
           "price_per_request": 0.08
         }
       ],
@@ -3334,19 +3443,19 @@
       ]
     },
     {
-      "name": "按次2-gpt-6-astra",
+      "name": "按次2-gpt-5.6-sol",
       "vendor": "OpenAI",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "所有按次",
           "label": "🦋所有按次计费模型",
-          "price_per_request": 0.27
+          "price_per_request": 0.1
         },
         {
           "name": "default",
           "label": "🦋包含站内全部模型",
-          "price_per_request": 0.27
+          "price_per_request": 0.1
         }
       ],
       "supported_endpoints": [
@@ -3354,65 +3463,25 @@
       ]
     },
     {
-      "name": "【官逆按次】gemini-helium",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.035
-        },
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.035
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "按次k-claude-opus-5",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "所有按次",
-          "label": "🦋所有按次计费模型",
-          "price_per_request": 0.08
-        },
-        {
-          "name": "default",
-          "label": "🦋包含站内全部模型",
-          "price_per_request": 0.08
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "【T-蝴蝶人偶】claude-opus-5",
+      "name": "【爱神的箭】claude-haiku-4-5",
       "vendor": "Anthropic",
       "quota_type": "token",
       "groups": [
         {
           "name": "default",
           "label": "🦋包含站内全部模型",
-          "input_per_1m": 7,
-          "output_per_1m": 35,
-          "cache_per_1m": 0.7,
-          "cache_write_per_1m": 8.75
+          "input_per_1m": 1.4,
+          "output_per_1m": 7,
+          "cache_per_1m": 0.14,
+          "cache_write_per_1m": 1.75
         },
         {
-          "name": "蝴蝶人偶",
-          "label": "🦋按量Claude：CCMAX号池",
-          "input_per_1m": 7,
-          "output_per_1m": 35,
-          "cache_per_1m": 0.7,
-          "cache_write_per_1m": 8.75
+          "name": "爱神的箭",
+          "label": "🦋按量Claude：逆向混合CC",
+          "input_per_1m": 1.4,
+          "output_per_1m": 7,
+          "cache_per_1m": 0.14,
+          "cache_write_per_1m": 1.75
         }
       ],
       "supported_endpoints": [
@@ -3421,7 +3490,7 @@
       ]
     },
     {
-      "name": "【正ver按次】gemini-4-argon",
+      "name": "【正ver按次】gemini-4-carbon",
       "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
@@ -3437,10 +3506,150 @@
         }
       ],
       "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "按次k-claude-opus-5-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.08
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.08
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【发条夜莺】gemini-4-carbon",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 11.6,
+          "output_per_1m": 58,
+          "cache_per_1m": 0.58,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "发条夜莺",
+          "label": null,
+          "input_per_1m": 11.6,
+          "output_per_1m": 58,
+          "cache_per_1m": 0.58,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "【逆向按量】gemini-4-neon",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 3.3,
+          "output_per_1m": 16.5,
+          "cache_per_1m": 0.165,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "gemini逆向按量",
+          "label": "🦋按量Gemini：逆向",
+          "input_per_1m": 3.3,
+          "output_per_1m": 16.5,
+          "cache_per_1m": 0.165,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
         "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "按次k-claude-opus-4-8-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.08
+        },
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.08
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-image-2.6-flare",
+      "vendor": "OpenAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "所有按次",
+          "label": "🦋所有按次计费模型",
+          "price_per_request": 0.08
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "price_per_request": 0.08
+        }
+      ],
+      "supported_endpoints": [
+        "image-generation",
+        "openai"
+      ]
+    },
+    {
+      "name": "【蝴蝶人偶】claude-opus-4-7-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "蝴蝶人偶",
+          "label": "🦋按量Claude：CCMAX号池",
+          "input_per_1m": 9,
+          "output_per_1m": 45,
+          "cache_per_1m": 0.9,
+          "cache_write_per_1m": 11.25
+        },
+        {
+          "name": "default",
+          "label": "🦋包含站内全部模型",
+          "input_per_1m": 9,
+          "output_per_1m": 45,
+          "cache_per_1m": 0.9,
+          "cache_write_per_1m": 11.25
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
         "openai"
       ]
     }
   ],
-  "fetched_at": "2026-12-22T01:11:41.872Z"
+  "fetched_at": "2026-12-22T23:40:23.191Z"
 }
