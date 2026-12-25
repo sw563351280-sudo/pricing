@@ -59,26 +59,10 @@
   },
   "models": [
     {
-      "name": "claude-sonnet-5-5",
+      "name": "claude-sonnet-5-6",
       "vendor": "Anthropic",
       "quota_type": "token",
       "groups": [
-        {
-          "name": "cc2",
-          "label": "cc max普通分组，不限客户端",
-          "input_per_1m": 112.5,
-          "output_per_1m": 112.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "claude",
-          "label": "按量的kiro claude稳定聪明",
-          "input_per_1m": 37.5,
-          "output_per_1m": 37.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
         {
           "name": "claude正向",
           "label": "cc max优质分组，不限客户端",
@@ -86,220 +70,6 @@
           "output_per_1m": 187.5,
           "cache_per_1m": null,
           "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "kiro-claude-sonnet-4-6-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "claude次卡",
-          "label": "kiro的claude次卡",
-          "price_per_request": 0.056
-        },
-        {
-          "name": "claude次卡特价",
-          "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.056
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3.1-pro-preview-c1",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.0464
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3.7-flash-c3",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.0273
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3.1-flash-image",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "nano-banana",
-          "label": "谷歌官渠生图，稳定渠道",
-          "input_per_1m": 300,
-          "output_per_1m": 1200,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "满血kiro-claude-sonnet-5-5-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "claude次卡",
-          "label": "kiro的claude次卡",
-          "price_per_request": 0.196
-        },
-        {
-          "name": "claude次卡特价",
-          "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.196
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-6-astra",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "codex",
-          "label": "Gpt Pro Codex，抗官方降智",
-          "input_per_1m": 3,
-          "output_per_1m": 15,
-          "cache_per_1m": 0.3,
-          "cache_write_per_1m": 3.75
-        },
-        {
-          "name": "gpt",
-          "label": "gpt，可用image2.6绘图",
-          "input_per_1m": 5,
-          "output_per_1m": 25,
-          "cache_per_1m": 0.5,
-          "cache_write_per_1m": 6.25
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3-flash-preview-c1",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.0273
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-haiku-4-5-20251001",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "claude正向",
-          "label": "cc max优质分组，不限客户端",
-          "input_per_1m": 187.5,
-          "output_per_1m": 937.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "o3-mini",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "gpt",
-          "label": "gpt，可用image2.6绘图",
-          "input_per_1m": 37.5,
-          "output_per_1m": 150,
-          "cache_per_1m": 18.75,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "kiro-claude-opus-5",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "claude次卡",
-          "label": "kiro的claude次卡",
-          "price_per_request": 0.063
-        },
-        {
-          "name": "claude次卡特价",
-          "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.063
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "满血kiro-claude-opus-4-8-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "claude次卡",
-          "label": "kiro的claude次卡",
-          "price_per_request": 0.28
-        },
-        {
-          "name": "claude次卡特价",
-          "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.28
         }
       ],
       "supported_endpoints": [
@@ -334,61 +104,33 @@
       ]
     },
     {
-      "name": "gemini-3.1-pro-preview",
-      "vendor": "Google",
+      "name": "gpt-6.2-sol",
+      "vendor": "OpenAI",
       "quota_type": "token",
       "groups": [
         {
-          "name": "gemini-vip",
-          "label": "Google ai studio混vertex gemini",
-          "input_per_1m": 8.4,
-          "output_per_1m": 50.4,
-          "cache_per_1m": 0.84,
+          "name": "codex",
+          "label": "Gpt Pro Codex，抗官方降智",
+          "input_per_1m": 22.5,
+          "output_per_1m": 45,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "gpt",
+          "label": "gpt，可用image2.6绘图",
+          "input_per_1m": 37.5,
+          "output_per_1m": 75,
+          "cache_per_1m": null,
           "cache_write_per_1m": null
         }
       ],
       "supported_endpoints": [
-        "gemini",
         "openai"
       ]
     },
     {
-      "name": "gemini-3.5-flash-lite",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "gemini-vip",
-          "label": "Google ai studio混vertex gemini",
-          "input_per_1m": 1.26,
-          "output_per_1m": 10.5,
-          "cache_per_1m": 0.126,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-4-argon-c3",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.0635
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-2.5-pro-think-c3",
+      "name": "gemini-3-pro-preview-c3",
       "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
@@ -400,6 +142,27 @@
       ],
       "supported_endpoints": [
         "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "满血kiro-claude-opus-4-7",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "claude次卡",
+          "label": "kiro的claude次卡",
+          "price_per_request": 0.28
+        },
+        {
+          "name": "claude次卡特价",
+          "label": "kiro的claude次卡，适合文本创作",
+          "price_per_request": 0.28
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
         "openai"
       ]
     },
@@ -420,7 +183,75 @@
       ]
     },
     {
-      "name": "glm-5.4",
+      "name": "gemini-3.8-flash-c1",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.0254
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-5.1",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "gpt",
+          "label": "gpt，可用image2.6绘图",
+          "input_per_1m": 0.625,
+          "output_per_1m": 5,
+          "cache_per_1m": 0.0625,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "deepseek-v4-flash",
+      "vendor": "DeepSeek",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "国模通用",
+          "label": "国模通用分组，官方3.5折",
+          "input_per_1m": 26.25,
+          "output_per_1m": 26.25,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-4-neon-c1",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.1
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "c/glm-5.4",
       "vendor": "智谱",
       "quota_type": "per_request",
       "groups": [
@@ -435,7 +266,25 @@
       ]
     },
     {
-      "name": "kiro-claude-opus-4-6",
+      "name": "glm-5.3",
+      "vendor": "智谱",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "国模通用",
+          "label": "国模通用分组，官方3.5折",
+          "input_per_1m": 2.8,
+          "output_per_1m": 9.8,
+          "cache_per_1m": 0.7,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "kiro-claude-opus-4-8-thinking",
       "vendor": "Anthropic",
       "quota_type": "per_request",
       "groups": [
@@ -448,6 +297,27 @@
           "name": "claude次卡特价",
           "label": "kiro的claude次卡，适合文本创作",
           "price_per_request": 0.063
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "满血kiro-claude-opus-4-6-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "claude次卡",
+          "label": "kiro的claude次卡",
+          "price_per_request": 0.28
+        },
+        {
+          "name": "claude次卡特价",
+          "label": "kiro的claude次卡，适合文本创作",
+          "price_per_request": 0.28
         }
       ],
       "supported_endpoints": [
@@ -475,143 +345,6 @@
       ]
     },
     {
-      "name": "gemini-3-pro-preview-c3",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.0363
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-opus-5-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "cc2",
-          "label": "cc max普通分组，不限客户端",
-          "input_per_1m": 6,
-          "output_per_1m": 30,
-          "cache_per_1m": 0.3,
-          "cache_write_per_1m": 7.5
-        },
-        {
-          "name": "claude",
-          "label": "按量的kiro claude稳定聪明",
-          "input_per_1m": 2,
-          "output_per_1m": 10,
-          "cache_per_1m": 0.1,
-          "cache_write_per_1m": 2.5
-        },
-        {
-          "name": "claude正向",
-          "label": "cc max优质分组，不限客户端",
-          "input_per_1m": 10,
-          "output_per_1m": 50,
-          "cache_per_1m": 0.5,
-          "cache_write_per_1m": 12.5
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-4-argon",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "gemini-vip",
-          "label": "Google ai studio混vertex gemini",
-          "input_per_1m": 315,
-          "output_per_1m": 1260,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "[enterprise]gemini-4-neon",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.245
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-opus-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "cc2",
-          "label": "cc max普通分组，不限客户端",
-          "input_per_1m": 112.5,
-          "output_per_1m": 112.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "claude",
-          "label": "按量的kiro claude稳定聪明",
-          "input_per_1m": 37.5,
-          "output_per_1m": 37.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "claude正向",
-          "label": "cc max优质分组，不限客户端",
-          "input_per_1m": 187.5,
-          "output_per_1m": 187.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "[enterprise]gemini-2.5-pro",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.1
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
       "name": "[enterprise]gemini-3.1-pro-preview",
       "vendor": "Google",
       "quota_type": "per_request",
@@ -628,7 +361,7 @@
       ]
     },
     {
-      "name": "gemini-nano-banana-2.1",
+      "name": "gemini-3-pro-image",
       "vendor": "Google",
       "quota_type": "token",
       "groups": [
@@ -636,7 +369,7 @@
           "name": "nano-banana",
           "label": "谷歌官渠生图，稳定渠道",
           "input_per_1m": 300,
-          "output_per_1m": 1200,
+          "output_per_1m": 18000,
           "cache_per_1m": null,
           "cache_write_per_1m": null
         }
@@ -647,174 +380,7 @@
       ]
     },
     {
-      "name": "kiro-claude-sonnet-5-5-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "claude次卡",
-          "label": "kiro的claude次卡",
-          "price_per_request": 0.056
-        },
-        {
-          "name": "claude次卡特价",
-          "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.056
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "满血kiro-claude-sonnet-4-6",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "claude次卡",
-          "label": "kiro的claude次卡",
-          "price_per_request": 0.196
-        },
-        {
-          "name": "claude次卡特价",
-          "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.196
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3.6-flash",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "gemini-vip",
-          "label": "Google ai studio混vertex gemini",
-          "input_per_1m": 6.3,
-          "output_per_1m": 31.5,
-          "cache_per_1m": 0.63,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-4-argon-c1",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.1
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-helium-c1",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.0273
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "kiro-claude-opus-5-5-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "claude次卡",
-          "label": "kiro的claude次卡",
-          "price_per_request": 0.063
-        },
-        {
-          "name": "claude次卡特价",
-          "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.063
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3.6-flash-c1",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.0273
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "kimi-k2.7-code",
-      "vendor": "Moonshot",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "国模通用",
-          "label": "国模通用分组，官方3.5折",
-          "input_per_1m": 2.275,
-          "output_per_1m": 9.45,
-          "cache_per_1m": 0.455,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3.1-flash-lite-image",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "nano-banana",
-          "label": "谷歌官渠生图，稳定渠道",
-          "input_per_1m": 300,
-          "output_per_1m": 1200,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "c/glm-5.3",
+      "name": "glm-5.4",
       "vendor": "智谱",
       "quota_type": "per_request",
       "groups": [
@@ -829,19 +395,19 @@
       ]
     },
     {
-      "name": "awsq-claude-haiku-5-5",
+      "name": "满血kiro-claude-opus-4-5",
       "vendor": "Anthropic",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "claude次卡",
           "label": "kiro的claude次卡",
-          "price_per_request": 0.042
+          "price_per_request": 0.28
         },
         {
           "name": "claude次卡特价",
           "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.042
+          "price_per_request": 0.28
         }
       ],
       "supported_endpoints": [
@@ -850,19 +416,19 @@
       ]
     },
     {
-      "name": "kiro-claude-opus-4-6-thinking",
+      "name": "满血kiro-claude-sonnet-4-6-thinking",
       "vendor": "Anthropic",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "claude次卡",
           "label": "kiro的claude次卡",
-          "price_per_request": 0.063
+          "price_per_request": 0.196
         },
         {
           "name": "claude次卡特价",
           "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.063
+          "price_per_request": 0.196
         }
       ],
       "supported_endpoints": [
@@ -897,94 +463,7 @@
       ]
     },
     {
-      "name": "gemini-3-pro-preview-think-c1",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.0464
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3.1-pro-preview-think-c1",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.0464
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3.8-flash-c3",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.0254
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-4o-mini",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "gpt",
-          "label": "gpt，可用image2.6绘图",
-          "input_per_1m": 0.075,
-          "output_per_1m": 0.3,
-          "cache_per_1m": 0.0375,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "满血kiro-claude-opus-5-5-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "claude次卡特价",
-          "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.28
-        },
-        {
-          "name": "claude次卡",
-          "label": "kiro的claude次卡",
-          "price_per_request": 0.28
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "deepseek-v4.1-flash",
+      "name": "deepseek-v4-pro",
       "vendor": "DeepSeek",
       "quota_type": "token",
       "groups": [
@@ -1002,91 +481,42 @@
       ]
     },
     {
-      "name": "[enterprise]gemini-4-hydrogen",
+      "name": "gemini-3.6-flash",
       "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.245
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3-pro-preview-c1",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.0464
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-4-carbon-c1",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.1
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "text-embedding-ada-002",
-      "vendor": "Unknown",
       "quota_type": "token",
       "groups": [
         {
-          "name": "gpt",
-          "label": "gpt，可用image2.6绘图",
-          "input_per_1m": 0.05,
-          "output_per_1m": 0.05,
-          "cache_per_1m": null,
+          "name": "gemini-vip",
+          "label": "Google ai studio混vertex gemini",
+          "input_per_1m": 6.3,
+          "output_per_1m": 31.5,
+          "cache_per_1m": 0.63,
           "cache_write_per_1m": null
         }
       ],
       "supported_endpoints": [
+        "gemini",
         "openai"
       ]
     },
     {
-      "name": "kimi-k3",
-      "vendor": "Moonshot",
-      "quota_type": "token",
+      "name": "gemini-3-pro-preview-think-c3",
+      "vendor": "Google",
+      "quota_type": "per_request",
       "groups": [
         {
-          "name": "国模通用",
-          "label": "国模通用分组，官方3.5折",
-          "input_per_1m": 7,
-          "output_per_1m": 35,
-          "cache_per_1m": 0.7,
-          "cache_write_per_1m": null
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.0363
         }
       ],
       "supported_endpoints": [
+        "gemini",
         "openai"
       ]
     },
     {
-      "name": "claude-opus-4-7",
+      "name": "claude-opus-4-8",
       "vendor": "Anthropic",
       "quota_type": "token",
       "groups": [
@@ -1136,7 +566,7 @@
       ]
     },
     {
-      "name": "gemini-3.5-flash-c1",
+      "name": "gemini-3.6-flash-c3",
       "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
@@ -1152,85 +582,38 @@
       ]
     },
     {
-      "name": "gpt-image-2.5",
+      "name": "gpt-5.5",
       "vendor": "OpenAI",
-      "quota_type": "per_request",
+      "quota_type": "token",
       "groups": [
         {
           "name": "gpt",
           "label": "gpt，可用image2.6绘图",
-          "price_per_request": 0.03
+          "input_per_1m": 2.5,
+          "output_per_1m": 15,
+          "cache_per_1m": 0.25,
+          "cache_write_per_1m": null
         }
       ],
       "supported_endpoints": [
-        "image-generation",
         "openai"
       ]
     },
     {
-      "name": "kiro-claude-sonnet-4-6",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "claude次卡",
-          "label": "kiro的claude次卡",
-          "price_per_request": 0.056
-        },
-        {
-          "name": "claude次卡特价",
-          "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.056
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-4-hydrogen",
-      "vendor": "Google",
+      "name": "o3-mini",
+      "vendor": "OpenAI",
       "quota_type": "token",
       "groups": [
         {
-          "name": "gemini-vip",
-          "label": "Google ai studio混vertex gemini",
-          "input_per_1m": 6.3,
-          "output_per_1m": 31.5,
-          "cache_per_1m": 0.315,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "gemini-ant",
-          "label": "ais逆向按量计费的gemini",
-          "input_per_1m": 0.75,
-          "output_per_1m": 3.75,
-          "cache_per_1m": 0.0375,
+          "name": "gpt",
+          "label": "gpt，可用image2.6绘图",
+          "input_per_1m": 37.5,
+          "output_per_1m": 150,
+          "cache_per_1m": 18.75,
           "cache_write_per_1m": null
         }
       ],
       "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3-pro-image",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "nano-banana",
-          "label": "谷歌官渠生图，稳定渠道",
-          "input_per_1m": 300,
-          "output_per_1m": 18000,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
         "openai"
       ]
     },
@@ -1262,23 +645,68 @@
       ]
     },
     {
-      "name": "kiro-claude-sonnet-5",
+      "name": "claude-opus-4-5-20251101",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "claude",
+          "label": "按量的kiro claude稳定聪明",
+          "input_per_1m": 37.5,
+          "output_per_1m": 187.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "满血kiro-claude-opus-5-thinking",
       "vendor": "Anthropic",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "claude次卡",
           "label": "kiro的claude次卡",
-          "price_per_request": 0.056
+          "price_per_request": 0.28
         },
         {
           "name": "claude次卡特价",
           "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.056
+          "price_per_request": 0.28
         }
       ],
       "supported_endpoints": [
         "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-6-sol",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "codex",
+          "label": "Gpt Pro Codex，抗官方降智",
+          "input_per_1m": 22.5,
+          "output_per_1m": 45,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "gpt",
+          "label": "gpt，可用image2.6绘图",
+          "input_per_1m": 37.5,
+          "output_per_1m": 75,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
         "openai"
       ]
     },
@@ -1310,435 +738,7 @@
       ]
     },
     {
-      "name": "gemini-3.6-flash-c3",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.0273
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-4-neon-c3",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.0635
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "c/glm-5.3-flash",
-      "vendor": "智谱",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "国模通用",
-          "label": "国模通用分组，官方3.5折",
-          "price_per_request": 0.011375
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "kimi-k3.1-pro",
-      "vendor": "Moonshot",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "国模通用",
-          "label": "国模通用分组，官方3.5折",
-          "input_per_1m": 26.25,
-          "output_per_1m": 26.25,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "满血kiro-claude-opus-4-5",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "claude次卡",
-          "label": "kiro的claude次卡",
-          "price_per_request": 0.28
-        },
-        {
-          "name": "claude次卡特价",
-          "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.28
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3.1-flash-lite",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "gemini-vip",
-          "label": "Google ai studio混vertex gemini",
-          "input_per_1m": 1.05,
-          "output_per_1m": 6.3,
-          "cache_per_1m": 0.105,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "c/glm-5.4",
-      "vendor": "智谱",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "国模通用",
-          "label": "国模通用分组，官方3.5折",
-          "price_per_request": 0.0175
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "满血kiro-claude-opus-5",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "claude次卡",
-          "label": "kiro的claude次卡",
-          "price_per_request": 0.28
-        },
-        {
-          "name": "claude次卡特价",
-          "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.28
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-opus-5-6",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "claude正向",
-          "label": "cc max优质分组，不限客户端",
-          "input_per_1m": 187.5,
-          "output_per_1m": 187.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3.1-pro-preview-c3",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.0363
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-helium-c3",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.0273
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-4o-2024-11-20",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "gpt",
-          "label": "gpt，可用image2.6绘图",
-          "input_per_1m": 1.25,
-          "output_per_1m": 5,
-          "cache_per_1m": 0.625,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "kiro-claude-opus-4-8-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "claude次卡",
-          "label": "kiro的claude次卡",
-          "price_per_request": 0.063
-        },
-        {
-          "name": "claude次卡特价",
-          "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.063
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "kiro-claude-opus-5-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "claude次卡",
-          "label": "kiro的claude次卡",
-          "price_per_request": 0.063
-        },
-        {
-          "name": "claude次卡特价",
-          "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.063
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "满血kiro-claude-opus-4-8",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "claude次卡",
-          "label": "kiro的claude次卡",
-          "price_per_request": 0.28
-        },
-        {
-          "name": "claude次卡特价",
-          "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.28
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "c/deepseek-v4-pro",
-      "vendor": "DeepSeek",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "国模通用",
-          "label": "国模通用分组，官方3.5折",
-          "price_per_request": 0.035
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3-flash-preview-c3",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.0273
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-4-carbon-c3",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.0635
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-6-sol",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "codex",
-          "label": "Gpt Pro Codex，抗官方降智",
-          "input_per_1m": 22.5,
-          "output_per_1m": 45,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "gpt",
-          "label": "gpt，可用image2.6绘图",
-          "input_per_1m": 37.5,
-          "output_per_1m": 75,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "满血kiro-claude-opus-4-6",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "claude次卡",
-          "label": "kiro的claude次卡",
-          "price_per_request": 0.28
-        },
-        {
-          "name": "claude次卡特价",
-          "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.28
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "满血kiro-claude-opus-5-5",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "claude次卡",
-          "label": "kiro的claude次卡",
-          "price_per_request": 0.28
-        },
-        {
-          "name": "claude次卡特价",
-          "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.28
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "满血kiro-claude-sonnet-4-6-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "claude次卡",
-          "label": "kiro的claude次卡",
-          "price_per_request": 0.196
-        },
-        {
-          "name": "claude次卡特价",
-          "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.196
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-4-carbon",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "gemini-vip",
-          "label": "Google ai studio混vertex gemini",
-          "input_per_1m": 315,
-          "output_per_1m": 1260,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "[enterprise]gemini-4-carbon",
+      "name": "[enterprise]gemini-4-argon",
       "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
@@ -1754,42 +754,20 @@
       ]
     },
     {
-      "name": "gemini-2.5-flash-image",
-      "vendor": "Google",
+      "name": "glm-5.2",
+      "vendor": "智谱",
       "quota_type": "token",
       "groups": [
         {
-          "name": "nano-banana",
-          "label": "谷歌官渠生图，稳定渠道",
-          "input_per_1m": 300,
-          "output_per_1m": 2500,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
+          "name": "国模通用",
+          "label": "国模通用分组，官方3.5折",
+          "input_per_1m": 2.8,
+          "output_per_1m": 9.8,
+          "cache_per_1m": 0.7,
+          "cache_write_per_1m": 0.7
         }
       ],
       "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "kiro-claude-opus-4-7-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "claude次卡",
-          "label": "kiro的claude次卡",
-          "price_per_request": 0.063
-        },
-        {
-          "name": "claude次卡特价",
-          "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.063
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
         "openai"
       ]
     },
@@ -1815,239 +793,7 @@
       ]
     },
     {
-      "name": "满血kiro-claude-sonnet-5-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "claude次卡",
-          "label": "kiro的claude次卡",
-          "price_per_request": 0.196
-        },
-        {
-          "name": "claude次卡特价",
-          "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.196
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-6.1-terra",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "codex",
-          "label": "Gpt Pro Codex，抗官方降智",
-          "input_per_1m": 22.5,
-          "output_per_1m": 45,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "gpt",
-          "label": "gpt，可用image2.6绘图",
-          "input_per_1m": 37.5,
-          "output_per_1m": 75,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[enterprise]gemini-4-argon",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.245
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-nano-banana-3",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "nano-banana",
-          "label": "谷歌官渠生图，稳定渠道",
-          "input_per_1m": 300,
-          "output_per_1m": 1200,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-fable-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "cc2",
-          "label": "cc max普通分组，不限客户端",
-          "input_per_1m": 112.5,
-          "output_per_1m": 112.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "claude",
-          "label": "按量的kiro claude稳定聪明",
-          "input_per_1m": 37.5,
-          "output_per_1m": 37.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "claude正向",
-          "label": "cc max优质分组，不限客户端",
-          "input_per_1m": 187.5,
-          "output_per_1m": 187.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-opus-4-8",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "claude正向",
-          "label": "cc max优质分组，不限客户端",
-          "input_per_1m": 187.5,
-          "output_per_1m": 937.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "cc2",
-          "label": "cc max普通分组，不限客户端",
-          "input_per_1m": 112.5,
-          "output_per_1m": 562.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "claude",
-          "label": "按量的kiro claude稳定聪明",
-          "input_per_1m": 37.5,
-          "output_per_1m": 187.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-sonnet-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "cc2",
-          "label": "cc max普通分组，不限客户端",
-          "input_per_1m": 112.5,
-          "output_per_1m": 112.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "claude",
-          "label": "按量的kiro claude稳定聪明",
-          "input_per_1m": 37.5,
-          "output_per_1m": 37.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "claude正向",
-          "label": "cc max优质分组，不限客户端",
-          "input_per_1m": 187.5,
-          "output_per_1m": 187.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-sonnet-4-5-20250929",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "claude",
-          "label": "按量的kiro claude稳定聪明",
-          "input_per_1m": 37.5,
-          "output_per_1m": 187.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-6.2-sol",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "codex",
-          "label": "Gpt Pro Codex，抗官方降智",
-          "input_per_1m": 22.5,
-          "output_per_1m": 45,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "gpt",
-          "label": "gpt，可用image2.6绘图",
-          "input_per_1m": 37.5,
-          "output_per_1m": 75,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-2.5-pro-think-c1",
+      "name": "gemini-3-pro-preview-think-c1",
       "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
@@ -2063,37 +809,33 @@
       ]
     },
     {
-      "name": "o1",
-      "vendor": "OpenAI",
+      "name": "claude-sonnet-4-6",
+      "vendor": "Anthropic",
       "quota_type": "token",
       "groups": [
         {
-          "name": "gpt",
-          "label": "gpt，可用image2.6绘图",
-          "input_per_1m": 37.5,
-          "output_per_1m": 150,
-          "cache_per_1m": 18.75,
+          "name": "cc2",
+          "label": "cc max普通分组，不限客户端",
+          "input_per_1m": 112.5,
+          "output_per_1m": 562.5,
+          "cache_per_1m": null,
           "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "awsq-claude-sonnet-5-5",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "claude次卡",
-          "label": "kiro的claude次卡",
-          "price_per_request": 0.042
         },
         {
-          "name": "claude次卡特价",
-          "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.042
+          "name": "claude",
+          "label": "按量的kiro claude稳定聪明",
+          "input_per_1m": 37.5,
+          "output_per_1m": 187.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "claude正向",
+          "label": "cc max优质分组，不限客户端",
+          "input_per_1m": 187.5,
+          "output_per_1m": 937.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
         }
       ],
       "supported_endpoints": [
@@ -2123,17 +865,19 @@
       ]
     },
     {
-      "name": "claude-sonnet-5-6",
+      "name": "kiro-claude-sonnet-4-6",
       "vendor": "Anthropic",
-      "quota_type": "token",
+      "quota_type": "per_request",
       "groups": [
         {
-          "name": "claude正向",
-          "label": "cc max优质分组，不限客户端",
-          "input_per_1m": 187.5,
-          "output_per_1m": 187.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
+          "name": "claude次卡特价",
+          "label": "kiro的claude次卡，适合文本创作",
+          "price_per_request": 0.056
+        },
+        {
+          "name": "claude次卡",
+          "label": "kiro的claude次卡",
+          "price_per_request": 0.056
         }
       ],
       "supported_endpoints": [
@@ -2142,84 +886,23 @@
       ]
     },
     {
-      "name": "gemini-3.5-flash",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "gemini-vip",
-          "label": "Google ai studio混vertex gemini",
-          "input_per_1m": 6.3,
-          "output_per_1m": 37.8,
-          "cache_per_1m": 0.63,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-image-2",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "gpt",
-          "label": "gpt，可用image2.6绘图",
-          "price_per_request": 0.03
-        }
-      ],
-      "supported_endpoints": [
-        "image-generation",
-        "openai"
-      ]
-    },
-    {
-      "name": "满血kiro-claude-opus-4-6-thinking",
+      "name": "kiro-claude-sonnet-5",
       "vendor": "Anthropic",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "claude次卡",
           "label": "kiro的claude次卡",
-          "price_per_request": 0.28
+          "price_per_request": 0.056
         },
         {
           "name": "claude次卡特价",
           "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.28
+          "price_per_request": 0.056
         }
       ],
       "supported_endpoints": [
         "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-6.3-astra",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "codex",
-          "label": "Gpt Pro Codex，抗官方降智",
-          "input_per_1m": 22.5,
-          "output_per_1m": 45,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "gpt",
-          "label": "gpt，可用image2.6绘图",
-          "input_per_1m": 37.5,
-          "output_per_1m": 75,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
         "openai"
       ]
     },
@@ -2243,94 +926,14 @@
       ]
     },
     {
-      "name": "gpt-5",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "gpt",
-          "label": "gpt，可用image2.6绘图",
-          "input_per_1m": 0.625,
-          "output_per_1m": 5,
-          "cache_per_1m": 0.0625,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-fable-5-2",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "cc2",
-          "label": "cc max普通分组，不限客户端",
-          "input_per_1m": 112.5,
-          "output_per_1m": 112.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "claude正向",
-          "label": "cc max优质分组，不限客户端",
-          "input_per_1m": 187.5,
-          "output_per_1m": 187.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-opus-4-6",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "cc2",
-          "label": "cc max普通分组，不限客户端",
-          "input_per_1m": 112.5,
-          "output_per_1m": 562.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "claude",
-          "label": "按量的kiro claude稳定聪明",
-          "input_per_1m": 37.5,
-          "output_per_1m": 187.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "claude正向",
-          "label": "cc max优质分组，不限客户端",
-          "input_per_1m": 187.5,
-          "output_per_1m": 937.5,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3.8-flash-c1",
+      "name": "[enterprise]gemini-4-neon",
       "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "gemini次卡",
           "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.0254
+          "price_per_request": 0.245
         }
       ],
       "supported_endpoints": [
@@ -2339,7 +942,41 @@
       ]
     },
     {
-      "name": "kiro-claude-opus-5-5",
+      "name": "gemini-3.1-pro-preview-c3",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.0363
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "codex-auto-review",
+      "vendor": "Unknown",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "gpt",
+          "label": "gpt，可用image2.6绘图",
+          "input_per_1m": 37.5,
+          "output_per_1m": 37.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "kiro-claude-opus-4-7-thinking",
       "vendor": "Anthropic",
       "quota_type": "per_request",
       "groups": [
@@ -2360,7 +997,350 @@
       ]
     },
     {
-      "name": "deepseek-v4-flash",
+      "name": "[enterprise]gemini-4-hydrogen",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.245
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-3.1-pro-preview-c1",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.0464
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-nano-banana-2.1",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "nano-banana",
+          "label": "谷歌官渠生图，稳定渠道",
+          "input_per_1m": 300,
+          "output_per_1m": 1200,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-6-astra",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "codex",
+          "label": "Gpt Pro Codex，抗官方降智",
+          "input_per_1m": 3,
+          "output_per_1m": 15,
+          "cache_per_1m": 0.3,
+          "cache_write_per_1m": 3.75
+        },
+        {
+          "name": "gpt",
+          "label": "gpt，可用image2.6绘图",
+          "input_per_1m": 5,
+          "output_per_1m": 25,
+          "cache_per_1m": 0.5,
+          "cache_write_per_1m": 6.25
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-fable-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "claude正向",
+          "label": "cc max优质分组，不限客户端",
+          "input_per_1m": 187.5,
+          "output_per_1m": 187.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "cc2",
+          "label": "cc max普通分组，不限客户端",
+          "input_per_1m": 112.5,
+          "output_per_1m": 112.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "claude",
+          "label": "按量的kiro claude稳定聪明",
+          "input_per_1m": 37.5,
+          "output_per_1m": 37.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "awsq-claude-haiku-5-5",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "claude次卡",
+          "label": "kiro的claude次卡",
+          "price_per_request": 0.042
+        },
+        {
+          "name": "claude次卡特价",
+          "label": "kiro的claude次卡，适合文本创作",
+          "price_per_request": 0.042
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "满血kiro-claude-sonnet-5-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "claude次卡",
+          "label": "kiro的claude次卡",
+          "price_per_request": 0.196
+        },
+        {
+          "name": "claude次卡特价",
+          "label": "kiro的claude次卡，适合文本创作",
+          "price_per_request": 0.196
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-opus-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "cc2",
+          "label": "cc max普通分组，不限客户端",
+          "input_per_1m": 112.5,
+          "output_per_1m": 112.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "claude",
+          "label": "按量的kiro claude稳定聪明",
+          "input_per_1m": 37.5,
+          "output_per_1m": 37.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "claude正向",
+          "label": "cc max优质分组，不限客户端",
+          "input_per_1m": 187.5,
+          "output_per_1m": 187.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-sonnet-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "claude",
+          "label": "按量的kiro claude稳定聪明",
+          "input_per_1m": 37.5,
+          "output_per_1m": 37.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "claude正向",
+          "label": "cc max优质分组，不限客户端",
+          "input_per_1m": 187.5,
+          "output_per_1m": 187.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "cc2",
+          "label": "cc max普通分组，不限客户端",
+          "input_per_1m": 112.5,
+          "output_per_1m": 112.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-sonnet-5-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "cc2",
+          "label": "cc max普通分组，不限客户端",
+          "input_per_1m": 112.5,
+          "output_per_1m": 112.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "claude",
+          "label": "按量的kiro claude稳定聪明",
+          "input_per_1m": 37.5,
+          "output_per_1m": 37.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "claude正向",
+          "label": "cc max优质分组，不限客户端",
+          "input_per_1m": 187.5,
+          "output_per_1m": 187.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "kiro-claude-opus-4-6-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "claude次卡特价",
+          "label": "kiro的claude次卡，适合文本创作",
+          "price_per_request": 0.063
+        },
+        {
+          "name": "claude次卡",
+          "label": "kiro的claude次卡",
+          "price_per_request": 0.063
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-3.1-flash-lite",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "gemini-vip",
+          "label": "Google ai studio混vertex gemini",
+          "input_per_1m": 1.05,
+          "output_per_1m": 6.3,
+          "cache_per_1m": 0.105,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "kimi-k3.1-pro",
+      "vendor": "Moonshot",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "国模通用",
+          "label": "国模通用分组，官方3.5折",
+          "input_per_1m": 26.25,
+          "output_per_1m": 26.25,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-6.1-terra",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "gpt",
+          "label": "gpt，可用image2.6绘图",
+          "input_per_1m": 37.5,
+          "output_per_1m": 75,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "codex",
+          "label": "Gpt Pro Codex，抗官方降智",
+          "input_per_1m": 22.5,
+          "output_per_1m": 45,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "deepseek-v4.1-flash",
       "vendor": "DeepSeek",
       "quota_type": "token",
       "groups": [
@@ -2378,7 +1358,42 @@
       ]
     },
     {
-      "name": "gemini-4-neon-c1",
+      "name": "gemini-4-argon",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "gemini-vip",
+          "label": "Google ai studio混vertex gemini",
+          "input_per_1m": 315,
+          "output_per_1m": 1260,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-3.8-flash-c3",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.0254
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-4-carbon-c1",
       "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
@@ -2394,86 +1409,18 @@
       ]
     },
     {
-      "name": "gpt-5.5",
+      "name": "gpt-image-2.6",
       "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "gpt",
-          "label": "gpt，可用image2.6绘图",
-          "input_per_1m": 2.5,
-          "output_per_1m": 15,
-          "cache_per_1m": 0.25,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "满血kiro-claude-opus-5-thinking",
-      "vendor": "Anthropic",
       "quota_type": "per_request",
       "groups": [
         {
-          "name": "claude次卡",
-          "label": "kiro的claude次卡",
-          "price_per_request": 0.28
-        },
-        {
-          "name": "claude次卡特价",
-          "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.28
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-6.2-astra",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "codex",
-          "label": "Gpt Pro Codex，抗官方降智",
-          "input_per_1m": 22.5,
-          "output_per_1m": 45,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
           "name": "gpt",
           "label": "gpt，可用image2.6绘图",
-          "input_per_1m": 37.5,
-          "output_per_1m": 75,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
+          "price_per_request": 0.03
         }
       ],
       "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3-flash-preview",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "gemini-vip",
-          "label": "Google ai studio混vertex gemini",
-          "input_per_1m": 2.1,
-          "output_per_1m": 12.6,
-          "cache_per_1m": 0.21,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "gemini",
+        "image-generation",
         "openai"
       ]
     },
@@ -2513,26 +1460,244 @@
       ]
     },
     {
-      "name": "claude-sonnet-4-6",
+      "name": "kiro-claude-sonnet-4-6-thinking",
       "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "claude次卡特价",
+          "label": "kiro的claude次卡，适合文本创作",
+          "price_per_request": 0.056
+        },
+        {
+          "name": "claude次卡",
+          "label": "kiro的claude次卡",
+          "price_per_request": 0.056
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-6.3-astra",
+      "vendor": "OpenAI",
       "quota_type": "token",
       "groups": [
         {
-          "name": "claude正向",
-          "label": "cc max优质分组，不限客户端",
-          "input_per_1m": 187.5,
-          "output_per_1m": 937.5,
+          "name": "codex",
+          "label": "Gpt Pro Codex，抗官方降智",
+          "input_per_1m": 22.5,
+          "output_per_1m": 45,
           "cache_per_1m": null,
           "cache_write_per_1m": null
         },
         {
-          "name": "cc2",
-          "label": "cc max普通分组，不限客户端",
-          "input_per_1m": 112.5,
-          "output_per_1m": 562.5,
+          "name": "gpt",
+          "label": "gpt，可用image2.6绘图",
+          "input_per_1m": 37.5,
+          "output_per_1m": 75,
           "cache_per_1m": null,
           "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-3.5-flash-c1",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.0273
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-4-hydrogen-c1",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.0273
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "满血kiro-claude-sonnet-5-5-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "claude次卡",
+          "label": "kiro的claude次卡",
+          "price_per_request": 0.196
         },
+        {
+          "name": "claude次卡特价",
+          "label": "kiro的claude次卡，适合文本创作",
+          "price_per_request": 0.196
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-5.6-sol",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "codex",
+          "label": "Gpt Pro Codex，抗官方降智",
+          "input_per_1m": 22.5,
+          "output_per_1m": 135,
+          "cache_per_1m": 2.25,
+          "cache_write_per_1m": 22.5
+        },
+        {
+          "name": "gpt",
+          "label": "gpt，可用image2.6绘图",
+          "input_per_1m": 37.5,
+          "output_per_1m": 225,
+          "cache_per_1m": 3.75,
+          "cache_write_per_1m": 37.5
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-3-flash-preview",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "gemini-vip",
+          "label": "Google ai studio混vertex gemini",
+          "input_per_1m": 2.1,
+          "output_per_1m": 12.6,
+          "cache_per_1m": 0.21,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "text-embedding-3-large",
+      "vendor": "Unknown",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "gpt",
+          "label": "gpt，可用image2.6绘图",
+          "input_per_1m": 0.065,
+          "output_per_1m": 0.0925,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "text-embedding-ada-002",
+      "vendor": "Unknown",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "gpt",
+          "label": "gpt，可用image2.6绘图",
+          "input_per_1m": 0.05,
+          "output_per_1m": 0.05,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "kiro-claude-opus-5-5-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "claude次卡",
+          "label": "kiro的claude次卡",
+          "price_per_request": 0.063
+        },
+        {
+          "name": "claude次卡特价",
+          "label": "kiro的claude次卡，适合文本创作",
+          "price_per_request": 0.063
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-3-flash-preview-c1",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.0273
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-3-pro-preview-c1",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.0464
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-sonnet-4-5-20250929",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
         {
           "name": "claude",
           "label": "按量的kiro claude稳定聪明",
@@ -2548,7 +1713,77 @@
       ]
     },
     {
-      "name": "满血kiro-claude-opus-4-7",
+      "name": "gemini-2.5-pro-c3",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.0363
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-3.1-pro-preview-think-c1",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.0464
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-2.5-flash-image",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "nano-banana",
+          "label": "谷歌官渠生图，稳定渠道",
+          "input_per_1m": 300,
+          "output_per_1m": 2500,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-3.1-flash-image",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "nano-banana",
+          "label": "谷歌官渠生图，稳定渠道",
+          "input_per_1m": 300,
+          "output_per_1m": 1200,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "满血kiro-claude-opus-4-6",
       "vendor": "Anthropic",
       "quota_type": "per_request",
       "groups": [
@@ -2590,14 +1825,29 @@
       ]
     },
     {
-      "name": "c/gemini-3-pro-image",
+      "name": "c/deepseek-v4-pro",
+      "vendor": "DeepSeek",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "国模通用",
+          "label": "国模通用分组，官方3.5折",
+          "price_per_request": 0.035
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-3.6-flash-c1",
       "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
         {
-          "name": "nano-banana",
-          "label": "谷歌官渠生图，稳定渠道",
-          "price_per_request": 0.8
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.0273
         }
       ],
       "supported_endpoints": [
@@ -2606,51 +1856,31 @@
       ]
     },
     {
-      "name": "glm-5.2",
-      "vendor": "智谱",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "国模通用",
-          "label": "国模通用分组，官方3.5折",
-          "input_per_1m": 2.8,
-          "output_per_1m": 9.8,
-          "cache_per_1m": 0.7,
-          "cache_write_per_1m": 0.7
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "glm-5.3-flash",
-      "vendor": "智谱",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "国模通用",
-          "label": "国模通用分组，官方3.5折",
-          "input_per_1m": 0.28,
-          "output_per_1m": 0.98,
-          "cache_per_1m": 0.0805,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-opus-4-5-20251101",
+      "name": "claude-opus-4-7",
       "vendor": "Anthropic",
       "quota_type": "token",
       "groups": [
+        {
+          "name": "cc2",
+          "label": "cc max普通分组，不限客户端",
+          "input_per_1m": 112.5,
+          "output_per_1m": 562.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
         {
           "name": "claude",
           "label": "按量的kiro claude稳定聪明",
           "input_per_1m": 37.5,
           "output_per_1m": 187.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "claude正向",
+          "label": "cc max优质分组，不限客户端",
+          "input_per_1m": 187.5,
+          "output_per_1m": 937.5,
           "cache_per_1m": null,
           "cache_write_per_1m": null
         }
@@ -2661,7 +1891,195 @@
       ]
     },
     {
-      "name": "kiro-claude-opus-4-8",
+      "name": "claude-haiku-4-5-20251001",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "claude正向",
+          "label": "cc max优质分组，不限客户端",
+          "input_per_1m": 187.5,
+          "output_per_1m": 937.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "awsq-claude-sonnet-5-5",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "claude次卡",
+          "label": "kiro的claude次卡",
+          "price_per_request": 0.042
+        },
+        {
+          "name": "claude次卡特价",
+          "label": "kiro的claude次卡，适合文本创作",
+          "price_per_request": 0.042
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "满血kiro-claude-opus-4-8",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "claude次卡",
+          "label": "kiro的claude次卡",
+          "price_per_request": 0.28
+        },
+        {
+          "name": "claude次卡特价",
+          "label": "kiro的claude次卡，适合文本创作",
+          "price_per_request": 0.28
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "满血kiro-claude-opus-5-5",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "claude次卡",
+          "label": "kiro的claude次卡",
+          "price_per_request": 0.28
+        },
+        {
+          "name": "claude次卡特价",
+          "label": "kiro的claude次卡，适合文本创作",
+          "price_per_request": 0.28
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-4-hydrogen-c3",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.0273
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-4o-2024-11-20",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "gpt",
+          "label": "gpt，可用image2.6绘图",
+          "input_per_1m": 1.25,
+          "output_per_1m": 5,
+          "cache_per_1m": 0.625,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-nano-banana-3",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "nano-banana",
+          "label": "谷歌官渠生图，稳定渠道",
+          "input_per_1m": 300,
+          "output_per_1m": 1200,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "kimi-k3.2-flash",
+      "vendor": "Moonshot",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "国模通用",
+          "label": "国模通用分组，官方3.5折",
+          "input_per_1m": 26.25,
+          "output_per_1m": 26.25,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-opus-5-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "cc2",
+          "label": "cc max普通分组，不限客户端",
+          "input_per_1m": 6,
+          "output_per_1m": 30,
+          "cache_per_1m": 0.3,
+          "cache_write_per_1m": 7.5
+        },
+        {
+          "name": "claude",
+          "label": "按量的kiro claude稳定聪明",
+          "input_per_1m": 2,
+          "output_per_1m": 10,
+          "cache_per_1m": 0.1,
+          "cache_write_per_1m": 2.5
+        },
+        {
+          "name": "claude正向",
+          "label": "cc max优质分组，不限客户端",
+          "input_per_1m": 10,
+          "output_per_1m": 50,
+          "cache_per_1m": 0.5,
+          "cache_write_per_1m": 12.5
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "kiro-claude-opus-4-6",
       "vendor": "Anthropic",
       "quota_type": "per_request",
       "groups": [
@@ -2682,23 +2100,28 @@
       ]
     },
     {
-      "name": "gemini-2.5-pro-c3",
-      "vendor": "Google",
+      "name": "满血kiro-claude-opus-5",
+      "vendor": "Anthropic",
       "quota_type": "per_request",
       "groups": [
         {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.0363
+          "name": "claude次卡",
+          "label": "kiro的claude次卡",
+          "price_per_request": 0.28
+        },
+        {
+          "name": "claude次卡特价",
+          "label": "kiro的claude次卡，适合文本创作",
+          "price_per_request": 0.28
         }
       ],
       "supported_endpoints": [
-        "gemini",
+        "anthropic",
         "openai"
       ]
     },
     {
-      "name": "gemini-4-hydrogen-c1",
+      "name": "gemini-helium-c3",
       "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
@@ -2714,25 +2137,7 @@
       ]
     },
     {
-      "name": "gpt-5.1",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "gpt",
-          "label": "gpt，可用image2.6绘图",
-          "input_per_1m": 0.625,
-          "output_per_1m": 5,
-          "cache_per_1m": 0.0625,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-image-2.6",
+      "name": "gpt-image-2",
       "vendor": "OpenAI",
       "quota_type": "per_request",
       "groups": [
@@ -2748,20 +2153,128 @@
       ]
     },
     {
-      "name": "glm-5.3",
+      "name": "c/glm-5.2",
       "vendor": "智谱",
-      "quota_type": "token",
+      "quota_type": "per_request",
       "groups": [
         {
           "name": "国模通用",
           "label": "国模通用分组，官方3.5折",
-          "input_per_1m": 2.8,
-          "output_per_1m": 9.8,
-          "cache_per_1m": 0.7,
+          "price_per_request": 0.0175
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-opus-4-6",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "cc2",
+          "label": "cc max普通分组，不限客户端",
+          "input_per_1m": 112.5,
+          "output_per_1m": 562.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "claude",
+          "label": "按量的kiro claude稳定聪明",
+          "input_per_1m": 37.5,
+          "output_per_1m": 187.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "claude正向",
+          "label": "cc max优质分组，不限客户端",
+          "input_per_1m": 187.5,
+          "output_per_1m": 937.5,
+          "cache_per_1m": null,
           "cache_write_per_1m": null
         }
       ],
       "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "c/deepseek-v4-flash",
+      "vendor": "DeepSeek",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "国模通用",
+          "label": "国模通用分组，官方3.5折",
+          "price_per_request": 0.0175
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-4-carbon-c3",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.0635
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "o1",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "gpt",
+          "label": "gpt，可用image2.6绘图",
+          "input_per_1m": 37.5,
+          "output_per_1m": 150,
+          "cache_per_1m": 18.75,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-fable-5-2",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "cc2",
+          "label": "cc max普通分组，不限客户端",
+          "input_per_1m": 112.5,
+          "output_per_1m": 112.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "claude正向",
+          "label": "cc max优质分组，不限客户端",
+          "input_per_1m": 187.5,
+          "output_per_1m": 187.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
         "openai"
       ]
     },
@@ -2787,58 +2300,14 @@
       ]
     },
     {
-      "name": "gpt-5.6-sol",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "codex",
-          "label": "Gpt Pro Codex，抗官方降智",
-          "input_per_1m": 22.5,
-          "output_per_1m": 135,
-          "cache_per_1m": 2.25,
-          "cache_write_per_1m": 22.5
-        },
-        {
-          "name": "gpt",
-          "label": "gpt，可用image2.6绘图",
-          "input_per_1m": 37.5,
-          "output_per_1m": 225,
-          "cache_per_1m": 3.75,
-          "cache_write_per_1m": 37.5
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "deepseek-v4-pro",
-      "vendor": "DeepSeek",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "国模通用",
-          "label": "国模通用分组，官方3.5折",
-          "input_per_1m": 26.25,
-          "output_per_1m": 26.25,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-2.5-pro-c1",
+      "name": "c/gemini-3-pro-image",
       "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
         {
-          "name": "gemini次卡",
-          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.0464
+          "name": "nano-banana",
+          "label": "谷歌官渠生图，稳定渠道",
+          "price_per_request": 0.8
         }
       ],
       "supported_endpoints": [
@@ -2847,38 +2316,70 @@
       ]
     },
     {
-      "name": "c/glm-5.2",
-      "vendor": "智谱",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "国模通用",
-          "label": "国模通用分组，官方3.5折",
-          "price_per_request": 0.0175
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "满血kiro-claude-sonnet-5-5",
+      "name": "kiro-claude-opus-5-5",
       "vendor": "Anthropic",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "claude次卡",
           "label": "kiro的claude次卡",
-          "price_per_request": 0.196
+          "price_per_request": 0.063
         },
         {
           "name": "claude次卡特价",
           "label": "kiro的claude次卡，适合文本创作",
-          "price_per_request": 0.196
+          "price_per_request": 0.063
         }
       ],
       "supported_endpoints": [
         "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "kiro-claude-sonnet-5-5-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "claude次卡特价",
+          "label": "kiro的claude次卡，适合文本创作",
+          "price_per_request": 0.056
+        },
+        {
+          "name": "claude次卡",
+          "label": "kiro的claude次卡",
+          "price_per_request": 0.056
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-6.2-astra",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "codex",
+          "label": "Gpt Pro Codex，抗官方降智",
+          "input_per_1m": 22.5,
+          "output_per_1m": 45,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "gpt",
+          "label": "gpt，可用image2.6绘图",
+          "input_per_1m": 37.5,
+          "output_per_1m": 75,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
         "openai"
       ]
     },
@@ -2910,14 +2411,116 @@
       ]
     },
     {
-      "name": "gemini-3-pro-preview-think-c3",
+      "name": "gemini-helium-c1",
       "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "gemini次卡",
           "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
-          "price_per_request": 0.0363
+          "price_per_request": 0.0273
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-4-hydrogen",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "gemini-ant",
+          "label": "ais逆向按量计费的gemini",
+          "input_per_1m": 0.75,
+          "output_per_1m": 3.75,
+          "cache_per_1m": 0.0375,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "gemini-vip",
+          "label": "Google ai studio混vertex gemini",
+          "input_per_1m": 6.3,
+          "output_per_1m": 31.5,
+          "cache_per_1m": 0.315,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-3.5-flash-lite",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "gemini-vip",
+          "label": "Google ai studio混vertex gemini",
+          "input_per_1m": 1.26,
+          "output_per_1m": 10.5,
+          "cache_per_1m": 0.126,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "满血kiro-claude-sonnet-4-6",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "claude次卡",
+          "label": "kiro的claude次卡",
+          "price_per_request": 0.196
+        },
+        {
+          "name": "claude次卡特价",
+          "label": "kiro的claude次卡，适合文本创作",
+          "price_per_request": 0.196
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-opus-5-6",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "claude正向",
+          "label": "cc max优质分组，不限客户端",
+          "input_per_1m": 187.5,
+          "output_per_1m": 187.5,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "[enterprise]gemini-2.5-pro",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.1
         }
       ],
       "supported_endpoints": [
@@ -2942,7 +2545,7 @@
       ]
     },
     {
-      "name": "gemini-4-hydrogen-c3",
+      "name": "gemini-3.7-flash-c3",
       "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
@@ -2958,16 +2561,100 @@
       ]
     },
     {
-      "name": "codex-auto-review",
-      "vendor": "Unknown",
+      "name": "gemini-4-argon-c1",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.1
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "满血kiro-claude-opus-5-5-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "claude次卡",
+          "label": "kiro的claude次卡",
+          "price_per_request": 0.28
+        },
+        {
+          "name": "claude次卡特价",
+          "label": "kiro的claude次卡，适合文本创作",
+          "price_per_request": 0.28
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-4-argon-c3",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.0635
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-image-2.5",
+      "vendor": "OpenAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "gpt",
+          "label": "gpt，可用image2.6绘图",
+          "price_per_request": 0.03
+        }
+      ],
+      "supported_endpoints": [
+        "image-generation",
+        "openai"
+      ]
+    },
+    {
+      "name": "c/glm-5.3",
+      "vendor": "智谱",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "国模通用",
+          "label": "国模通用分组，官方3.5折",
+          "price_per_request": 0.0175
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-4o-mini",
+      "vendor": "OpenAI",
       "quota_type": "token",
       "groups": [
         {
           "name": "gpt",
           "label": "gpt，可用image2.6绘图",
-          "input_per_1m": 37.5,
-          "output_per_1m": 37.5,
-          "cache_per_1m": null,
+          "input_per_1m": 0.075,
+          "output_per_1m": 0.3,
+          "cache_per_1m": 0.0375,
           "cache_write_per_1m": null
         }
       ],
@@ -2976,38 +2663,87 @@
       ]
     },
     {
-      "name": "text-embedding-3-large",
-      "vendor": "Unknown",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "gpt",
-          "label": "gpt，可用image2.6绘图",
-          "input_per_1m": 0.065,
-          "output_per_1m": 0.0925,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "kimi-k3.2-flash",
+      "name": "kimi-k3",
       "vendor": "Moonshot",
       "quota_type": "token",
       "groups": [
         {
           "name": "国模通用",
           "label": "国模通用分组，官方3.5折",
-          "input_per_1m": 26.25,
-          "output_per_1m": 26.25,
+          "input_per_1m": 7,
+          "output_per_1m": 35,
+          "cache_per_1m": 0.7,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-3.1-flash-lite-image",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "nano-banana",
+          "label": "谷歌官渠生图，稳定渠道",
+          "input_per_1m": 300,
+          "output_per_1m": 1200,
           "cache_per_1m": null,
           "cache_write_per_1m": null
         }
       ],
       "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "[enterprise]gemini-4-carbon",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.245
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-2.5-pro-c1",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.0464
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-3-flash-preview-c3",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.0273
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
         "openai"
       ]
     },
@@ -3033,17 +2769,182 @@
       ]
     },
     {
-      "name": "c/deepseek-v4-flash",
-      "vendor": "DeepSeek",
+      "name": "kiro-claude-opus-4-8",
+      "vendor": "Anthropic",
       "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "claude次卡特价",
+          "label": "kiro的claude次卡，适合文本创作",
+          "price_per_request": 0.063
+        },
+        {
+          "name": "claude次卡",
+          "label": "kiro的claude次卡",
+          "price_per_request": 0.063
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "kimi-k2.7-code",
+      "vendor": "Moonshot",
+      "quota_type": "token",
       "groups": [
         {
           "name": "国模通用",
           "label": "国模通用分组，官方3.5折",
-          "price_per_request": 0.0175
+          "input_per_1m": 2.275,
+          "output_per_1m": 9.45,
+          "cache_per_1m": 0.455,
+          "cache_write_per_1m": null
         }
       ],
       "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-3.5-flash",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "gemini-vip",
+          "label": "Google ai studio混vertex gemini",
+          "input_per_1m": 6.3,
+          "output_per_1m": 37.8,
+          "cache_per_1m": 0.63,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-2.5-pro-think-c3",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.0363
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-4-neon-c3",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.0635
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-5",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "gpt",
+          "label": "gpt，可用image2.6绘图",
+          "input_per_1m": 0.625,
+          "output_per_1m": 5,
+          "cache_per_1m": 0.0625,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "glm-5.3-flash",
+      "vendor": "智谱",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "国模通用",
+          "label": "国模通用分组，官方3.5折",
+          "input_per_1m": 0.28,
+          "output_per_1m": 0.98,
+          "cache_per_1m": 0.0805,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-3.1-pro-preview",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "gemini-vip",
+          "label": "Google ai studio混vertex gemini",
+          "input_per_1m": 8.4,
+          "output_per_1m": 50.4,
+          "cache_per_1m": 0.84,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-4-carbon",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "gemini-vip",
+          "label": "Google ai studio混vertex gemini",
+          "input_per_1m": 315,
+          "output_per_1m": 1260,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-2.5-pro-think-c1",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "gemini次卡",
+          "label": "gemini次卡，ais渠道，非流式输出可有效防止截断空回",
+          "price_per_request": 0.0464
+        }
+      ],
+      "supported_endpoints": [
+        "gemini",
         "openai"
       ]
     },
@@ -3062,7 +2963,106 @@
         "gemini",
         "openai"
       ]
+    },
+    {
+      "name": "c/glm-5.3-flash",
+      "vendor": "智谱",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "国模通用",
+          "label": "国模通用分组，官方3.5折",
+          "price_per_request": 0.011375
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "kiro-claude-opus-5",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "claude次卡",
+          "label": "kiro的claude次卡",
+          "price_per_request": 0.063
+        },
+        {
+          "name": "claude次卡特价",
+          "label": "kiro的claude次卡，适合文本创作",
+          "price_per_request": 0.063
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "kiro-claude-opus-5-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "claude次卡",
+          "label": "kiro的claude次卡",
+          "price_per_request": 0.063
+        },
+        {
+          "name": "claude次卡特价",
+          "label": "kiro的claude次卡，适合文本创作",
+          "price_per_request": 0.063
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "满血kiro-claude-opus-4-8-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "claude次卡",
+          "label": "kiro的claude次卡",
+          "price_per_request": 0.28
+        },
+        {
+          "name": "claude次卡特价",
+          "label": "kiro的claude次卡，适合文本创作",
+          "price_per_request": 0.28
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "满血kiro-claude-sonnet-5-5",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "claude次卡",
+          "label": "kiro的claude次卡",
+          "price_per_request": 0.196
+        },
+        {
+          "name": "claude次卡特价",
+          "label": "kiro的claude次卡，适合文本创作",
+          "price_per_request": 0.196
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
     }
   ],
-  "fetched_at": "2026-12-24T23:21:55.293Z"
+  "fetched_at": "2026-12-25T23:18:44.193Z"
 }
