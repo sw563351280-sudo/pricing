@@ -35,86 +35,7 @@
   },
   "models": [
     {
-      "name": "moonshotai/kimi-k3",
-      "vendor": "Moonshot",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "限时公益",
-          "label": "羊毛渠道，不定时限量供应",
-          "input_per_1m": 0.055,
-          "output_per_1m": 0.055,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-opus-4-6-c",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "默认分组",
-          "price_per_request": 0.11
-        },
-        {
-          "name": "次卡模型",
-          "label": "按次计费分组",
-          "price_per_request": 0.11
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-3.8-flash-c",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "默认分组",
-          "price_per_request": 0.01
-        },
-        {
-          "name": "次卡模型",
-          "label": "按次计费分组",
-          "price_per_request": 0.01
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-4-argon-c",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "次卡模型",
-          "label": "按次计费分组",
-          "price_per_request": 0.03
-        },
-        {
-          "name": "default",
-          "label": "默认分组",
-          "price_per_request": 0.03
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-5.6-sol-c",
+      "name": "gpt-5.4-c",
       "vendor": "OpenAI",
       "quota_type": "per_request",
       "groups": [
@@ -134,8 +55,52 @@
       ]
     },
     {
+      "name": "gpt-6.2-sol",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "默认分组",
+          "input_per_1m": 2,
+          "output_per_1m": 10,
+          "cache_per_1m": 0.1,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "OpenAI",
+          "label": "GPT分组",
+          "input_per_1m": 0.28,
+          "output_per_1m": 1.4,
+          "cache_per_1m": 0.014,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "deepseek-ai/deepseek-v4-pro-0813",
+      "vendor": "DeepSeek",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "限时公益",
+          "label": "羊毛渠道，不定时限量供应",
+          "input_per_1m": 0.005,
+          "output_per_1m": 0.005,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
       "name": "minimaxai/minimax-m3",
-      "vendor": "Minimax",
+      "vendor": "MiniMax",
       "quota_type": "token",
       "groups": [
         {
@@ -145,6 +110,26 @@
           "output_per_1m": 0.01,
           "cache_per_1m": null,
           "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "glm-5.3-c",
+      "vendor": "智谱",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "默认分组",
+          "price_per_request": 0.02
+        },
+        {
+          "name": "次卡模型",
+          "label": "按次计费分组",
+          "price_per_request": 0.02
         }
       ],
       "supported_endpoints": [
@@ -170,19 +155,39 @@
       ]
     },
     {
-      "name": "claude-opus-4-7-c",
+      "name": "grok-4.5-c",
+      "vendor": "xAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "默认分组",
+          "price_per_request": 0.02
+        },
+        {
+          "name": "次卡模型",
+          "label": "按次计费分组",
+          "price_per_request": 0.02
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-sonnet-5-5-c",
       "vendor": "Anthropic",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "default",
           "label": "默认分组",
-          "price_per_request": 0.11
+          "price_per_request": 0.08
         },
         {
           "name": "次卡模型",
           "label": "按次计费分组",
-          "price_per_request": 0.11
+          "price_per_request": 0.08
         }
       ],
       "supported_endpoints": [
@@ -191,40 +196,19 @@
       ]
     },
     {
-      "name": "claude-opus-5-c",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "默认分组",
-          "price_per_request": 0.1
-        },
-        {
-          "name": "次卡模型",
-          "label": "按次计费分组",
-          "price_per_request": 0.1
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "deepseek-ai-v4-pro-c",
-      "vendor": "DeepSeek",
+      "name": "gemini-4-hydrogen-c",
+      "vendor": "Google",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "次卡模型",
           "label": "按次计费分组",
-          "price_per_request": 0.03
+          "price_per_request": 0.025
         },
         {
           "name": "default",
           "label": "默认分组",
-          "price_per_request": 0.03
+          "price_per_request": 0.025
         }
       ],
       "supported_endpoints": [
@@ -232,51 +216,19 @@
       ]
     },
     {
-      "name": "gpt-6.1-sol",
+      "name": "gpt-5.5-c",
       "vendor": "OpenAI",
-      "quota_type": "token",
+      "quota_type": "per_request",
       "groups": [
         {
           "name": "default",
           "label": "默认分组",
-          "input_per_1m": 75,
-          "output_per_1m": 150,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
+          "price_per_request": 0.03
         },
         {
-          "name": "OpenAI",
-          "label": "GPT分组",
-          "input_per_1m": 10.5,
-          "output_per_1m": 21,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-6.2-astra",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "默认分组",
-          "input_per_1m": 8,
-          "output_per_1m": 40,
-          "cache_per_1m": 0.4,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "OpenAI",
-          "label": "GPT分组",
-          "input_per_1m": 1.12,
-          "output_per_1m": 5.6,
-          "cache_per_1m": 0.056,
-          "cache_write_per_1m": null
+          "name": "次卡模型",
+          "label": "按次计费分组",
+          "price_per_request": 0.03
         }
       ],
       "supported_endpoints": [
@@ -285,7 +237,7 @@
     },
     {
       "name": "MiniMax-M3-c",
-      "vendor": "Minimax",
+      "vendor": "MiniMax",
       "quota_type": "per_request",
       "groups": [
         {
@@ -324,39 +276,19 @@
       ]
     },
     {
-      "name": "gemini-4-neon-c",
-      "vendor": "Google",
+      "name": "deepseek-ai-v4-pro-c",
+      "vendor": "DeepSeek",
       "quota_type": "per_request",
       "groups": [
         {
           "name": "次卡模型",
           "label": "按次计费分组",
-          "price_per_request": 0.025
+          "price_per_request": 0.03
         },
         {
           "name": "default",
           "label": "默认分组",
-          "price_per_request": 0.025
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "glm-5.3-c",
-      "vendor": "智谱",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "次卡模型",
-          "label": "按次计费分组",
-          "price_per_request": 0.02
-        },
-        {
-          "name": "default",
-          "label": "默认分组",
-          "price_per_request": 0.02
+          "price_per_request": 0.03
         }
       ],
       "supported_endpoints": [
@@ -384,7 +316,7 @@
       ]
     },
     {
-      "name": "gpt-5.4-c",
+      "name": "gpt-5.6-sol-c",
       "vendor": "OpenAI",
       "quota_type": "per_request",
       "groups": [
@@ -397,26 +329,6 @@
           "name": "次卡模型",
           "label": "按次计费分组",
           "price_per_request": 0.03
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-5.6-terra-c",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "次卡模型",
-          "label": "按次计费分组",
-          "price_per_request": 0.015
-        },
-        {
-          "name": "default",
-          "label": "默认分组",
-          "price_per_request": 0.015
         }
       ],
       "supported_endpoints": [
@@ -429,20 +341,100 @@
       "quota_type": "token",
       "groups": [
         {
-          "name": "default",
-          "label": "默认分组",
-          "input_per_1m": 10,
-          "output_per_1m": 50,
-          "cache_per_1m": 1,
-          "cache_write_per_1m": null
-        },
-        {
           "name": "OpenAI",
           "label": "GPT分组",
           "input_per_1m": 1.4,
           "output_per_1m": 7,
           "cache_per_1m": 0.14,
           "cache_write_per_1m": null
+        },
+        {
+          "name": "default",
+          "label": "默认分组",
+          "input_per_1m": 10,
+          "output_per_1m": 50,
+          "cache_per_1m": 1,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "grok-4.6-c",
+      "vendor": "xAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "默认分组",
+          "price_per_request": 0.02
+        },
+        {
+          "name": "次卡模型",
+          "label": "按次计费分组",
+          "price_per_request": 0.02
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "qwen3.8-max-c",
+      "vendor": "阿里巴巴",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "默认分组",
+          "price_per_request": 0.03
+        },
+        {
+          "name": "次卡模型",
+          "label": "按次计费分组",
+          "price_per_request": 0.03
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "kimi-k3-c",
+      "vendor": "Moonshot",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "默认分组",
+          "price_per_request": 0.025
+        },
+        {
+          "name": "次卡模型",
+          "label": "按次计费分组",
+          "price_per_request": 0.025
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "[anti-c]gemini-3.1-pro-high",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "默认分组",
+          "price_per_request": 0.025
+        },
+        {
+          "name": "次卡模型",
+          "label": "按次计费分组",
+          "price_per_request": 0.025
         }
       ],
       "supported_endpoints": [
@@ -468,7 +460,248 @@
       ]
     },
     {
+      "name": "gpt-6.2-astra",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "默认分组",
+          "input_per_1m": 8,
+          "output_per_1m": 40,
+          "cache_per_1m": 0.4,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "OpenAI",
+          "label": "GPT分组",
+          "input_per_1m": 1.12,
+          "output_per_1m": 5.6,
+          "cache_per_1m": 0.056,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-opus-4-6-c",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "默认分组",
+          "price_per_request": 0.11
+        },
+        {
+          "name": "次卡模型",
+          "label": "按次计费分组",
+          "price_per_request": 0.11
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-opus-4-7-c",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "次卡模型",
+          "label": "按次计费分组",
+          "price_per_request": 0.11
+        },
+        {
+          "name": "default",
+          "label": "默认分组",
+          "price_per_request": 0.11
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "deepseek-v4.1-flash-c",
+      "vendor": "DeepSeek",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "默认分组",
+          "price_per_request": 0.005
+        },
+        {
+          "name": "次卡模型",
+          "label": "按次计费分组",
+          "price_per_request": 0.005
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-4-argon-c",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "默认分组",
+          "price_per_request": 0.03
+        },
+        {
+          "name": "次卡模型",
+          "label": "按次计费分组",
+          "price_per_request": 0.03
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-4-carbon-c",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "默认分组",
+          "price_per_request": 0.025
+        },
+        {
+          "name": "次卡模型",
+          "label": "按次计费分组",
+          "price_per_request": 0.025
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-4-neon-c",
+      "vendor": "Google",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "默认分组",
+          "price_per_request": 0.025
+        },
+        {
+          "name": "次卡模型",
+          "label": "按次计费分组",
+          "price_per_request": 0.025
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "glm-5.2-c",
+      "vendor": "智谱",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "默认分组",
+          "price_per_request": 0.02
+        },
+        {
+          "name": "次卡模型",
+          "label": "按次计费分组",
+          "price_per_request": 0.02
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-6.1-sol",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "默认分组",
+          "input_per_1m": 75,
+          "output_per_1m": 150,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "OpenAI",
+          "label": "GPT分组",
+          "input_per_1m": 10.5,
+          "output_per_1m": 21,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
+      "name": "gpt-6.3-astra",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "default",
+          "label": "默认分组",
+          "input_per_1m": 75,
+          "output_per_1m": 150,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "OpenAI",
+          "label": "GPT分组",
+          "input_per_1m": 10.5,
+          "output_per_1m": 21,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai"
+      ]
+    },
+    {
       "name": "claude-opus-5-5-c",
+      "vendor": "Anthropic",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "default",
+          "label": "默认分组",
+          "price_per_request": 0.1
+        },
+        {
+          "name": "次卡模型",
+          "label": "按次计费分组",
+          "price_per_request": 0.1
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-opus-5-c",
       "vendor": "Anthropic",
       "quota_type": "per_request",
       "groups": [
@@ -509,25 +742,19 @@
       ]
     },
     {
-      "name": "gpt-6.3-astra",
-      "vendor": "OpenAI",
-      "quota_type": "token",
+      "name": "gemini-3.8-flash-c",
+      "vendor": "Google",
+      "quota_type": "per_request",
       "groups": [
         {
           "name": "default",
           "label": "默认分组",
-          "input_per_1m": 75,
-          "output_per_1m": 150,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
+          "price_per_request": 0.01
         },
         {
-          "name": "OpenAI",
-          "label": "GPT分组",
-          "input_per_1m": 10.5,
-          "output_per_1m": 21,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
+          "name": "次卡模型",
+          "label": "按次计费分组",
+          "price_per_request": 0.01
         }
       ],
       "supported_endpoints": [
@@ -535,19 +762,19 @@
       ]
     },
     {
-      "name": "grok-4.5-c",
-      "vendor": "xAI",
+      "name": "gpt-5.6-terra-c",
+      "vendor": "OpenAI",
       "quota_type": "per_request",
       "groups": [
         {
-          "name": "default",
-          "label": "默认分组",
-          "price_per_request": 0.02
-        },
-        {
           "name": "次卡模型",
           "label": "按次计费分组",
-          "price_per_request": 0.02
+          "price_per_request": 0.015
+        },
+        {
+          "name": "default",
+          "label": "默认分组",
+          "price_per_request": 0.015
         }
       ],
       "supported_endpoints": [
@@ -576,242 +803,15 @@
       ]
     },
     {
-      "name": "gemini-4-carbon-c",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "默认分组",
-          "price_per_request": 0.025
-        },
-        {
-          "name": "次卡模型",
-          "label": "按次计费分组",
-          "price_per_request": 0.025
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini-4-hydrogen-c",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "默认分组",
-          "price_per_request": 0.025
-        },
-        {
-          "name": "次卡模型",
-          "label": "按次计费分组",
-          "price_per_request": 0.025
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "[anti-c]gemini-3.1-pro-high",
-      "vendor": "Google",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "默认分组",
-          "price_per_request": 0.025
-        },
-        {
-          "name": "次卡模型",
-          "label": "按次计费分组",
-          "price_per_request": 0.025
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-sonnet-5-5-c",
-      "vendor": "Anthropic",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "默认分组",
-          "price_per_request": 0.08
-        },
-        {
-          "name": "次卡模型",
-          "label": "按次计费分组",
-          "price_per_request": 0.08
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "glm-5.2-c",
-      "vendor": "智谱",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "默认分组",
-          "price_per_request": 0.02
-        },
-        {
-          "name": "次卡模型",
-          "label": "按次计费分组",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-6.2-sol",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "default",
-          "label": "默认分组",
-          "input_per_1m": 2,
-          "output_per_1m": 10,
-          "cache_per_1m": 0.1,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "OpenAI",
-          "label": "GPT分组",
-          "input_per_1m": 0.28,
-          "output_per_1m": 1.4,
-          "cache_per_1m": 0.014,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "qwen3.8-max-c",
-      "vendor": "阿里巴巴",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "默认分组",
-          "price_per_request": 0.03
-        },
-        {
-          "name": "次卡模型",
-          "label": "按次计费分组",
-          "price_per_request": 0.03
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "deepseek-v4.1-flash-c",
-      "vendor": "DeepSeek",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "默认分组",
-          "price_per_request": 0.005
-        },
-        {
-          "name": "次卡模型",
-          "label": "按次计费分组",
-          "price_per_request": 0.005
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-5.5-c",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "默认分组",
-          "price_per_request": 0.03
-        },
-        {
-          "name": "次卡模型",
-          "label": "按次计费分组",
-          "price_per_request": 0.03
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "grok-4.6-c",
-      "vendor": "xAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "默认分组",
-          "price_per_request": 0.02
-        },
-        {
-          "name": "次卡模型",
-          "label": "按次计费分组",
-          "price_per_request": 0.02
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "kimi-k3-c",
+      "name": "moonshotai/kimi-k3",
       "vendor": "Moonshot",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "default",
-          "label": "默认分组",
-          "price_per_request": 0.025
-        },
-        {
-          "name": "次卡模型",
-          "label": "按次计费分组",
-          "price_per_request": 0.025
-        }
-      ],
-      "supported_endpoints": [
-        "openai"
-      ]
-    },
-    {
-      "name": "deepseek-ai/deepseek-v4-pro-0813",
-      "vendor": "DeepSeek",
       "quota_type": "token",
       "groups": [
         {
           "name": "限时公益",
           "label": "羊毛渠道，不定时限量供应",
-          "input_per_1m": 0.005,
-          "output_per_1m": 0.005,
+          "input_per_1m": 0.055,
+          "output_per_1m": 0.055,
           "cache_per_1m": null,
           "cache_write_per_1m": null
         }
@@ -821,5 +821,5 @@
       ]
     }
   ],
-  "fetched_at": "2026-12-30T00:07:16.596Z"
+  "fetched_at": "2026-12-31T00:20:49.424Z"
 }
