@@ -14,18 +14,80 @@
     },
     "ChatGPT-Pro【高缓】": {
       "ratio": 0.8,
-      "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】"
+      "label": "充值��率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】"
     },
     "Gemini按次": {
       "ratio": 0.2,
       "label": "每次请求收2分钱（充值倍率0.1 * 分组倍率 0.2 = 0.02元）"
     },
     "claude高缓存": {
-      "ratio": 1,
+      "ratio": 5,
       "label": "充值倍率0.1 * 分组倍率 = 实际倍率【90%+缓存】"
     }
   },
   "models": [
+    {
+      "name": "gpt-6-sol",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "ChatGPT-ProMax【企业】",
+          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
+          "input_per_1m": 135,
+          "output_per_1m": 270,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "ChatGPT-Pro【高缓】",
+          "label": "充值��率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
+          "input_per_1m": 60,
+          "output_per_1m": 120,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ]
+    },
+    {
+      "name": "gpt-6.1-sol",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "ChatGPT-Pro【高缓】",
+          "label": "充值��率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
+          "input_per_1m": 60,
+          "output_per_1m": 120,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "ChatGPT-ProMax【企业】",
+          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
+          "input_per_1m": 135,
+          "output_per_1m": 270,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ]
+    },
     {
       "name": "gpt-6.2-astra",
       "vendor": "OpenAI",
@@ -33,7 +95,7 @@
       "groups": [
         {
           "name": "ChatGPT-Pro【高缓】",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
+          "label": "充值��率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
           "input_per_1m": 6.4,
           "output_per_1m": 32,
           "cache_per_1m": 0.32,
@@ -58,73 +120,53 @@
       ]
     },
     {
-      "name": "gpt-image-2",
-      "vendor": "OpenAI",
-      "quota_type": "per_request",
-      "groups": [
-        {
-          "name": "ChatGPT-Pro【高缓】",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
-          "price_per_request": 0.4
-        },
-        {
-          "name": "ChatGPT-ProMax【企业】",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
-          "price_per_request": 0.9
-        }
-      ],
-      "supported_endpoints": [
-        "image-generation",
-        "openai",
-        "openai-response",
-        "openai-response-compact",
-        "anthropic",
-        "gemini",
-        "openai-alpha-search"
-      ]
-    },
-    {
-      "name": "gpt-image-2.6-flare",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "ChatGPT-Pro【高缓】",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
-          "input_per_1m": 60,
-          "output_per_1m": 120,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "ChatGPT-ProMax【企业】",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
-          "input_per_1m": 135,
-          "output_per_1m": 270,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "image-generation",
-        "openai",
-        "openai-response",
-        "openai-response-compact",
-        "anthropic",
-        "gemini",
-        "openai-alpha-search"
-      ]
-    },
-    {
-      "name": "claude-opus-4-6",
+      "name": "claude-opus-4-8",
       "vendor": "Anthropic",
       "quota_type": "token",
       "groups": [
         {
           "name": "claude高缓存",
           "label": "充值倍率0.1 * 分组倍率 = 实际倍率【90%+缓存】",
-          "input_per_1m": 75,
-          "output_per_1m": 375,
+          "input_per_1m": 375,
+          "output_per_1m": 1875,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-opus-4-8-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "claude高缓存",
+          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【90%+缓存】",
+          "input_per_1m": 25,
+          "output_per_1m": 125,
+          "cache_per_1m": 2.5,
+          "cache_write_per_1m": 31.25
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-sonnet-4-6",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "claude高缓存",
+          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【90%+缓存】",
+          "input_per_1m": 375,
+          "output_per_1m": 1875,
           "cache_per_1m": null,
           "cache_write_per_1m": null
         }
@@ -199,163 +241,13 @@
       ]
     },
     {
-      "name": "gpt-image-2.6-sunburst",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "ChatGPT-Pro【高缓】",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
-          "input_per_1m": 60,
-          "output_per_1m": 120,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "ChatGPT-ProMax【企业】",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
-          "input_per_1m": 135,
-          "output_per_1m": 270,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "image-generation",
-        "openai",
-        "openai-response",
-        "openai-response-compact",
-        "anthropic",
-        "gemini",
-        "openai-alpha-search"
-      ]
-    },
-    {
-      "name": "claude-opus-4-7",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "claude高缓存",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【90%+缓存】",
-          "input_per_1m": 75,
-          "output_per_1m": 375,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-opus-4-7-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "claude高缓存",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【90%+缓存】",
-          "input_per_1m": 5,
-          "output_per_1m": 25,
-          "cache_per_1m": 0.5,
-          "cache_write_per_1m": 6.25
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-sonnet-4-6-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "claude高缓存",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【90%+缓存】",
-          "input_per_1m": 3,
-          "output_per_1m": 15,
-          "cache_per_1m": 0.3,
-          "cache_write_per_1m": 3
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "gemini–3.1–flash",
-      "vendor": "Google",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "Gemini按次",
-          "label": "每次请求收2分钱（充值倍率0.1 * 分组倍率 0.2 = 0.02元）",
-          "input_per_1m": 15,
-          "output_per_1m": 15,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai",
-        "openai-response",
-        "openai-response-compact",
-        "anthropic",
-        "gemini",
-        "openai-alpha-search"
-      ]
-    },
-    {
-      "name": "claude-opus-4-5",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "claude高缓存",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【90%+缓存】",
-          "input_per_1m": 75,
-          "output_per_1m": 375,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-opus-4-5-thinking",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "claude高缓存",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【90%+缓存】",
-          "input_per_1m": 5,
-          "output_per_1m": 25,
-          "cache_per_1m": 0.5,
-          "cache_write_per_1m": 6.25
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
       "name": "gpt-6-astra",
       "vendor": "OpenAI",
       "quota_type": "token",
       "groups": [
         {
           "name": "ChatGPT-Pro【高缓】",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
+          "label": "充值��率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
           "input_per_1m": 60,
           "output_per_1m": 120,
           "cache_per_1m": null,
@@ -367,182 +259,6 @@
           "input_per_1m": 135,
           "output_per_1m": 270,
           "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai",
-        "openai-response",
-        "openai-response-compact",
-        "anthropic",
-        "gemini",
-        "openai-alpha-search"
-      ]
-    },
-    {
-      "name": "gpt-6-sol",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "ChatGPT-Pro【高缓】",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
-          "input_per_1m": 60,
-          "output_per_1m": 120,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "ChatGPT-ProMax【企业】",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
-          "input_per_1m": 135,
-          "output_per_1m": 270,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai",
-        "openai-response",
-        "openai-response-compact",
-        "anthropic",
-        "gemini",
-        "openai-alpha-search"
-      ]
-    },
-    {
-      "name": "gpt-6.1-sol",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "ChatGPT-Pro【高缓】",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
-          "input_per_1m": 60,
-          "output_per_1m": 120,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "ChatGPT-ProMax【企业】",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
-          "input_per_1m": 135,
-          "output_per_1m": 270,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "openai",
-        "openai-response",
-        "openai-response-compact",
-        "anthropic",
-        "gemini",
-        "openai-alpha-search"
-      ]
-    },
-    {
-      "name": "gpt-image-2.5-flare",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "ChatGPT-Pro【高缓】",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
-          "input_per_1m": 60,
-          "output_per_1m": 120,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "ChatGPT-ProMax【企业】",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
-          "input_per_1m": 135,
-          "output_per_1m": 270,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "image-generation",
-        "openai",
-        "openai-response",
-        "openai-response-compact",
-        "anthropic",
-        "gemini",
-        "openai-alpha-search"
-      ]
-    },
-    {
-      "name": "gpt-image-2.5-sunburst",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "ChatGPT-Pro【高缓】",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
-          "input_per_1m": 60,
-          "output_per_1m": 120,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "ChatGPT-ProMax【企业】",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
-          "input_per_1m": 135,
-          "output_per_1m": 270,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "image-generation",
-        "openai",
-        "openai-response",
-        "openai-response-compact",
-        "anthropic",
-        "gemini",
-        "openai-alpha-search"
-      ]
-    },
-    {
-      "name": "claude-opus-4-8",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "claude高缓存",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【90%+缓存】",
-          "input_per_1m": 75,
-          "output_per_1m": 375,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "gpt-6.2-sol",
-      "vendor": "OpenAI",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "ChatGPT-Pro【高缓】",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
-          "input_per_1m": 1.6,
-          "output_per_1m": 8,
-          "cache_per_1m": 0.08,
-          "cache_write_per_1m": null
-        },
-        {
-          "name": "ChatGPT-ProMax【企业】",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
-          "input_per_1m": 3.6,
-          "output_per_1m": 18,
-          "cache_per_1m": 0.18,
           "cache_write_per_1m": null
         }
       ],
@@ -562,7 +278,7 @@
       "groups": [
         {
           "name": "ChatGPT-Pro【高缓】",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
+          "label": "充值��率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
           "input_per_1m": 6.4,
           "output_per_1m": 32,
           "cache_per_1m": 0.32,
@@ -587,6 +303,220 @@
       ]
     },
     {
+      "name": "gpt-image-2",
+      "vendor": "OpenAI",
+      "quota_type": "per_request",
+      "groups": [
+        {
+          "name": "ChatGPT-Pro【高缓】",
+          "label": "充值��率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
+          "price_per_request": 0.4
+        },
+        {
+          "name": "ChatGPT-ProMax【企业】",
+          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
+          "price_per_request": 0.9
+        }
+      ],
+      "supported_endpoints": [
+        "image-generation",
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ]
+    },
+    {
+      "name": "claude-opus-4-5-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "claude高缓存",
+          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【90%+缓存】",
+          "input_per_1m": 25,
+          "output_per_1m": 125,
+          "cache_per_1m": 2.5,
+          "cache_write_per_1m": 31.25
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-opus-4-6",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "claude高缓存",
+          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【90%+缓存】",
+          "input_per_1m": 375,
+          "output_per_1m": 1875,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini-4-hydrogen",
+      "vendor": "Google",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "Gemini按次",
+          "label": "每次请求收2分钱（充值倍率0.1 * 分组倍率 0.2 = 0.02元）",
+          "input_per_1m": 15,
+          "output_per_1m": 60,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ]
+    },
+    {
+      "name": "gpt-6.2-sol",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "ChatGPT-Pro【高缓】",
+          "label": "充值��率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
+          "input_per_1m": 1.6,
+          "output_per_1m": 8,
+          "cache_per_1m": 0.08,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "ChatGPT-ProMax【企业】",
+          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
+          "input_per_1m": 3.6,
+          "output_per_1m": 18,
+          "cache_per_1m": 0.18,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ]
+    },
+    {
+      "name": "gpt-image-2.5-flare",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "ChatGPT-ProMax【企业】",
+          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
+          "input_per_1m": 135,
+          "output_per_1m": 270,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "ChatGPT-Pro【高缓】",
+          "label": "充值��率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
+          "input_per_1m": 60,
+          "output_per_1m": 120,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "image-generation",
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ]
+    },
+    {
+      "name": "gpt-image-2.5-sunburst",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "ChatGPT-Pro【高缓】",
+          "label": "充值��率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
+          "input_per_1m": 60,
+          "output_per_1m": 120,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "ChatGPT-ProMax【企业】",
+          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
+          "input_per_1m": 135,
+          "output_per_1m": 270,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "image-generation",
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ]
+    },
+    {
+      "name": "gpt-image-2.6-flare",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "ChatGPT-Pro【高缓】",
+          "label": "充值��率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
+          "input_per_1m": 60,
+          "output_per_1m": 120,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "ChatGPT-ProMax【企业】",
+          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
+          "input_per_1m": 135,
+          "output_per_1m": 270,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "image-generation",
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ]
+    },
+    {
       "name": "claude-opus-4-6-thinking",
       "vendor": "Anthropic",
       "quota_type": "token",
@@ -594,10 +524,10 @@
         {
           "name": "claude高缓存",
           "label": "充值倍率0.1 * 分组倍率 = 实际倍率【90%+缓存】",
-          "input_per_1m": 5,
-          "output_per_1m": 25,
-          "cache_per_1m": 0.5,
-          "cache_write_per_1m": 6.25
+          "input_per_1m": 25,
+          "output_per_1m": 125,
+          "cache_per_1m": 2.5,
+          "cache_write_per_1m": 31.25
         }
       ],
       "supported_endpoints": [
@@ -606,36 +536,17 @@
       ]
     },
     {
-      "name": "claude-opus-4-8-thinking",
+      "name": "claude-sonnet-4-6-thinking",
       "vendor": "Anthropic",
       "quota_type": "token",
       "groups": [
         {
           "name": "claude高缓存",
           "label": "充值倍率0.1 * 分组倍率 = 实际倍率【90%+缓存】",
-          "input_per_1m": 5,
-          "output_per_1m": 25,
-          "cache_per_1m": 0.5,
-          "cache_write_per_1m": 6.25
-        }
-      ],
-      "supported_endpoints": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "name": "claude-sonnet-4-6",
-      "vendor": "Anthropic",
-      "quota_type": "token",
-      "groups": [
-        {
-          "name": "claude高缓存",
-          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【90%+缓存】",
-          "input_per_1m": 75,
-          "output_per_1m": 375,
-          "cache_per_1m": null,
-          "cache_write_per_1m": null
+          "input_per_1m": 15,
+          "output_per_1m": 75,
+          "cache_per_1m": 1.5,
+          "cache_write_per_1m": 15
         }
       ],
       "supported_endpoints": [
@@ -684,7 +595,96 @@
       ]
     },
     {
-      "name": "gemini-4-hydrogen",
+      "name": "gpt-image-2.6-sunburst",
+      "vendor": "OpenAI",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "ChatGPT-Pro【高缓】",
+          "label": "充值��率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
+          "input_per_1m": 60,
+          "output_per_1m": 120,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        },
+        {
+          "name": "ChatGPT-ProMax【企业】",
+          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【禁破限，禁蒸馏】",
+          "input_per_1m": 135,
+          "output_per_1m": 270,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "image-generation",
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ]
+    },
+    {
+      "name": "claude-opus-4-5",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "claude高缓存",
+          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【90%+缓存】",
+          "input_per_1m": 375,
+          "output_per_1m": 1875,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-opus-4-7",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "claude高缓存",
+          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【90%+缓存】",
+          "input_per_1m": 375,
+          "output_per_1m": 1875,
+          "cache_per_1m": null,
+          "cache_write_per_1m": null
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "claude-opus-4-7-thinking",
+      "vendor": "Anthropic",
+      "quota_type": "token",
+      "groups": [
+        {
+          "name": "claude高缓存",
+          "label": "充值倍率0.1 * 分组倍率 = 实际倍率【90%+缓存】",
+          "input_per_1m": 25,
+          "output_per_1m": 125,
+          "cache_per_1m": 2.5,
+          "cache_write_per_1m": 31.25
+        }
+      ],
+      "supported_endpoints": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "name": "gemini–3.1–flash",
       "vendor": "Google",
       "quota_type": "token",
       "groups": [
@@ -692,7 +692,7 @@
           "name": "Gemini按次",
           "label": "每次请求收2分钱（充值倍率0.1 * 分组倍率 0.2 = 0.02元）",
           "input_per_1m": 15,
-          "output_per_1m": 60,
+          "output_per_1m": 15,
           "cache_per_1m": null,
           "cache_write_per_1m": null
         }
@@ -707,5 +707,5 @@
       ]
     }
   ],
-  "fetched_at": "2027-01-01T00:00:21.534Z"
+  "fetched_at": "2027-01-02T00:29:53.780Z"
 }
